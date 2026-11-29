@@ -10,3 +10,12 @@ compact_page-*.jpg
 paper_preview-*.jpg
 *.zip
 hv_recompute.log
+
+# Documents are not shared in this repository: code, results and figures only
+*.docx
+*.doc
+*.pdf
+*.tex
+~$*
+scripts/build_ieee_*.py
+scripts/build_*explainer*.py

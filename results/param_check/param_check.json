@@ -1,0 +1,576 @@
+{
+ "checks": {
+  "IEEE 30-bus 70%|MOPSO": true,
+  "IEEE 30-bus 70%|NSGA-II": true,
+  "NREL-118 70%|MOPSO": true,
+  "NREL-118 70%|NSGA-II": true,
+  "IEEE 30-bus 70% + battery|MOPSO": true,
+  "IEEE 30-bus 70% + battery|NSGA-II": true
+ },
+ "cases": {
+  "IEEE 30-bus 70%": {
+   "grid": {
+    "MOPSO|vmax_frac=0.05, mut_rate=0.1": {
+     "cost gap (%)": 3.2411535995897744,
+     "HV": 0.47164656317421055,
+     "curtailment above floor (MWh)": 41.021676729031334
+    },
+    "MOPSO|vmax_frac=0.05, mut_rate=0.3": {
+     "cost gap (%)": 2.17578650047886,
+     "HV": 0.7052316298526407,
+     "curtailment above floor (MWh)": 1.4210854715202004e-14
+    },
+    "MOPSO|vmax_frac=0.1, mut_rate=0.1": {
+     "cost gap (%)": 2.474098787656409,
+     "HV": 0.6889215576676231,
+     "curtailment above floor (MWh)": 2.842170943040401e-14
+    },
+    "MOPSO|vmax_frac=0.1, mut_rate=0.3": {
+     "cost gap (%)": 2.4848411944689452,
+     "HV": 0.6816651008669443,
+     "curtailment above floor (MWh)": 2.842170943040401e-14
+    },
+    "MOPSO|vmax_frac=0.2, mut_rate=0.1": {
+     "cost gap (%)": 2.4760091295525366,
+     "HV": 0.6598662476647523,
+     "curtailment above floor (MWh)": 2.842170943040401e-14
+    },
+    "MOPSO|vmax_frac=0.2, mut_rate=0.3": {
+     "cost gap (%)": 2.699117132357165,
+     "HV": 0.6644433717696246,
+     "curtailment above floor (MWh)": 2.842170943040401e-14
+    },
+    "NSGA-II|eta_c=5, eta_m=5, pm=1/D": {
+     "cost gap (%)": 1.7980693541352566,
+     "HV": 0.7703275878553948,
+     "curtailment above floor (MWh)": 1.4210854715202004e-14
+    },
+    "NSGA-II|eta_c=5, eta_m=5, pm=0.1": {
+     "cost gap (%)": 2.0405877463798516,
+     "HV": 0.7535719908236174,
+     "curtailment above floor (MWh)": 1.4210854715202004e-14
+    },
+    "NSGA-II|eta_c=5, eta_m=20, pm=1/D": {
+     "cost gap (%)": 4.373282422367386,
+     "HV": 0.37412582186087096,
+     "curtailment above floor (MWh)": 58.60631225278273
+    },
+    "NSGA-II|eta_c=5, eta_m=20, pm=0.1": {
+     "cost gap (%)": 3.706070976182918,
+     "HV": 0.5531855889419719,
+     "curtailment above floor (MWh)": 20.62456003380435
+    },
+    "NSGA-II|eta_c=20, eta_m=5, pm=1/D": {
+     "cost gap (%)": 1.920656011689037,
+     "HV": 0.790935516805239,
+     "curtailment above floor (MWh)": 0.0
+    },
+    "NSGA-II|eta_c=20, eta_m=5, pm=0.1": {
+     "cost gap (%)": 1.7586267787998877,
+     "HV": 0.8031288119498741,
+     "curtailment above floor (MWh)": 2.1316282072803006e-14
+    },
+    "NSGA-II|eta_c=20, eta_m=20, pm=1/D": {
+     "cost gap (%)": 6.7062182522495295,
+     "HV": 0.1426328724442048,
+     "curtailment above floor (MWh)": 109.41695676656872
+    },
+    "NSGA-II|eta_c=20, eta_m=20, pm=0.1": {
+     "cost gap (%)": 6.002782390565475,
+     "HV": 0.1674831842740161,
+     "curtailment above floor (MWh)": 103.24599999999997
+    }
+   },
+   "best": {
+    "MOPSO": "vmax_frac=0.05, mut_rate=0.3",
+    "NSGA-II": "eta_c=20, eta_m=5, pm=0.1"
+   },
+   "tests_vs_hade": {
+    "best MOPSO vs default HADE-NS|cost gap (%)": {
+     "p_holm": 0.0044044398849941565,
+     "sig": true,
+     "delta": 0.82,
+     "better": "second",
+     "median_first": 2.17578650047886,
+     "median_second": 1.6796532008429121
+    },
+    "best NSGA-II vs default HADE-NS|cost gap (%)": {
+     "p_holm": 0.6231762238821174,
+     "sig": false,
+     "delta": 0.14,
+     "better": "second",
+     "median_first": 1.7586267787998877,
+     "median_second": 1.6796532008429121
+    },
+    "best MOPSO vs default HADE-NS|HV": {
+     "p_holm": 0.003412498737839193,
+     "sig": true,
+     "delta": -0.84,
+     "better": "second",
+     "median_first": 0.7052316298526407,
+     "median_second": 0.7684268815478972
+    },
+    "best NSGA-II vs default HADE-NS|HV": {
+     "p_holm": 0.24132159301718004,
+     "sig": false,
+     "delta": 0.32,
+     "better": "first",
+     "median_first": 0.8031288119498741,
+     "median_second": 0.7684268815478972
+    },
+    "best MOPSO vs default HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 0.07419635952980938,
+     "sig": false,
+     "delta": 0.46,
+     "better": "second",
+     "median_first": 1.4210854715202004e-14,
+     "median_second": 0.0
+    },
+    "best NSGA-II vs default HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 0.036110382499026525,
+     "sig": true,
+     "delta": 0.6,
+     "better": "second",
+     "median_first": 2.1316282072803006e-14,
+     "median_second": 0.0
+    }
+   },
+   "tests_vs_default": {
+    "best MOPSO vs default MOPSO|cost gap (%)": {
+     "p_holm": 0.08897301170181328,
+     "sig": false,
+     "delta": -0.46,
+     "better": "first",
+     "median_first": 2.17578650047886,
+     "median_second": 2.4760091295525366
+    },
+    "best NSGA-II vs default NSGA-II|cost gap (%)": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": -1.0,
+     "better": "first",
+     "median_first": 1.7586267787998877,
+     "median_second": 6.7062182522495295
+    },
+    "best MOPSO vs default MOPSO|HV": {
+     "p_holm": 0.16197241048012612,
+     "sig": false,
+     "delta": 0.38,
+     "better": "first",
+     "median_first": 0.7052316298526407,
+     "median_second": 0.6598662476647523
+    },
+    "best NSGA-II vs default NSGA-II|HV": {
+     "p_holm": 0.00036330229218292995,
+     "sig": true,
+     "delta": 1.0,
+     "better": "first",
+     "median_first": 0.8031288119498741,
+     "median_second": 0.1426328724442048
+    },
+    "best MOPSO vs default MOPSO|curtailment above floor (MWh)": {
+     "p_holm": 0.17290876856872794,
+     "sig": false,
+     "delta": -0.36,
+     "better": "first",
+     "median_first": 1.4210854715202004e-14,
+     "median_second": 2.842170943040401e-14
+    },
+    "best NSGA-II vs default NSGA-II|curtailment above floor (MWh)": {
+     "p_holm": 0.0023684147919114454,
+     "sig": true,
+     "delta": -0.85,
+     "better": "first",
+     "median_first": 2.1316282072803006e-14,
+     "median_second": 109.41695676656872
+    }
+   },
+   "hade": {
+    "cost gap (%)": 1.6796532008429121,
+    "HV": 0.7684268815478972,
+    "curtailment above floor (MWh)": 0.0
+   },
+   "moead": {
+    "cost gap (%)": 2.784073773856499,
+    "HV": 0.693341451967129,
+    "curtailment above floor (MWh)": 2.842170943040401e-14
+   }
+  },
+  "NREL-118 70%": {
+   "grid": {
+    "MOPSO|vmax_frac=0.05, mut_rate=0.1": {
+     "cost gap (%)": 4.557919648026276,
+     "HV": 0.0,
+     "curtailment above floor (MWh)": 8568.101257325703
+    },
+    "MOPSO|vmax_frac=0.05, mut_rate=0.3": {
+     "cost gap (%)": 3.6523741764519446,
+     "HV": 0.0,
+     "curtailment above floor (MWh)": 6312.579787552286
+    },
+    "MOPSO|vmax_frac=0.1, mut_rate=0.1": {
+     "cost gap (%)": 3.1642617617854474,
+     "HV": 0.0,
+     "curtailment above floor (MWh)": 4065.2334271636764
+    },
+    "MOPSO|vmax_frac=0.1, mut_rate=0.3": {
+     "cost gap (%)": 2.782502674235432,
+     "HV": 0.0,
+     "curtailment above floor (MWh)": 3243.397272822378
+    },
+    "MOPSO|vmax_frac=0.2, mut_rate=0.1": {
+     "cost gap (%)": 2.3709880163962804,
+     "HV": 0.2688868391581216,
+     "curtailment above floor (MWh)": 859.0070000000051
+    },
+    "MOPSO|vmax_frac=0.2, mut_rate=0.3": {
+     "cost gap (%)": 2.8319102516427996,
+     "HV": 0.17218927548074023,
+     "curtailment above floor (MWh)": 1119.092630000001
+    },
+    "NSGA-II|eta_c=5, eta_m=5, pm=1/D": {
+     "cost gap (%)": 0.08343790902217707,
+     "HV": 1.294168227859755,
+     "curtailment above floor (MWh)": 1.8189894035458565e-12
+    },
+    "NSGA-II|eta_c=5, eta_m=5, pm=0.1": {
+     "cost gap (%)": 0.19851296529358464,
+     "HV": 1.242132187979804,
+     "curtailment above floor (MWh)": 1.8189894035458565e-12
+    },
+    "NSGA-II|eta_c=5, eta_m=20, pm=1/D": {
+     "cost gap (%)": 0.5341153498370166,
+     "HV": 0.7819869144205218,
+     "curtailment above floor (MWh)": 727.1725912841612
+    },
+    "NSGA-II|eta_c=5, eta_m=20, pm=0.1": {
+     "cost gap (%)": 0.5214883888672306,
+     "HV": 0.8939038423111443,
+     "curtailment above floor (MWh)": 438.4719699999987
+    },
+    "NSGA-II|eta_c=20, eta_m=5, pm=1/D": {
+     "cost gap (%)": 0.1108424198639768,
+     "HV": 1.2812859981491933,
+     "curtailment above floor (MWh)": 1.8189894035458565e-12
+    },
+    "NSGA-II|eta_c=20, eta_m=5, pm=0.1": {
+     "cost gap (%)": 0.21708871348856684,
+     "HV": 1.2327238741797062,
+     "curtailment above floor (MWh)": 1.8189894035458565e-12
+    },
+    "NSGA-II|eta_c=20, eta_m=20, pm=1/D": {
+     "cost gap (%)": 0.8320356294968412,
+     "HV": 0.5230513996673963,
+     "curtailment above floor (MWh)": 1117.1708149999986
+    },
+    "NSGA-II|eta_c=20, eta_m=20, pm=0.1": {
+     "cost gap (%)": 1.1535016445141877,
+     "HV": 0.34165026851904856,
+     "curtailment above floor (MWh)": 1297.4789699999983
+    }
+   },
+   "best": {
+    "MOPSO": "vmax_frac=0.2, mut_rate=0.1",
+    "NSGA-II": "eta_c=5, eta_m=5, pm=1/D"
+   },
+   "tests_vs_hade": {
+    "best MOPSO vs default HADE-NS|cost gap (%)": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": 1.0,
+     "better": "second",
+     "median_first": 2.3709880163962804,
+     "median_second": 0.012420225881604186
+    },
+    "best NSGA-II vs default HADE-NS|cost gap (%)": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": 1.0,
+     "better": "second",
+     "median_first": 0.08343790902217707,
+     "median_second": 0.012420225881604186
+    },
+    "best MOPSO vs default HADE-NS|HV": {
+     "p_holm": 0.00035722897674736324,
+     "sig": true,
+     "delta": -1.0,
+     "better": "second",
+     "median_first": 0.2688868391581216,
+     "median_second": 1.3254360382773038
+    },
+    "best NSGA-II vs default HADE-NS|HV": {
+     "p_holm": 0.00035722897674736324,
+     "sig": true,
+     "delta": -0.98,
+     "better": "second",
+     "median_first": 1.294168227859755,
+     "median_second": 1.3254360382773038
+    },
+    "best MOPSO vs default HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 0.0005501211261272638,
+     "sig": true,
+     "delta": 0.91,
+     "better": "second",
+     "median_first": 859.0070000000051,
+     "median_second": 1.8189894035458565e-12
+    },
+    "best NSGA-II vs default HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 1.0,
+     "sig": false,
+     "delta": 0.0,
+     "better": "tie",
+     "median_first": 1.8189894035458565e-12,
+     "median_second": 1.8189894035458565e-12
+    }
+   },
+   "tests_vs_default": {
+    "best MOPSO vs default MOPSO|cost gap (%)": {
+     "p_holm": 1.0,
+     "sig": false,
+     "delta": 0.0,
+     "better": "tie",
+     "median_first": 2.3709880163962804,
+     "median_second": 2.3709880163962804
+    },
+    "best NSGA-II vs default NSGA-II|cost gap (%)": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": -1.0,
+     "better": "first",
+     "median_first": 0.08343790902217707,
+     "median_second": 0.8320356294968412
+    },
+    "best MOPSO vs default MOPSO|HV": {
+     "p_holm": 1.0,
+     "sig": false,
+     "delta": 0.0,
+     "better": "tie",
+     "median_first": 0.2688868391581216,
+     "median_second": 0.2688868391581216
+    },
+    "best NSGA-II vs default NSGA-II|HV": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": 1.0,
+     "better": "first",
+     "median_first": 1.294168227859755,
+     "median_second": 0.5230513996673963
+    },
+    "best MOPSO vs default MOPSO|curtailment above floor (MWh)": {
+     "p_holm": 1.0,
+     "sig": false,
+     "delta": 0.0,
+     "better": "tie",
+     "median_first": 859.0070000000051,
+     "median_second": 859.0070000000051
+    },
+    "best NSGA-II vs default NSGA-II|curtailment above floor (MWh)": {
+     "p_holm": 0.00017372546606825512,
+     "sig": true,
+     "delta": -1.0,
+     "better": "first",
+     "median_first": 1.8189894035458565e-12,
+     "median_second": 1117.1708149999986
+    }
+   },
+   "hade": {
+    "cost gap (%)": 0.012420225881604186,
+    "HV": 1.3254360382773038,
+    "curtailment above floor (MWh)": 1.8189894035458565e-12
+   },
+   "moead": {
+    "cost gap (%)": 0.09063765423360515,
+    "HV": 1.2891811701507643,
+    "curtailment above floor (MWh)": 1.8189894035458565e-12
+   }
+  },
+  "IEEE 30-bus 70% + battery": {
+   "grid": {
+    "MOPSO|vmax_frac=0.05, mut_rate=0.1": {
+     "cost gap (%)": 4.25898330896568,
+     "HV": 0.4367351399107968,
+     "curtailment above floor (MWh)": 61.47957542632377
+    },
+    "MOPSO|vmax_frac=0.05, mut_rate=0.3": {
+     "cost gap (%)": 3.430559405232303,
+     "HV": 0.6546845261264624,
+     "curtailment above floor (MWh)": 2.830395872379487
+    },
+    "MOPSO|vmax_frac=0.1, mut_rate=0.1": {
+     "cost gap (%)": 4.276511665787918,
+     "HV": 0.4875891457612643,
+     "curtailment above floor (MWh)": 46.90439609131576
+    },
+    "MOPSO|vmax_frac=0.1, mut_rate=0.3": {
+     "cost gap (%)": 3.8986838923233402,
+     "HV": 0.5618402159234934,
+     "curtailment above floor (MWh)": 20.39711669522709
+    },
+    "MOPSO|vmax_frac=0.2, mut_rate=0.1": {
+     "cost gap (%)": 3.2795679701053015,
+     "HV": 0.6406603991142903,
+     "curtailment above floor (MWh)": 4.618527782440651e-14
+    },
+    "MOPSO|vmax_frac=0.2, mut_rate=0.3": {
+     "cost gap (%)": 3.3491594007572623,
+     "HV": 0.6520356948930297,
+     "curtailment above floor (MWh)": 7.105427357601002e-14
+    },
+    "NSGA-II|eta_c=5, eta_m=5, pm=1/D": {
+     "cost gap (%)": 3.745371648294371,
+     "HV": 0.6867650234519366,
+     "curtailment above floor (MWh)": 0.7077484658249062
+    },
+    "NSGA-II|eta_c=5, eta_m=5, pm=0.1": {
+     "cost gap (%)": 2.9678799710648684,
+     "HV": 0.7435701715626095,
+     "curtailment above floor (MWh)": 3.552713678800501e-14
+    },
+    "NSGA-II|eta_c=5, eta_m=20, pm=1/D": {
+     "cost gap (%)": 6.700563965239192,
+     "HV": 0.2943356485494063,
+     "curtailment above floor (MWh)": 90.56510915639001
+    },
+    "NSGA-II|eta_c=5, eta_m=20, pm=0.1": {
+     "cost gap (%)": 5.268644091619501,
+     "HV": 0.42813939965049264,
+     "curtailment above floor (MWh)": 62.405238504058914
+    },
+    "NSGA-II|eta_c=20, eta_m=5, pm=1/D": {
+     "cost gap (%)": 4.2137250609592725,
+     "HV": 0.701358880960036,
+     "curtailment above floor (MWh)": 1.495502206481138
+    },
+    "NSGA-II|eta_c=20, eta_m=5, pm=0.1": {
+     "cost gap (%)": 3.2129757859987063,
+     "HV": 0.7442602251784645,
+     "curtailment above floor (MWh)": 3.552713678800501e-14
+    },
+    "NSGA-II|eta_c=20, eta_m=20, pm=1/D": {
+     "cost gap (%)": 10.62857449384379,
+     "HV": 0.025082988881781544,
+     "curtailment above floor (MWh)": 210.37068125596332
+    },
+    "NSGA-II|eta_c=20, eta_m=20, pm=0.1": {
+     "cost gap (%)": 6.40594504902624,
+     "HV": 0.26919154875349627,
+     "curtailment above floor (MWh)": 94.20782111789694
+    }
+   },
+   "best": {
+    "MOPSO": "vmax_frac=0.05, mut_rate=0.3",
+    "NSGA-II": "eta_c=20, eta_m=5, pm=0.1"
+   },
+   "tests_vs_hade": {
+    "best MOPSO vs default HADE-NS|cost gap (%)": {
+     "p_holm": 0.01821699279606193,
+     "sig": true,
+     "delta": 0.7,
+     "better": "second",
+     "median_first": 3.430559405232303,
+     "median_second": 2.4070791406681447
+    },
+    "best NSGA-II vs default HADE-NS|cost gap (%)": {
+     "p_holm": 0.04515456962427901,
+     "sig": true,
+     "delta": 0.54,
+     "better": "second",
+     "median_first": 3.2129757859987063,
+     "median_second": 2.4070791406681447
+    },
+    "best MOPSO vs default HADE-NS|HV": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": -1.0,
+     "better": "second",
+     "median_first": 0.6546845261264624,
+     "median_second": 0.8199490808573628
+    },
+    "best NSGA-II vs default HADE-NS|HV": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": -1.0,
+     "better": "second",
+     "median_first": 0.7442602251784645,
+     "median_second": 0.8199490808573628
+    },
+    "best MOPSO vs default HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 0.010796764906423818,
+     "sig": true,
+     "delta": 0.74,
+     "better": "second",
+     "median_first": 2.830395872379487,
+     "median_second": 1.4210854715202004e-14
+    },
+    "best NSGA-II vs default HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 0.01941658972696423,
+     "sig": true,
+     "delta": 0.62,
+     "better": "second",
+     "median_first": 3.552713678800501e-14,
+     "median_second": 1.4210854715202004e-14
+    }
+   },
+   "tests_vs_default": {
+    "best MOPSO vs default MOPSO|cost gap (%)": {
+     "p_holm": 0.9698499769931556,
+     "sig": false,
+     "delta": -0.02,
+     "better": "first",
+     "median_first": 3.430559405232303,
+     "median_second": 3.2795679701053015
+    },
+    "best NSGA-II vs default NSGA-II|cost gap (%)": {
+     "p_holm": 0.00036534358221910004,
+     "sig": true,
+     "delta": -1.0,
+     "better": "first",
+     "median_first": 3.2129757859987063,
+     "median_second": 10.62857449384379
+    },
+    "best MOPSO vs default MOPSO|HV": {
+     "p_holm": 0.5707503880581739,
+     "sig": false,
+     "delta": 0.16,
+     "better": "first",
+     "median_first": 0.6546845261264624,
+     "median_second": 0.6406603991142903
+    },
+    "best NSGA-II vs default NSGA-II|HV": {
+     "p_holm": 0.00035722897674736324,
+     "sig": true,
+     "delta": 1.0,
+     "better": "first",
+     "median_first": 0.7442602251784645,
+     "median_second": 0.025082988881781544
+    },
+    "best MOPSO vs default MOPSO|curtailment above floor (MWh)": {
+     "p_holm": 0.9093478440058081,
+     "sig": false,
+     "delta": -0.04,
+     "better": "first",
+     "median_first": 2.830395872379487,
+     "median_second": 4.618527782440651e-14
+    },
+    "best NSGA-II vs default NSGA-II|curtailment above floor (MWh)": {
+     "p_holm": 0.00035722897674736324,
+     "sig": true,
+     "delta": -1.0,
+     "better": "first",
+     "median_first": 3.552713678800501e-14,
+     "median_second": 210.37068125596332
+    }
+   },
+   "hade": {
+    "cost gap (%)": 2.4070791406681447,
+    "HV": 0.8199490808573628,
+    "curtailment above floor (MWh)": 1.4210854715202004e-14
+   },
+   "moead": {
+    "cost gap (%)": 4.368578743229112,
+    "HV": 0.5748129070636174,
+    "curtailment above floor (MWh)": 6.039613253960852e-14
+   }
+  }
+ }
+}

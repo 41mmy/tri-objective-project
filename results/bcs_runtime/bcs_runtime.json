@@ -1,0 +1,618 @@
+{
+ "bcs": {
+  "30|Low (30%)|Deterministic|HADE-NS|original": {
+   "cost": 13705.642888968301,
+   "emission": 3.239366988677312,
+   "curtailment": 15.096440505019764,
+   "cost_above_ref_pct": 2.3794445015281274
+  },
+  "30|Low (30%)|Deterministic|HADE-NS|price": {
+   "cost": 13494.581447266006,
+   "emission": 3.239891841837271,
+   "curtailment": 2.007283228522283e-13,
+   "cost_above_ref_pct": 0.8491535565316899
+  },
+  "30|Low (30%)|Deterministic|NSGA-II|original": {
+   "cost": 13688.962239707977,
+   "emission": 3.2536485394347103,
+   "curtailment": 6.558972156305469,
+   "cost_above_ref_pct": 2.503237672557135
+  },
+  "30|Low (30%)|Deterministic|NSGA-II|price": {
+   "cost": 13583.819666723964,
+   "emission": 3.308866137866139,
+   "curtailment": 57.67541719919944,
+   "cost_above_ref_pct": 2.420169526339877
+  },
+  "30|Low (30%)|Deterministic|MOPSO|original": {
+   "cost": 14028.949602194112,
+   "emission": 3.136952045906434,
+   "curtailment": 3.4648180853926593,
+   "cost_above_ref_pct": 2.2933612384091084
+  },
+  "30|Low (30%)|Deterministic|MOPSO|price": {
+   "cost": 13487.998542478705,
+   "emission": 3.2595925187621275,
+   "curtailment": 2.3447910280083306e-13,
+   "cost_above_ref_pct": 1.0155749067730757
+  },
+  "30|Low (30%)|Deterministic|MOEA/D|original": {
+   "cost": 13704.921319200468,
+   "emission": 3.20071262848961,
+   "curtailment": 5.224668601252425,
+   "cost_above_ref_pct": 1.607605542626045
+  },
+  "30|Low (30%)|Deterministic|MOEA/D|price": {
+   "cost": 13440.625291426804,
+   "emission": 3.2532695723720035,
+   "curtailment": 2.291500322826323e-13,
+   "cost_above_ref_pct": 0.5384004254281649
+  },
+  "30|High (50%)|Deterministic|HADE-NS|original": {
+   "cost": 12099.65113521742,
+   "emission": 3.033234216471676,
+   "curtailment": 23.109798784480752,
+   "cost_above_ref_pct": 2.3977984404755404
+  },
+  "30|High (50%)|Deterministic|HADE-NS|price": {
+   "cost": 11917.718880038617,
+   "emission": 3.021893079091891,
+   "curtailment": 5.288019489606388,
+   "cost_above_ref_pct": 0.7822649286841288
+  },
+  "30|High (50%)|Deterministic|NSGA-II|original": {
+   "cost": 12001.76660060333,
+   "emission": 3.058739004503482,
+   "curtailment": 16.592709864455873,
+   "cost_above_ref_pct": 2.4121556837880753
+  },
+  "30|High (50%)|Deterministic|NSGA-II|price": {
+   "cost": 12008.504121594586,
+   "emission": 3.1117355008535093,
+   "curtailment": 91.05728672528602,
+   "cost_above_ref_pct": 3.7297930799506607
+  },
+  "30|High (50%)|Deterministic|MOPSO|original": {
+   "cost": 12276.049216774281,
+   "emission": 2.960597107076253,
+   "curtailment": 8.069071648547364,
+   "cost_above_ref_pct": 2.167267279739671
+  },
+  "30|High (50%)|Deterministic|MOPSO|price": {
+   "cost": 11837.617653286397,
+   "emission": 3.0793692842359435,
+   "curtailment": 5.288019489606473,
+   "cost_above_ref_pct": 1.0779567780228705
+  },
+  "30|High (50%)|Deterministic|MOEA/D|original": {
+   "cost": 12082.593037226568,
+   "emission": 3.002625572707969,
+   "curtailment": 12.680789737751144,
+   "cost_above_ref_pct": 1.7150888731544245
+  },
+  "30|High (50%)|Deterministic|MOEA/D|price": {
+   "cost": 11676.31618650508,
+   "emission": 3.1075616875876215,
+   "curtailment": 5.288019489606437,
+   "cost_above_ref_pct": 0.3876207310551494
+  },
+  "30|Ultra-High (70%)|Deterministic|HADE-NS|original": {
+   "cost": 10548.359765917725,
+   "emission": 2.8864751287943826,
+   "curtailment": 83.0979506391212,
+   "cost_above_ref_pct": 2.2290458144803127
+  },
+  "30|Ultra-High (70%)|Deterministic|HADE-NS|price": {
+   "cost": 10429.305647759595,
+   "emission": 2.8681444057461185,
+   "curtailment": 64.56411363046777,
+   "cost_above_ref_pct": 0.633122465873448
+  },
+  "30|Ultra-High (70%)|Deterministic|NSGA-II|original": {
+   "cost": 10485.09033511621,
+   "emission": 2.9108207115992504,
+   "curtailment": 77.08800876729386,
+   "cost_above_ref_pct": 2.3455665600212283
+  },
+  "30|Ultra-High (70%)|Deterministic|NSGA-II|price": {
+   "cost": 10712.101412720454,
+   "emission": 2.969566078827172,
+   "curtailment": 193.534481614688,
+   "cost_above_ref_pct": 5.7240464635202715
+  },
+  "30|Ultra-High (70%)|Deterministic|MOPSO|original": {
+   "cost": 10722.916071723965,
+   "emission": 2.824824150964499,
+   "curtailment": 66.92383140465822,
+   "cost_above_ref_pct": 2.152375847024468
+  },
+  "30|Ultra-High (70%)|Deterministic|MOPSO|price": {
+   "cost": 10411.23309304278,
+   "emission": 2.925015696640213,
+   "curtailment": 66.94855490722375,
+   "cost_above_ref_pct": 1.377225022240458
+  },
+  "30|Ultra-High (70%)|Deterministic|MOEA/D|original": {
+   "cost": 10574.477724895838,
+   "emission": 2.85896180485099,
+   "curtailment": 71.22966863668647,
+   "cost_above_ref_pct": 1.6212707496530365
+  },
+  "30|Ultra-High (70%)|Deterministic|MOEA/D|price": {
+   "cost": 10264.10209754551,
+   "emission": 2.9440452653752534,
+   "curtailment": 64.56411363046776,
+   "cost_above_ref_pct": 0.39157169200758624
+  },
+  "30|Low (30%)|Robust|HADE-NS|original": {
+   "cost": 13840.628450792032,
+   "emission": 3.248519128829163,
+   "curtailment": 12.57246911193301,
+   "cost_above_ref_pct": 2.2875279195305076
+  },
+  "30|Low (30%)|Robust|HADE-NS|price": {
+   "cost": 13608.491139677588,
+   "emission": 3.2596337934671222,
+   "curtailment": 2.220446049250313e-13,
+   "cost_above_ref_pct": 0.8652001158609535
+  },
+  "30|Low (30%)|Robust|NSGA-II|original": {
+   "cost": 13758.295548864458,
+   "emission": 3.27838942976933,
+   "curtailment": 5.644101821243188,
+   "cost_above_ref_pct": 2.326099522439695
+  },
+  "30|Low (30%)|Robust|NSGA-II|price": {
+   "cost": 13692.092800566352,
+   "emission": 3.3206790384514617,
+   "curtailment": 61.43774215355519,
+   "cost_above_ref_pct": 2.837405270600446
+  },
+  "30|Low (30%)|Robust|MOPSO|original": {
+   "cost": 14032.101749821635,
+   "emission": 3.176876794370659,
+   "curtailment": 2.755048185606121,
+   "cost_above_ref_pct": 2.226557272914087
+  },
+  "30|Low (30%)|Robust|MOPSO|price": {
+   "cost": 13573.222657403221,
+   "emission": 3.279548400326845,
+   "curtailment": 2.8421709430404007e-13,
+   "cost_above_ref_pct": 0.9707927464640553
+  },
+  "30|Low (30%)|Robust|MOEA/D|original": {
+   "cost": 13843.667669242044,
+   "emission": 3.210701330982247,
+   "curtailment": 5.4336241775710405,
+   "cost_above_ref_pct": 1.6658124385002582
+  },
+  "30|Low (30%)|Robust|MOEA/D|price": {
+   "cost": 13488.569545130398,
+   "emission": 3.3011355864221334,
+   "curtailment": 2.7000623958883807e-13,
+   "cost_above_ref_pct": 0.542250038986225
+  },
+  "30|High (50%)|Robust|HADE-NS|original": {
+   "cost": 12259.721407723857,
+   "emission": 3.055336578751998,
+   "curtailment": 21.19168706294083,
+   "cost_above_ref_pct": 2.2307906412517564
+  },
+  "30|High (50%)|Robust|HADE-NS|price": {
+   "cost": 12105.160679011671,
+   "emission": 3.044683599531791,
+   "curtailment": 5.288019489606359,
+   "cost_above_ref_pct": 0.7190768357267174
+  },
+  "30|High (50%)|Robust|NSGA-II|original": {
+   "cost": 12182.59002598735,
+   "emission": 3.09496314312719,
+   "curtailment": 15.347747349941784,
+   "cost_above_ref_pct": 2.299543726151221
+  },
+  "30|High (50%)|Robust|NSGA-II|price": {
+   "cost": 12207.143339276874,
+   "emission": 3.128861499579415,
+   "curtailment": 93.02139559488383,
+   "cost_above_ref_pct": 3.8638875446474374
+  },
+  "30|High (50%)|Robust|MOPSO|original": {
+   "cost": 12435.54991075427,
+   "emission": 2.998912739309042,
+   "curtailment": 7.9504339330059715,
+   "cost_above_ref_pct": 2.193986705118489
+  },
+  "30|High (50%)|Robust|MOPSO|price": {
+   "cost": 12008.905617350725,
+   "emission": 3.093813087633764,
+   "curtailment": 5.288019489606441,
+   "cost_above_ref_pct": 0.9963921965445155
+  },
+  "30|High (50%)|Robust|MOEA/D|original": {
+   "cost": 12266.653819060488,
+   "emission": 3.030351742183087,
+   "curtailment": 11.656173153641657,
+   "cost_above_ref_pct": 1.6450843303116303
+  },
+  "30|High (50%)|Robust|MOEA/D|price": {
+   "cost": 11823.741883844934,
+   "emission": 3.1416072987937675,
+   "curtailment": 5.288019489606381,
+   "cost_above_ref_pct": 0.3633451681165245
+  },
+  "30|Ultra-High (70%)|Robust|HADE-NS|original": {
+   "cost": 10828.850437228384,
+   "emission": 2.914438421205193,
+   "curtailment": 82.26449674429392,
+   "cost_above_ref_pct": 2.1502292825487435
+  },
+  "30|Ultra-High (70%)|Robust|HADE-NS|price": {
+   "cost": 10699.704659265097,
+   "emission": 2.8998832019721146,
+   "curtailment": 64.56411363046777,
+   "cost_above_ref_pct": 0.6130047846951481
+  },
+  "30|Ultra-High (70%)|Robust|NSGA-II|original": {
+   "cost": 10787.9127957913,
+   "emission": 2.927138945995198,
+   "curtailment": 78.23393775270338,
+   "cost_above_ref_pct": 2.2804552185716753
+  },
+  "30|Ultra-High (70%)|Robust|NSGA-II|price": {
+   "cost": 10847.667094141281,
+   "emission": 2.9808615162134875,
+   "curtailment": 174.87924740684204,
+   "cost_above_ref_pct": 4.9213421492456
+  },
+  "30|Ultra-High (70%)|Robust|MOPSO|original": {
+   "cost": 10981.017732498996,
+   "emission": 2.8559271602516043,
+   "curtailment": 65.94003324051215,
+   "cost_above_ref_pct": 2.004351587463904
+  },
+  "30|Ultra-High (70%)|Robust|MOPSO|price": {
+   "cost": 10669.294764894224,
+   "emission": 2.9639792870300408,
+   "curtailment": 85.16074649750962,
+   "cost_above_ref_pct": 2.347194541612496
+  },
+  "30|Ultra-High (70%)|Robust|MOEA/D|original": {
+   "cost": 10874.449988676086,
+   "emission": 2.8837542648289554,
+   "curtailment": 70.01469650507647,
+   "cost_above_ref_pct": 1.720980837046171
+  },
+  "30|Ultra-High (70%)|Robust|MOEA/D|price": {
+   "cost": 10536.254408892572,
+   "emission": 2.973344402594509,
+   "curtailment": 64.56411363046779,
+   "cost_above_ref_pct": 0.3725435298677082
+  },
+  "118|Low (30%)|Deterministic|HADE-NS|original": {
+   "cost": 10823400.478795012,
+   "emission": 95964.643371426,
+   "curtailment": 1883.3948623862261,
+   "cost_above_ref_pct": 6.696166473338849
+  },
+  "118|Low (30%)|Deterministic|HADE-NS|price": {
+   "cost": 10174599.508320231,
+   "emission": 92127.63245561197,
+   "curtailment": 749.6908058985292,
+   "cost_above_ref_pct": 0.3003413821889289
+  },
+  "118|Low (30%)|Deterministic|NSGA-II|original": {
+   "cost": 10989913.728624467,
+   "emission": 96321.98643083099,
+   "curtailment": 1320.0060139756833,
+   "cost_above_ref_pct": 8.337640006414471
+  },
+  "118|Low (30%)|Deterministic|NSGA-II|price": {
+   "cost": 10303489.860497573,
+   "emission": 93114.51752303482,
+   "curtailment": 2302.864056883079,
+   "cost_above_ref_pct": 1.570931572366585
+  },
+  "118|Low (30%)|Deterministic|MOPSO|original": {
+   "cost": 10718289.273566298,
+   "emission": 95277.819331887,
+   "curtailment": 1001.3182459744191,
+   "cost_above_ref_pct": 5.659989102533047
+  },
+  "118|Low (30%)|Deterministic|MOPSO|price": {
+   "cost": 10555027.526029743,
+   "emission": 94483.59831862582,
+   "curtailment": 1632.517849956725,
+   "cost_above_ref_pct": 4.050568604047722
+  },
+  "118|Low (30%)|Deterministic|MOEA/D|original": {
+   "cost": 10970669.923664592,
+   "emission": 96139.98637138805,
+   "curtailment": 1228.1426811871552,
+   "cost_above_ref_pct": 8.147936204767126
+  },
+  "118|Low (30%)|Deterministic|MOEA/D|price": {
+   "cost": 10195100.1913913,
+   "emission": 92254.38722039897,
+   "curtailment": 752.0893798198101,
+   "cost_above_ref_pct": 0.5024353819493177
+  },
+  "118|High (50%)|Deterministic|HADE-NS|original": {
+   "cost": 9985629.710899163,
+   "emission": 88818.8389810811,
+   "curtailment": 5217.702285138777,
+   "cost_above_ref_pct": 5.030102062445718
+  },
+  "118|High (50%)|Deterministic|HADE-NS|price": {
+   "cost": 9527996.90822097,
+   "emission": 85992.25939209736,
+   "curtailment": 4067.6914354409546,
+   "cost_above_ref_pct": 0.2166630141350101
+  },
+  "118|High (50%)|Deterministic|NSGA-II|original": {
+   "cost": 10138007.72116002,
+   "emission": 89192.6990280793,
+   "curtailment": 4979.8425161237865,
+   "cost_above_ref_pct": 6.632833030158447
+  },
+  "118|High (50%)|Deterministic|NSGA-II|price": {
+   "cost": 9643524.097254496,
+   "emission": 86786.7643514578,
+   "curtailment": 5187.205660916567,
+   "cost_above_ref_pct": 1.4317924357612477
+  },
+  "118|High (50%)|Deterministic|MOPSO|original": {
+   "cost": 9907253.577356867,
+   "emission": 88164.09326899648,
+   "curtailment": 4282.932603820057,
+   "cost_above_ref_pct": 4.205732088439751
+  },
+  "118|High (50%)|Deterministic|MOPSO|price": {
+   "cost": 9841260.042657852,
+   "emission": 87983.03951369144,
+   "curtailment": 5184.8622504409595,
+   "cost_above_ref_pct": 3.5116038375860525
+  },
+  "118|High (50%)|Deterministic|MOEA/D|original": {
+   "cost": 10132001.291181955,
+   "emission": 89028.19875780557,
+   "curtailment": 4586.490546533789,
+   "cost_above_ref_pct": 6.569656648508859
+  },
+  "118|High (50%)|Deterministic|MOEA/D|price": {
+   "cost": 9535132.88362602,
+   "emission": 86041.1395261572,
+   "curtailment": 4068.1981209319024,
+   "cost_above_ref_pct": 0.29172009584207403
+  },
+  "118|Ultra-High (70%)|Deterministic|HADE-NS|original": {
+   "cost": 9252669.696317667,
+   "emission": 82616.17467906023,
+   "curtailment": 10743.313234876498,
+   "cost_above_ref_pct": 3.1571581324261633
+  },
+  "118|Ultra-High (70%)|Deterministic|HADE-NS|price": {
+   "cost": 8970792.724581089,
+   "emission": 80744.45417840808,
+   "curtailment": 9587.899228066362,
+   "cost_above_ref_pct": 0.014537861555397047
+  },
+  "118|Ultra-High (70%)|Deterministic|NSGA-II|original": {
+   "cost": 9384069.060087573,
+   "emission": 83125.91375013941,
+   "curtailment": 11193.981646225468,
+   "cost_above_ref_pct": 4.622117478408971
+  },
+  "118|Ultra-High (70%)|Deterministic|NSGA-II|price": {
+   "cost": 9045671.039054172,
+   "emission": 81276.38532077697,
+   "curtailment": 10464.84316806636,
+   "cost_above_ref_pct": 0.8493492598119823
+  },
+  "118|Ultra-High (70%)|Deterministic|MOPSO|original": {
+   "cost": 9145746.415537097,
+   "emission": 81936.40894892135,
+   "curtailment": 9671.586906142355,
+   "cost_above_ref_pct": 1.9650803704901798
+  },
+  "118|Ultra-High (70%)|Deterministic|MOPSO|price": {
+   "cost": 9186749.351232627,
+   "emission": 82184.84814484377,
+   "curtailment": 10464.843168066363,
+   "cost_above_ref_pct": 2.4222183058388302
+  },
+  "118|Ultra-High (70%)|Deterministic|MOEA/D|original": {
+   "cost": 9373293.63416418,
+   "emission": 82769.20910146422,
+   "curtailment": 10111.3770218428,
+   "cost_above_ref_pct": 4.50198325202823
+  },
+  "118|Ultra-High (70%)|Deterministic|MOEA/D|price": {
+   "cost": 8976849.674072228,
+   "emission": 80781.5050314672,
+   "curtailment": 9587.899228066359,
+   "cost_above_ref_pct": 0.08206623087632092
+  },
+  "118|Low (30%)|Robust|HADE-NS|original": {
+   "cost": 10899618.464583471,
+   "emission": 96575.86733851777,
+   "curtailment": 1981.8533014690229,
+   "cost_above_ref_pct": 6.8574361136919055
+  },
+  "118|Low (30%)|Robust|HADE-NS|price": {
+   "cost": 10232687.484188847,
+   "emission": 92673.40678929602,
+   "curtailment": 749.690805898525,
+   "cost_above_ref_pct": 0.3189930607236269
+  },
+  "118|Low (30%)|Robust|NSGA-II|original": {
+   "cost": 11056988.052802254,
+   "emission": 96894.5570681834,
+   "curtailment": 1398.7710946348884,
+   "cost_above_ref_pct": 8.400252568595146
+  },
+  "118|Low (30%)|Robust|NSGA-II|price": {
+   "cost": 10346316.66141319,
+   "emission": 93467.67085385649,
+   "curtailment": 1679.372368503582,
+   "cost_above_ref_pct": 1.4329882510466296
+  },
+  "118|Low (30%)|Robust|MOPSO|original": {
+   "cost": 10812910.098823331,
+   "emission": 95871.45882195834,
+   "curtailment": 1000.0386643166489,
+   "cost_above_ref_pct": 6.007366573657702
+  },
+  "118|Low (30%)|Robust|MOPSO|price": {
+   "cost": 10576408.394699818,
+   "emission": 94754.38162332556,
+   "curtailment": 950.0454712088759,
+   "cost_above_ref_pct": 3.6887564478744306
+  },
+  "118|Low (30%)|Robust|MOEA/D|original": {
+   "cost": 11034734.143330107,
+   "emission": 96733.04308912644,
+   "curtailment": 1214.22435213165,
+   "cost_above_ref_pct": 8.182080187843754
+  },
+  "118|Low (30%)|Robust|MOEA/D|price": {
+   "cost": 10241977.22929295,
+   "emission": 92725.37299940834,
+   "curtailment": 750.3555556653051,
+   "cost_above_ref_pct": 0.4100676563344452
+  },
+  "118|High (50%)|Robust|HADE-NS|original": {
+   "cost": 10098035.7979296,
+   "emission": 89791.1496566576,
+   "curtailment": 5287.817300085487,
+   "cost_above_ref_pct": 5.242900914193482
+  },
+  "118|High (50%)|Robust|HADE-NS|price": {
+   "cost": 9615295.065296352,
+   "emission": 86824.95154395411,
+   "curtailment": 4067.691435440961,
+   "cost_above_ref_pct": 0.2117209789646357
+  },
+  "118|High (50%)|Robust|NSGA-II|original": {
+   "cost": 10258561.272932647,
+   "emission": 90206.68423728563,
+   "curtailment": 5056.649398403233,
+   "cost_above_ref_pct": 6.915916042879533
+  },
+  "118|High (50%)|Robust|NSGA-II|price": {
+   "cost": 9751360.250479471,
+   "emission": 87940.51104101188,
+   "curtailment": 5909.545975187217,
+   "cost_above_ref_pct": 1.6298081286491573
+  },
+  "118|High (50%)|Robust|MOPSO|original": {
+   "cost": 10026616.033334807,
+   "emission": 89206.03100074598,
+   "curtailment": 4274.719766377049,
+   "cost_above_ref_pct": 4.498555839668605
+  },
+  "118|High (50%)|Robust|MOPSO|price": {
+   "cost": 9987481.44945739,
+   "emission": 89219.0192480761,
+   "curtailment": 5966.77823531409,
+   "cost_above_ref_pct": 4.090690665119157
+  },
+  "118|High (50%)|Robust|MOEA/D|original": {
+   "cost": 10254959.69304816,
+   "emission": 90016.7541261198,
+   "curtailment": 4600.313196169278,
+   "cost_above_ref_pct": 6.878379959377501
+  },
+  "118|High (50%)|Robust|MOEA/D|price": {
+   "cost": 9624945.661752973,
+   "emission": 86895.86792020153,
+   "curtailment": 4067.7021593062295,
+   "cost_above_ref_pct": 0.3123006151405372
+  },
+  "118|Ultra-High (70%)|Robust|HADE-NS|original": {
+   "cost": 9415861.80926789,
+   "emission": 83977.65595065136,
+   "curtailment": 10749.07720746574,
+   "cost_above_ref_pct": 3.6530669866104093
+  },
+  "118|Ultra-High (70%)|Robust|HADE-NS|price": {
+   "cost": 9086375.271339606,
+   "emission": 81842.29960487603,
+   "curtailment": 9587.899228066366,
+   "cost_above_ref_pct": 0.025965094200386396
+  },
+  "118|Ultra-High (70%)|Robust|NSGA-II|original": {
+   "cost": 9561983.009819984,
+   "emission": 84452.73491152425,
+   "curtailment": 11048.994151026467,
+   "cost_above_ref_pct": 5.261619755947167
+  },
+  "118|Ultra-High (70%)|Robust|NSGA-II|price": {
+   "cost": 9166930.840213444,
+   "emission": 82447.63148612963,
+   "curtailment": 10469.38418765687,
+   "cost_above_ref_pct": 0.9127486882847702
+  },
+  "118|Ultra-High (70%)|Robust|MOPSO|original": {
+   "cost": 9304709.648627799,
+   "emission": 83261.37704937617,
+   "curtailment": 9686.288080773356,
+   "cost_above_ref_pct": 2.4294655164620704
+  },
+  "118|Ultra-High (70%)|Robust|MOPSO|price": {
+   "cost": 9327046.568219647,
+   "emission": 83456.10600494442,
+   "curtailment": 10566.058758066356,
+   "cost_above_ref_pct": 2.6753580613642525
+  },
+  "118|Ultra-High (70%)|Robust|MOEA/D|original": {
+   "cost": 9548822.40688081,
+   "emission": 84186.24521792692,
+   "curtailment": 10171.781425246707,
+   "cost_above_ref_pct": 5.116743282006608
+  },
+  "118|Ultra-High (70%)|Robust|MOEA/D|price": {
+   "cost": 9092486.212725056,
+   "emission": 81880.07551221213,
+   "curtailment": 9587.899228066362,
+   "cost_above_ref_pct": 0.09323645285115312
+  }
+ },
+ "runtime": {
+  "30|HADE-NS": {
+   "original": 15.809316396713257,
+   "price": 13.678034663200378
+  },
+  "30|NSGA-II": {
+   "original": 16.094152331352234,
+   "price": 13.713356018066406
+  },
+  "30|MOPSO": {
+   "original": 16.40895116329193,
+   "price": 12.296379804611206
+  },
+  "30|MOEA/D": {
+   "original": 162.1430447101593,
+   "price": 174.7635442018509
+  },
+  "118|HADE-NS": {
+   "original": 36.710352182388306,
+   "price": 36.422667145729065
+  },
+  "118|NSGA-II": {
+   "original": 41.64990234375,
+   "price": 38.62682580947876
+  },
+  "118|MOPSO": {
+   "original": 36.93099510669708,
+   "price": 33.78401041030884
+  },
+  "118|MOEA/D": {
+   "original": 213.42969751358032,
+   "price": 270.35326981544495
+  }
+ },
+ "exact_time": {
+  "30": 0.08616805076599121,
+  "118": 0.43003809452056885
+ }
+}

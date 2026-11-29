@@ -3,3 +3,4 @@ matplotlib>=3.5.0
 python-docx>=0.8.11
 scipy>=1.7.0
 cvxpy>=1.4.0
+pyscipopt>=4.0  # optional: mixed-integer fallback in scripts/flex_exact.py

@@ -1,0 +1,74 @@
+{
+ "Low (30%)|HADE-NS": {
+  "min_cost": 14443.869155524915,
+  "valve_point_part": 1030.9795071698918,
+  "share_pct": 7.13783471775312,
+  "reproduces_pilot_run": true
+ },
+ "Low (30%)|NSGA-II": {
+  "min_cost": 14507.746620159898,
+  "valve_point_part": 1097.6703245721633,
+  "share_pct": 7.566097984140732,
+  "reproduces_pilot_run": true
+ },
+ "Low (30%)|MOPSO": {
+  "min_cost": 14652.715855160473,
+  "valve_point_part": 1066.4017646655257,
+  "share_pct": 7.277843747239216,
+  "reproduces_pilot_run": true
+ },
+ "Low (30%)|MOEA/D": {
+  "min_cost": 14306.477860953843,
+  "valve_point_part": 947.4374502141379,
+  "share_pct": 6.6224367690103865,
+  "reproduces_pilot_run": true
+ },
+ "High (50%)|HADE-NS": {
+  "min_cost": 12631.506624274669,
+  "valve_point_part": 975.2563593076529,
+  "share_pct": 7.720823717365975,
+  "reproduces_pilot_run": true
+ },
+ "High (50%)|NSGA-II": {
+  "min_cost": 12888.635540587311,
+  "valve_point_part": 949.7551662448421,
+  "share_pct": 7.368934929178419,
+  "reproduces_pilot_run": true
+ },
+ "High (50%)|MOPSO": {
+  "min_cost": 12771.258395467188,
+  "valve_point_part": 821.0733263643492,
+  "share_pct": 6.429071442605585,
+  "reproduces_pilot_run": true
+ },
+ "High (50%)|MOEA/D": {
+  "min_cost": 12706.266017709797,
+  "valve_point_part": 975.1055871368956,
+  "share_pct": 7.674210391768979,
+  "reproduces_pilot_run": true
+ },
+ "Ultra-High (70%)|HADE-NS": {
+  "min_cost": 11391.298938521288,
+  "valve_point_part": 739.8499181999861,
+  "share_pct": 6.494868778292518,
+  "reproduces_pilot_run": true
+ },
+ "Ultra-High (70%)|NSGA-II": {
+  "min_cost": 11191.718309246904,
+  "valve_point_part": 577.0821625670782,
+  "share_pct": 5.156332089687043,
+  "reproduces_pilot_run": true
+ },
+ "Ultra-High (70%)|MOPSO": {
+  "min_cost": 11174.589994090553,
+  "valve_point_part": 519.4760140614021,
+  "share_pct": 4.64872549539729,
+  "reproduces_pilot_run": true
+ },
+ "Ultra-High (70%)|MOEA/D": {
+  "min_cost": 11282.44078273738,
+  "valve_point_part": 658.2836368934777,
+  "share_pct": 5.834585348772049,
+  "reproduces_pilot_run": true
+ }
+}

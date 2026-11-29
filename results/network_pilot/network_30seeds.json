@@ -1,0 +1,1124 @@
+{
+ "groups": {
+  "Low (30%)|Deterministic": {
+   "medians": {
+    "HADE-NS|original": {
+     "cost gap (%)": 8.159040544502126,
+     "emission gap (%)": 6.090718024172947,
+     "curtailment above floor (MWh)": 19.31571495462922,
+     "HV": 0.7914578259693706,
+     "IGD+": 0.22389406087382385,
+     "BCS cost above front (%)": 2.6447495953543343
+    },
+    "HADE-NS|price": {
+     "cost gap (%)": 1.8809984573271543,
+     "emission gap (%)": 2.87035488241687,
+     "curtailment above floor (MWh)": 17.253821784588105,
+     "HV": 0.9602976983767737,
+     "IGD+": 0.07310990211786983,
+     "BCS cost above front (%)": 1.6836778889166792
+    },
+    "NSGA-II|original": {
+     "cost gap (%)": 8.462937471259945,
+     "emission gap (%)": 8.992626267035519,
+     "curtailment above floor (MWh)": 4.434374148600412,
+     "HV": 0.7731071032142045,
+     "IGD+": 0.23074411415451407,
+     "BCS cost above front (%)": 2.1102844353923955
+    },
+    "NSGA-II|price": {
+     "cost gap (%)": 5.719519951195262,
+     "emission gap (%)": 5.1580226713881405,
+     "curtailment above floor (MWh)": 94.91094546644257,
+     "HV": 0.648124197048851,
+     "IGD+": 0.22653752365120966,
+     "BCS cost above front (%)": 3.983915322929843
+    },
+    "MOPSO|original": {
+     "cost gap (%)": 8.812220331016018,
+     "emission gap (%)": 3.073971548027421,
+     "curtailment above floor (MWh)": 7.472934366875428,
+     "HV": 0.8398981631206246,
+     "IGD+": 0.24041708001882928,
+     "BCS cost above front (%)": 2.2632456911836574
+    },
+    "MOPSO|price": {
+     "cost gap (%)": 2.825718039410874,
+     "emission gap (%)": 4.033742772126181,
+     "curtailment above floor (MWh)": 33.798372794809104,
+     "HV": 0.858465147118352,
+     "IGD+": 0.11298174902418505,
+     "BCS cost above front (%)": 2.4008056103977937
+    },
+    "MOEA/D|original": {
+     "cost gap (%)": 7.397422832929723,
+     "emission gap (%)": 5.912036990314784,
+     "curtailment above floor (MWh)": 5.400230081703354,
+     "HV": 0.8635005214705417,
+     "IGD+": 0.189070531272926,
+     "BCS cost above front (%)": 1.6285176480417274
+    },
+    "MOEA/D|price": {
+     "cost gap (%)": 4.286457671006538,
+     "emission gap (%)": 6.526766744256585,
+     "curtailment above floor (MWh)": 19.972985758263583,
+     "HV": 0.8879430590276984,
+     "IGD+": 0.11490774388948594,
+     "BCS cost above front (%)": 1.1734730490890466
+    }
+   },
+   "infeasible": 0,
+   "points_below_exact": 0,
+   "tests_encoding": {
+    "HADE-NS|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|cost gap (%)": {
+     "p_holm": 4.1996766179584087e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOPSO|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "HADE-NS|emission gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|emission gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOPSO|emission gap (%)": {
+     "p_holm": 2.770504156242555e-06,
+     "sig": true,
+     "better": "original"
+    },
+    "MOEA/D|emission gap (%)": {
+     "p_holm": 0.07244559577423665,
+     "sig": false,
+     "better": "original"
+    },
+    "HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 0.27718918977304785,
+     "sig": false,
+     "better": "price"
+    },
+    "NSGA-II|curtailment above floor (MWh)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|curtailment above floor (MWh)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "original"
+    },
+    "MOEA/D|curtailment above floor (MWh)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "original"
+    },
+    "HADE-NS|HV": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|HV": {
+     "p_holm": 5.549982238473864e-08,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|HV": {
+     "p_holm": 0.2904721494938346,
+     "sig": false,
+     "better": "price"
+    },
+    "MOEA/D|HV": {
+     "p_holm": 0.11109138626869113,
+     "sig": false,
+     "better": "price"
+    },
+    "HADE-NS|IGD+": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|IGD+": {
+     "p_holm": 0.9117089753194283,
+     "sig": false,
+     "better": "price"
+    },
+    "MOPSO|IGD+": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|IGD+": {
+     "p_holm": 6.994223035435931e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "HADE-NS|BCS cost above front (%)": {
+     "p_holm": 3.240544930458581e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|BCS cost above front (%)": {
+     "p_holm": 6.045663715288601e-08,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|BCS cost above front (%)": {
+     "p_holm": 0.017649028129173842,
+     "sig": true,
+     "better": "original"
+    },
+    "MOEA/D|BCS cost above front (%)": {
+     "p_holm": 0.004998784654455363,
+     "sig": true,
+     "better": "price"
+    }
+   },
+   "pairs_price": {
+    "HADE-NS vs NSGA-II|cost gap (%)": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|cost gap (%)": {
+     "p_holm": 3.210535763594192e-09,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|cost gap (%)": {
+     "p_holm": 5.315404832554812e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|cost gap (%)": {
+     "p_holm": 2.252161056352641e-10,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|cost gap (%)": {
+     "p_holm": 4.004585403058757e-06,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|cost gap (%)": {
+     "p_holm": 4.004585403058757e-06,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "HADE-NS vs NSGA-II|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|HV": {
+     "p_holm": 3.2610978048875096e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|HV": {
+     "p_holm": 2.9266503403728867e-09,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|HV": {
+     "p_holm": 5.3389427754805715e-09,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|HV": {
+     "p_holm": 0.02415688464281263,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "HADE-NS vs NSGA-II|IGD+": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|IGD+": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|IGD+": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|IGD+": {
+     "p_holm": 1.836311818762865e-09,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|IGD+": {
+     "p_holm": 3.713467461466778e-09,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|IGD+": {
+     "p_holm": 0.7282652959955469,
+     "sig": false,
+     "favors": "MOEA/D"
+    }
+   },
+   "ranking": {
+    "cost gap (%)": {
+     "original": [
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "emission gap (%)": {
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "NSGA-II",
+      "MOEA/D"
+     ]
+    },
+    "curtailment above floor (MWh)": {
+     "original": [
+      "NSGA-II",
+      "MOEA/D",
+      "MOPSO",
+      "HADE-NS"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    },
+    "HV": {
+     "original": [
+      "MOEA/D",
+      "MOPSO",
+      "HADE-NS",
+      "NSGA-II"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    },
+    "IGD+": {
+     "original": [
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "BCS cost above front (%)": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "MOPSO",
+      "HADE-NS"
+     ],
+     "price": [
+      "MOEA/D",
+      "HADE-NS",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    }
+   }
+  },
+  "High (50%)|Deterministic": {
+   "medians": {
+    "HADE-NS|original": {
+     "cost gap (%)": 9.840784800892365,
+     "emission gap (%)": 6.423432387080441,
+     "curtailment above floor (MWh)": 143.53709259175565,
+     "HV": 0.6211699006316673,
+     "IGD+": 0.31056139552227696,
+     "BCS cost above front (%)": 4.900770578414937
+    },
+    "HADE-NS|price": {
+     "cost gap (%)": 1.8345028886535886,
+     "emission gap (%)": 3.315691841315127,
+     "curtailment above floor (MWh)": 85.1155175784332,
+     "HV": 0.84992607493764,
+     "IGD+": 0.10682894404222215,
+     "BCS cost above front (%)": 2.419890084258991
+    },
+    "NSGA-II|original": {
+     "cost gap (%)": 9.564054512935405,
+     "emission gap (%)": 8.960775043049253,
+     "curtailment above floor (MWh)": 110.12601791105845,
+     "HV": 0.6269972534194657,
+     "IGD+": 0.28793778134985204,
+     "BCS cost above front (%)": 4.098382311190241
+    },
+    "NSGA-II|price": {
+     "cost gap (%)": 7.20099203004515,
+     "emission gap (%)": 6.068457301009578,
+     "curtailment above floor (MWh)": 173.02519595947524,
+     "HV": 0.5841483880827418,
+     "IGD+": 0.26157903488609324,
+     "BCS cost above front (%)": 5.972995598807707
+    },
+    "MOPSO|original": {
+     "cost gap (%)": 10.917862493633645,
+     "emission gap (%)": 4.773948432066566,
+     "curtailment above floor (MWh)": 140.7898592951231,
+     "HV": 0.6275084382491809,
+     "IGD+": 0.3431752852385307,
+     "BCS cost above front (%)": 5.2162424569807015
+    },
+    "MOPSO|price": {
+     "cost gap (%)": 2.1776396761128525,
+     "emission gap (%)": 4.593585750044404,
+     "curtailment above floor (MWh)": 89.00141184731866,
+     "HV": 0.8068801133051882,
+     "IGD+": 0.12147551983760778,
+     "BCS cost above front (%)": 2.9670880919541176
+    },
+    "MOEA/D|original": {
+     "cost gap (%)": 9.43948053922865,
+     "emission gap (%)": 6.055020642587827,
+     "curtailment above floor (MWh)": 118.87113981853473,
+     "HV": 0.6857566890919155,
+     "IGD+": 0.2836590290787576,
+     "BCS cost above front (%)": 4.1217118240689405
+    },
+    "MOEA/D|price": {
+     "cost gap (%)": 3.3879865786892394,
+     "emission gap (%)": 8.105192971099918,
+     "curtailment above floor (MWh)": 101.27987064965221,
+     "HV": 0.7466644642429423,
+     "IGD+": 0.14271340543602673,
+     "BCS cost above front (%)": 2.673767960683171
+    }
+   },
+   "infeasible": 0,
+   "points_below_exact": 0,
+   "tests_encoding": {
+    "HADE-NS|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|cost gap (%)": {
+     "p_holm": 2.028294855539196e-07,
+     "sig": true,
+     "better": "price"
+    },
+    "MOPSO|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "HADE-NS|emission gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|emission gap (%)": {
+     "p_holm": 4.639563857499113e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "MOPSO|emission gap (%)": {
+     "p_holm": 0.7393988193114496,
+     "sig": false,
+     "better": "price"
+    },
+    "MOEA/D|emission gap (%)": {
+     "p_holm": 1.8126410481110788e-07,
+     "sig": true,
+     "better": "original"
+    },
+    "HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|curtailment above floor (MWh)": {
+     "p_holm": 9.371263919432188e-08,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|curtailment above floor (MWh)": {
+     "p_holm": 6.045663715288601e-08,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|curtailment above floor (MWh)": {
+     "p_holm": 0.20620548705301323,
+     "sig": false,
+     "better": "price"
+    },
+    "HADE-NS|HV": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|HV": {
+     "p_holm": 0.021506179932511887,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|HV": {
+     "p_holm": 2.9266503403728867e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|HV": {
+     "p_holm": 0.007002334707709763,
+     "sig": true,
+     "better": "price"
+    },
+    "HADE-NS|IGD+": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|IGD+": {
+     "p_holm": 0.08771037748098136,
+     "sig": false,
+     "better": "price"
+    },
+    "MOPSO|IGD+": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|IGD+": {
+     "p_holm": 3.226450088939573e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "HADE-NS|BCS cost above front (%)": {
+     "p_holm": 1.6308659387301275e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|BCS cost above front (%)": {
+     "p_holm": 2.037537870485416e-05,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|BCS cost above front (%)": {
+     "p_holm": 2.9266503403728867e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|BCS cost above front (%)": {
+     "p_holm": 0.0009520740392726185,
+     "sig": true,
+     "better": "price"
+    }
+   },
+   "pairs_price": {
+    "HADE-NS vs NSGA-II|cost gap (%)": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|cost gap (%)": {
+     "p_holm": 0.013271804739910291,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|cost gap (%)": {
+     "p_holm": 2.7780862186899274e-08,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|cost gap (%)": {
+     "p_holm": 2.0385824234126594e-10,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|cost gap (%)": {
+     "p_holm": 1.846364147644459e-09,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|cost gap (%)": {
+     "p_holm": 3.992555078016815e-05,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "HADE-NS vs NSGA-II|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|HV": {
+     "p_holm": 1.836311818762865e-09,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|HV": {
+     "p_holm": 2.215440149667825e-06,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|HV": {
+     "p_holm": 2.1327259187186813e-05,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "HADE-NS vs NSGA-II|IGD+": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|IGD+": {
+     "p_holm": 1.185734717310669e-09,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|IGD+": {
+     "p_holm": 1.185734717310669e-09,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|IGD+": {
+     "p_holm": 1.185734717310669e-09,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|IGD+": {
+     "p_holm": 1.5545099019485288e-08,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|IGD+": {
+     "p_holm": 0.011710683792873126,
+     "sig": true,
+     "favors": "MOPSO"
+    }
+   },
+   "ranking": {
+    "cost gap (%)": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "emission gap (%)": {
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "NSGA-II",
+      "MOEA/D"
+     ]
+    },
+    "curtailment above floor (MWh)": {
+     "original": [
+      "NSGA-II",
+      "MOEA/D",
+      "MOPSO",
+      "HADE-NS"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "HV": {
+     "original": [
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II",
+      "HADE-NS"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "IGD+": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "BCS cost above front (%)": {
+     "original": [
+      "NSGA-II",
+      "MOEA/D",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    }
+   }
+  },
+  "Ultra-High (70%)|Deterministic": {
+   "medians": {
+    "HADE-NS|original": {
+     "cost gap (%)": 9.823442965415019,
+     "emission gap (%)": 6.991095501140476,
+     "curtailment above floor (MWh)": 182.02166644680239,
+     "HV": 0.5757058407709499,
+     "IGD+": 0.3138671046046835,
+     "BCS cost above front (%)": 5.7250638119084485
+    },
+    "HADE-NS|price": {
+     "cost gap (%)": 2.4343474106346075,
+     "emission gap (%)": 3.0617942384031815,
+     "curtailment above floor (MWh)": 117.87003616343719,
+     "HV": 0.8196978330317383,
+     "IGD+": 0.11394332412982544,
+     "BCS cost above front (%)": 2.844635532574691
+    },
+    "NSGA-II|original": {
+     "cost gap (%)": 9.159427175475965,
+     "emission gap (%)": 9.346861269362794,
+     "curtailment above floor (MWh)": 139.99614412473426,
+     "HV": 0.6049592242015167,
+     "IGD+": 0.28648286864192385,
+     "BCS cost above front (%)": 4.203652692401194
+    },
+    "NSGA-II|price": {
+     "cost gap (%)": 9.308094403136813,
+     "emission gap (%)": 6.76828742265958,
+     "curtailment above floor (MWh)": 268.6147873566298,
+     "HV": 0.43963951233470083,
+     "IGD+": 0.34118402828876593,
+     "BCS cost above front (%)": 7.483158649446697
+    },
+    "MOPSO|original": {
+     "cost gap (%)": 10.708638872100273,
+     "emission gap (%)": 4.641835030004938,
+     "curtailment above floor (MWh)": 186.23477547676697,
+     "HV": 0.5738732040523908,
+     "IGD+": 0.35553907339936053,
+     "BCS cost above front (%)": 5.9823643026590485
+    },
+    "MOPSO|price": {
+     "cost gap (%)": 3.5396799303181403,
+     "emission gap (%)": 5.158253518306943,
+     "curtailment above floor (MWh)": 129.5375569958734,
+     "HV": 0.7407561612496101,
+     "IGD+": 0.14599089589597747,
+     "BCS cost above front (%)": 3.2676140915720575
+    },
+    "MOEA/D|original": {
+     "cost gap (%)": 8.69276178682683,
+     "emission gap (%)": 7.406769483397502,
+     "curtailment above floor (MWh)": 136.2348057680477,
+     "HV": 0.6569406817338362,
+     "IGD+": 0.2695274018091395,
+     "BCS cost above front (%)": 4.120541028372915
+    },
+    "MOEA/D|price": {
+     "cost gap (%)": 5.131482594267666,
+     "emission gap (%)": 8.213577396129335,
+     "curtailment above floor (MWh)": 134.48588818014974,
+     "HV": 0.6953083592639131,
+     "IGD+": 0.18703409334480503,
+     "BCS cost above front (%)": 3.151687675190995
+    }
+   },
+   "infeasible": 0,
+   "points_below_exact": 0,
+   "tests_encoding": {
+    "HADE-NS|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|cost gap (%)": {
+     "p_holm": 0.6843225867624494,
+     "sig": false,
+     "better": "original"
+    },
+    "MOPSO|cost gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|cost gap (%)": {
+     "p_holm": 2.9286137754300677e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "HADE-NS|emission gap (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|emission gap (%)": {
+     "p_holm": 1.6482157352895559e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOPSO|emission gap (%)": {
+     "p_holm": 0.04059500053669264,
+     "sig": true,
+     "better": "original"
+    },
+    "MOEA/D|emission gap (%)": {
+     "p_holm": 0.018936539417230534,
+     "sig": true,
+     "better": "original"
+    },
+    "HADE-NS|curtailment above floor (MWh)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|curtailment above floor (MWh)": {
+     "p_holm": 1.2599029853875227e-09,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|curtailment above floor (MWh)": {
+     "p_holm": 4.030442476859067e-08,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|curtailment above floor (MWh)": {
+     "p_holm": 0.4464194359599726,
+     "sig": false,
+     "better": "original"
+    },
+    "HADE-NS|HV": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|HV": {
+     "p_holm": 5.565748202502446e-07,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|HV": {
+     "p_holm": 6.101389551179146e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|HV": {
+     "p_holm": 0.10546994652177778,
+     "sig": false,
+     "better": "price"
+    },
+    "HADE-NS|IGD+": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|IGD+": {
+     "p_holm": 0.0002838866568788881,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|IGD+": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|IGD+": {
+     "p_holm": 5.8430904276833425e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "HADE-NS|BCS cost above front (%)": {
+     "p_holm": 1.2079437436648628e-10,
+     "sig": true,
+     "better": "price"
+    },
+    "NSGA-II|BCS cost above front (%)": {
+     "p_holm": 1.3036546256247339e-08,
+     "sig": true,
+     "better": "original"
+    },
+    "MOPSO|BCS cost above front (%)": {
+     "p_holm": 1.6717959745362713e-09,
+     "sig": true,
+     "better": "price"
+    },
+    "MOEA/D|BCS cost above front (%)": {
+     "p_holm": 0.009068760993273545,
+     "sig": true,
+     "better": "price"
+    }
+   },
+   "pairs_price": {
+    "HADE-NS vs NSGA-II|cost gap (%)": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|cost gap (%)": {
+     "p_holm": 4.2329319243240735e-09,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|cost gap (%)": {
+     "p_holm": 5.857227550860135e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|cost gap (%)": {
+     "p_holm": 1.844862926990495e-10,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|cost gap (%)": {
+     "p_holm": 4.2329319243240735e-09,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|cost gap (%)": {
+     "p_holm": 1.3852520781212774e-06,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "HADE-NS vs NSGA-II|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|HV": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|HV": {
+     "p_holm": 3.2810086893296853e-10,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|HV": {
+     "p_holm": 1.951100226915258e-09,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|HV": {
+     "p_holm": 8.663432943179647e-05,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "HADE-NS vs NSGA-II|IGD+": {
+     "p_holm": 1.8119156154972944e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOPSO|IGD+": {
+     "p_holm": 2.678207586200048e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "HADE-NS vs MOEA/D|IGD+": {
+     "p_holm": 2.0385824234126594e-10,
+     "sig": true,
+     "favors": "HADE-NS"
+    },
+    "NSGA-II vs MOPSO|IGD+": {
+     "p_holm": 2.678207586200048e-10,
+     "sig": true,
+     "favors": "MOPSO"
+    },
+    "NSGA-II vs MOEA/D|IGD+": {
+     "p_holm": 5.219705575911707e-10,
+     "sig": true,
+     "favors": "MOEA/D"
+    },
+    "MOPSO vs MOEA/D|IGD+": {
+     "p_holm": 0.0007295106100696473,
+     "sig": true,
+     "favors": "MOPSO"
+    }
+   },
+   "ranking": {
+    "cost gap (%)": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "emission gap (%)": {
+     "original": [
+      "MOPSO",
+      "HADE-NS",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "NSGA-II",
+      "MOEA/D"
+     ]
+    },
+    "curtailment above floor (MWh)": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "HV": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "IGD+": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "BCS cost above front (%)": {
+     "original": [
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS",
+      "MOPSO"
+     ],
+     "price": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    }
+   }
+  }
+ },
+ "runtime": {
+  "HADE-NS|original": 47.404157757759094,
+  "HADE-NS|price": 82.1148784160614,
+  "NSGA-II|original": 48.9724577665329,
+  "NSGA-II|price": 85.65327000617981,
+  "MOPSO|original": 48.86378824710846,
+  "MOPSO|price": 80.17942667007446,
+  "MOEA/D|original": 255.95133256912231,
+  "MOEA/D|price": 363.8449100255966
+ }
+}

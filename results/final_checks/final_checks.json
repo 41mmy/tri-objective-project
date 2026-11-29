@@ -1,0 +1,575 @@
+{
+ "check1": {
+  "IEEE 30-bus 70%|cost gap (%)": {
+   "tuned_0_9": 1.7586267787998877,
+   "tuned_10_29": 1.828060739833448,
+   "hade_10_29": 1.7135573554521777,
+   "p_holm": 0.3507022236669548,
+   "sig": false,
+   "delta": 0.175,
+   "better": "default HADE-NS"
+  },
+  "NREL-118 70%|cost gap (%)": {
+   "tuned_0_9": 0.08343790902217707,
+   "tuned_10_29": 0.10256499001209951,
+   "hade_10_29": 0.01279924017120182,
+   "p_holm": 0.00023180228293544008,
+   "sig": true,
+   "delta": 0.715,
+   "better": "default HADE-NS"
+  },
+  "IEEE 30-bus 70% + battery|cost gap (%)": {
+   "tuned_0_9": 3.2129757859987063,
+   "tuned_10_29": 2.982845427300085,
+   "hade_10_29": 2.3174781215067664,
+   "p_holm": 4.244639102527767e-05,
+   "sig": true,
+   "delta": 0.805,
+   "better": "default HADE-NS"
+  },
+  "IEEE 30-bus 70%|HV": {
+   "tuned_0_9": 0.8031288119498741,
+   "tuned_10_29": 0.8265795180694915,
+   "hade_10_29": 0.7760527886309834,
+   "p_holm": 0.013320516023599963,
+   "sig": true,
+   "delta": 0.46,
+   "better": "tuned NSGA-II"
+  },
+  "NREL-118 70%|HV": {
+   "tuned_0_9": 1.294168227859755,
+   "tuned_10_29": 1.2860145361224884,
+   "hade_10_29": 1.3253694858871015,
+   "p_holm": 0.0003477034244031601,
+   "sig": true,
+   "delta": -0.715,
+   "better": "default HADE-NS"
+  },
+  "IEEE 30-bus 70% + battery|HV": {
+   "tuned_0_9": 0.7442602251784645,
+   "tuned_10_29": 0.7864740605796825,
+   "hade_10_29": 0.8137586460977169,
+   "p_holm": 0.010230524046253058,
+   "sig": true,
+   "delta": -0.52,
+   "better": "default HADE-NS"
+  },
+  "IEEE 30-bus 70%|curtailment above floor (MWh)": {
+   "tuned_0_9": 2.1316282072803006e-14,
+   "tuned_10_29": 2.1316282072803006e-14,
+   "hade_10_29": 1.4210854715202004e-14,
+   "p_holm": 0.6266865619203199,
+   "sig": false,
+   "delta": 0.085,
+   "better": "default HADE-NS"
+  },
+  "NREL-118 70%|curtailment above floor (MWh)": {
+   "tuned_0_9": 1.8189894035458565e-12,
+   "tuned_10_29": 1.8189894035458565e-12,
+   "hade_10_29": 1.8189894035458565e-12,
+   "p_holm": 0.02784008425283449,
+   "sig": true,
+   "delta": 0.3,
+   "better": "default HADE-NS"
+  },
+  "IEEE 30-bus 70% + battery|curtailment above floor (MWh)": {
+   "tuned_0_9": 3.552713678800501e-14,
+   "tuned_10_29": 2.842170943040401e-14,
+   "hade_10_29": 2.1316282072803006e-14,
+   "p_holm": 0.155512354748692,
+   "sig": false,
+   "delta": 0.3225,
+   "better": "default HADE-NS"
+  }
+ },
+ "check2": {
+  "HADE-NS|original": {
+   "cost gap (%)": 2.934218731776894,
+   "lowest cost ($)": 9232673.171851043,
+   "emission gap (%)": 2.3047525755137355,
+   "curtailment above floor (MWh)": 990.6212912099791,
+   "lowest curtailment (MWh)": 10578.520519276324,
+   "HV": 0.38469807290182395
+  },
+  "HADE-NS|original + battery": {
+   "cost gap (%)": 3.857171736206566,
+   "lowest cost ($)": 9220747.106888134,
+   "emission gap (%)": 3.1236971765040478,
+   "curtailment above floor (MWh)": 2212.228648932729,
+   "lowest curtailment (MWh)": 8517.262578978984,
+   "HV": 0.4622874568227933
+  },
+  "HADE-NS|price": {
+   "cost gap (%)": 0.012420225881604186,
+   "lowest cost ($)": 8970602.783487504,
+   "emission gap (%)": 0.00842727567019752,
+   "curtailment above floor (MWh)": 1.8189894035458565e-12,
+   "lowest curtailment (MWh)": 9587.899228066346,
+   "HV": 0.8680597939646018
+  },
+  "HADE-NS|price + battery": {
+   "cost gap (%)": 0.6459557625787649,
+   "lowest cost ($)": 8935645.8480783,
+   "emission gap (%)": 0.5047626995910437,
+   "curtailment above floor (MWh)": 96.7528679228958,
+   "lowest curtailment (MWh)": 6401.786797969151,
+   "HV": 1.169477312309565
+  },
+  "NSGA-II|original": {
+   "cost gap (%)": 4.579264511722824,
+   "lowest cost ($)": 9380225.368060451,
+   "emission gap (%)": 2.9689983171998557,
+   "curtailment above floor (MWh)": 1373.871064928242,
+   "lowest curtailment (MWh)": 10961.770292994586,
+   "HV": 0.23433167347165712
+  },
+  "NSGA-II|original + battery": {
+   "cost gap (%)": 6.492888704820454,
+   "lowest cost ($)": 9454753.860650424,
+   "emission gap (%)": 4.4715758591280625,
+   "curtailment above floor (MWh)": 2874.0680323144807,
+   "lowest curtailment (MWh)": 9179.101962360735,
+   "HV": 0.1935711388437395
+  },
+  "NSGA-II|price": {
+   "cost gap (%)": 0.8320356294968412,
+   "lowest cost ($)": 9044118.094930368,
+   "emission gap (%)": 0.6973183715403786,
+   "curtailment above floor (MWh)": 1117.1708149999986,
+   "lowest curtailment (MWh)": 10705.070043066342,
+   "HV": 0.6732347385124913
+  },
+  "NSGA-II|price + battery": {
+   "cost gap (%)": 3.7536904740385846,
+   "lowest cost ($)": 9211559.734145343,
+   "emission gap (%)": 3.644629968687707,
+   "curtailment above floor (MWh)": 6442.740326075576,
+   "lowest curtailment (MWh)": 12747.774256121831,
+   "HV": 0.3380001795225207
+  },
+  "MOPSO|original": {
+   "cost gap (%)": 1.8326673720909903,
+   "lowest cost ($)": 9133869.646538537,
+   "emission gap (%)": 1.42255915808972,
+   "curtailment above floor (MWh)": 20.758212286740672,
+   "lowest curtailment (MWh)": 9608.657440353085,
+   "HV": 0.5662840115441805
+  },
+  "MOPSO|original + battery": {
+   "cost gap (%)": 4.340324580244303,
+   "lowest cost ($)": 9263642.84643476,
+   "emission gap (%)": 2.6151871862536313,
+   "curtailment above floor (MWh)": 604.9502294850095,
+   "lowest curtailment (MWh)": 6909.984159531265,
+   "HV": 0.5113218946631315
+  },
+  "MOPSO|price": {
+   "cost gap (%)": 2.3709880163962804,
+   "lowest cost ($)": 9182154.256183092,
+   "emission gap (%)": 1.7674411845732707,
+   "curtailment above floor (MWh)": 859.0070000000051,
+   "lowest curtailment (MWh)": 10446.90622806635,
+   "HV": 0.45895918901295296
+  },
+  "MOPSO|price + battery": {
+   "cost gap (%)": 3.238147259998736,
+   "lowest cost ($)": 9165788.281679759,
+   "emission gap (%)": 2.6355536737669105,
+   "curtailment above floor (MWh)": 2273.818906143779,
+   "lowest curtailment (MWh)": 8578.852836190033,
+   "HV": 0.5638816189827942
+  },
+  "MOEA/D|original": {
+   "cost gap (%)": 4.40470639309849,
+   "lowest cost ($)": 9364568.397243476,
+   "emission gap (%)": 2.510140095303448,
+   "curtailment above floor (MWh)": 355.3397600959015,
+   "lowest curtailment (MWh)": 9943.238988162246,
+   "HV": 0.2845651339637334
+  },
+  "MOEA/D|original + battery": {
+   "cost gap (%)": 5.851116072399776,
+   "lowest cost ($)": 9397775.386802671,
+   "emission gap (%)": 3.6293544306312375,
+   "curtailment above floor (MWh)": 1761.675463940916,
+   "lowest curtailment (MWh)": 8066.70939398717,
+   "HV": 0.28643647407596573
+  },
+  "MOEA/D|price": {
+   "cost gap (%)": 0.09063765423360515,
+   "lowest cost ($)": 8977618.486926207,
+   "emission gap (%)": 0.0656582369896963,
+   "curtailment above floor (MWh)": 1.8189894035458565e-12,
+   "lowest curtailment (MWh)": 9587.899228066346,
+   "HV": 0.8541640770847276
+  },
+  "MOEA/D|price + battery": {
+   "cost gap (%)": 0.9147383052307667,
+   "lowest cost ($)": 8959509.157767065,
+   "emission gap (%)": 0.7004002325844638,
+   "curtailment above floor (MWh)": 158.21941070961748,
+   "lowest curtailment (MWh)": 6463.253340755872,
+   "HV": 1.10741659903823
+  },
+  "Battery effect under the price encoding|HADE-NS|cost gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|NSGA-II|cost gap (%)": {
+   "p_holm": 0.0026298893394264278,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOPSO|cost gap (%)": {
+   "p_holm": 0.3447042220069576,
+   "sig": false,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOEA/D|cost gap (%)": {
+   "p_holm": 0.0013189162578796936,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|HADE-NS|lowest cost ($)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|NSGA-II|lowest cost ($)": {
+   "p_holm": 0.04205783134187986,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOPSO|lowest cost ($)": {
+   "p_holm": 0.5205228832757727,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|MOEA/D|lowest cost ($)": {
+   "p_holm": 0.062418025543480436,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|HADE-NS|emission gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|NSGA-II|emission gap (%)": {
+   "p_holm": 0.0044044398849941565,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOPSO|emission gap (%)": {
+   "p_holm": 0.24132159301718004,
+   "sig": false,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOEA/D|emission gap (%)": {
+   "p_holm": 0.0009895155623339807,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|HADE-NS|curtailment above floor (MWh)": {
+   "p_holm": 0.00034979946146805857,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|NSGA-II|curtailment above floor (MWh)": {
+   "p_holm": 0.018164853335281544,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOPSO|curtailment above floor (MWh)": {
+   "p_holm": 0.27249485975437215,
+   "sig": false,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOEA/D|curtailment above floor (MWh)": {
+   "p_holm": 0.0020414465777394007,
+   "sig": true,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|HADE-NS|lowest curtailment (MWh)": {
+   "p_holm": 0.00034979946146805857,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|NSGA-II|lowest curtailment (MWh)": {
+   "p_holm": 0.3844942826161789,
+   "sig": false,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOPSO|lowest curtailment (MWh)": {
+   "p_holm": 0.15066326405733324,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|MOEA/D|lowest curtailment (MWh)": {
+   "p_holm": 0.00034979946146805857,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|HADE-NS|HV": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|NSGA-II|HV": {
+   "p_holm": 0.17794602340362656,
+   "sig": false,
+   "better": "price"
+  },
+  "Battery effect under the price encoding|MOPSO|HV": {
+   "p_holm": 0.27303633975118835,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Battery effect under the price encoding|MOEA/D|HV": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Battery effect under the original encoding|HADE-NS|cost gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|NSGA-II|cost gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOPSO|cost gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOEA/D|cost gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|HADE-NS|lowest cost ($)": {
+   "p_holm": 0.21229383619233155,
+   "sig": false,
+   "better": "original + battery"
+  },
+  "Battery effect under the original encoding|NSGA-II|lowest cost ($)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOPSO|lowest cost ($)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOEA/D|lowest cost ($)": {
+   "p_holm": 0.0422678562583222,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|HADE-NS|emission gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|NSGA-II|emission gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOPSO|emission gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOEA/D|emission gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|HADE-NS|curtailment above floor (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|NSGA-II|curtailment above floor (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOPSO|curtailment above floor (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOEA/D|curtailment above floor (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|HADE-NS|lowest curtailment (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original + battery"
+  },
+  "Battery effect under the original encoding|NSGA-II|lowest curtailment (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original + battery"
+  },
+  "Battery effect under the original encoding|MOPSO|lowest curtailment (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original + battery"
+  },
+  "Battery effect under the original encoding|MOEA/D|lowest curtailment (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original + battery"
+  },
+  "Battery effect under the original encoding|HADE-NS|HV": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "original + battery"
+  },
+  "Battery effect under the original encoding|NSGA-II|HV": {
+   "p_holm": 0.04205783134187986,
+   "sig": true,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOPSO|HV": {
+   "p_holm": 0.07527062757462848,
+   "sig": false,
+   "better": "original"
+  },
+  "Battery effect under the original encoding|MOEA/D|HV": {
+   "p_holm": 0.6231762238821174,
+   "sig": false,
+   "better": "original + battery"
+  },
+  "Encoding effect with the battery|HADE-NS|cost gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|NSGA-II|cost gap (%)": {
+   "p_holm": 0.005654544182233615,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOPSO|cost gap (%)": {
+   "p_holm": 0.03763531378731424,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOEA/D|cost gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|HADE-NS|lowest cost ($)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|NSGA-II|lowest cost ($)": {
+   "p_holm": 0.005654544182233615,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOPSO|lowest cost ($)": {
+   "p_holm": 0.03763531378731424,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOEA/D|lowest cost ($)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|HADE-NS|emission gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|NSGA-II|emission gap (%)": {
+   "p_holm": 0.8547106277956154,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOPSO|emission gap (%)": {
+   "p_holm": 0.9698499769931556,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOEA/D|emission gap (%)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|HADE-NS|curtailment above floor (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|NSGA-II|curtailment above floor (MWh)": {
+   "p_holm": 0.09030913924855802,
+   "sig": false,
+   "better": "original + battery"
+  },
+  "Encoding effect with the battery|MOPSO|curtailment above floor (MWh)": {
+   "p_holm": 0.1618146063370115,
+   "sig": false,
+   "better": "original + battery"
+  },
+  "Encoding effect with the battery|MOEA/D|curtailment above floor (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|HADE-NS|lowest curtailment (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|NSGA-II|lowest curtailment (MWh)": {
+   "p_holm": 0.09030913924855802,
+   "sig": false,
+   "better": "original + battery"
+  },
+  "Encoding effect with the battery|MOPSO|lowest curtailment (MWh)": {
+   "p_holm": 0.1618146063370115,
+   "sig": false,
+   "better": "original + battery"
+  },
+  "Encoding effect with the battery|MOEA/D|lowest curtailment (MWh)": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|HADE-NS|HV": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|NSGA-II|HV": {
+   "p_holm": 0.3717534647317515,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOPSO|HV": {
+   "p_holm": 0.6775849579524755,
+   "sig": false,
+   "better": "price + battery"
+  },
+  "Encoding effect with the battery|MOEA/D|HV": {
+   "p_holm": 0.0007306871644382001,
+   "sig": true,
+   "better": "price + battery"
+  }
+ }
+}

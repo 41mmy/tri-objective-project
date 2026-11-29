@@ -1,0 +1,3131 @@
+{
+ "30|30|no storage": {
+  "curtailment": {
+   "cost": 13047.014360181092,
+   "emission": 3.440085991814689,
+   "curtailment": -1.0333312872035094e-08,
+   "max_violation": 5.507843070517993e-10,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 12241.423956944596,
+   "emission": 4.284843068725066,
+   "curtailment": 1.4495302380623798e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 15373.015910508517,
+   "emission": 2.9247994911727675,
+   "curtailment": 4.36898499600602e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12241.423965180074,
+   "emission": 4.284832782072521,
+   "curtailment": 4.7107984357808164e-07,
+   "max_violation": 6.252776074688882e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|30|storage 5% / 2 h": {
+  "curtailment": {
+   "cost": 13067.37815398183,
+   "emission": 3.4292380669329274,
+   "curtailment": -7.292143777704041e-09,
+   "max_violation": 3.055760089409887e-10,
+   "simultaneous": 0.00016281724187590887,
+   "status": "optimal",
+   "method": "penalty",
+   "above_relaxed_bound": 1.0291365981629497e-08,
+   "simultaneous_by_method": {
+    "plain": 7.321250666134964,
+    "penalty": 0.00016281724187590887
+   }
+  },
+  "cost": {
+   "cost": 12236.268181492524,
+   "emission": 4.278860275217903,
+   "curtailment": 1.2627118906038959e-08,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 1.3716628425225019e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.3716628425225019e-08
+   }
+  },
+  "emission": {
+   "cost": 15456.931279404667,
+   "emission": 2.9178416233143807,
+   "curtailment": 4.1429365182921174e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 5.08371138725049e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 5.08371138725049e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12236.2681945792,
+   "emission": 4.278849686490186,
+   "curtailment": 1.5839966849284792e-07,
+   "max_violation": 1.4210854715202004e-12,
+   "simultaneous": 6.519285090811032e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.519285090811032e-07
+   }
+  }
+ },
+ "30|30|storage 5% / 4 h": {
+  "curtailment": {
+   "cost": 13083.301614436874,
+   "emission": 3.420946696469888,
+   "curtailment": -1.4123642699814809e-08,
+   "max_violation": 5.895088861507247e-10,
+   "simultaneous": 0.00026767138223516966,
+   "status": "optimal",
+   "method": "penalty",
+   "above_relaxed_bound": 5.598153052233101e-10,
+   "simultaneous_by_method": {
+    "plain": 7.213168714062284,
+    "penalty": 0.00026767138223516966
+   }
+  },
+  "cost": {
+   "cost": 12232.480825564413,
+   "emission": 4.274797584991136,
+   "curtailment": 2.1812693518086235e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 2.1747740877034783e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.1747740877034783e-07
+   }
+  },
+  "emission": {
+   "cost": 15498.121971249357,
+   "emission": 2.9139130882431177,
+   "curtailment": 7.5862609349997e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 8.395552429792185e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 8.395552429792185e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12232.480821828573,
+   "emission": 4.274788152972146,
+   "curtailment": 9.247230536857387e-09,
+   "max_violation": 2.5579538487363607e-13,
+   "simultaneous": 2.3627647640859667e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.3627647640859667e-08
+   }
+  }
+ },
+ "30|30|storage 10% / 2 h": {
+  "curtailment": {
+   "cost": 13053.75740142051,
+   "emission": 3.438864729988009,
+   "curtailment": 9.333840509384572e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": -1.2044220792866812e-15,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.465324808388687e-07,
+   "simultaneous_by_method": {
+    "plain": 14.813429642418349,
+    "penalty": 0.002464645696252224,
+    "least throughput": -1.2044220792866812e-15
+   }
+  },
+  "cost": {
+   "cost": 12232.480821580313,
+   "emission": 4.2747976052978025,
+   "curtailment": 2.533935372639462e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 2.7077027898806526e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.7077027898806526e-08
+   }
+  },
+  "emission": {
+   "cost": 15516.535888292778,
+   "emission": 2.9132218071172558,
+   "curtailment": 2.127438527566028e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 5.225643807905102e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 5.225643807905102e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12232.480831444393,
+   "emission": 4.27478900894778,
+   "curtailment": 1.5521469975965374e-07,
+   "max_violation": 5.115907697472721e-13,
+   "simultaneous": 4.8296705489185e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 4.8296705489185e-07
+   }
+  }
+ },
+ "30|30|storage 10% / 4 h": {
+  "curtailment": {
+   "cost": 13059.2937796763,
+   "emission": 3.4362329891133716,
+   "curtailment": 9.353542722578823e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": -1.2882062757106826e-15,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.443574917611386e-07,
+   "simultaneous_by_method": {
+    "plain": 15.209838243572886,
+    "penalty": 0.00173782949450521,
+    "least throughput": -1.2882062757106826e-15
+   }
+  },
+  "cost": {
+   "cost": 12226.531130192443,
+   "emission": 4.267938762012412,
+   "curtailment": 4.41922942684414e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 3.612418977616296e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 3.612418977616296e-07
+   }
+  },
+  "emission": {
+   "cost": 15607.980296965201,
+   "emission": 2.90617375439998,
+   "curtailment": 6.547339737039692e-08,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 8.893470702414672e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 8.893470702414672e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12226.531086992132,
+   "emission": 4.267929411695292,
+   "curtailment": 5.550582216073963e-09,
+   "max_violation": 5.400124791776761e-13,
+   "simultaneous": 1.8482097275423553e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.8482097275423553e-08
+   }
+  }
+ },
+ "30|30|storage 20% / 2 h": {
+  "curtailment": {
+   "cost": 13060.677799594461,
+   "emission": 3.435278554079266,
+   "curtailment": 9.377479450733972e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": -1.1465088947920351e-15,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.438372643444382e-07,
+   "simultaneous_by_method": {
+    "plain": 31.949310416800685,
+    "penalty": 0.0031793287523323712,
+    "least throughput": -1.1465088947920351e-15
+   }
+  },
+  "cost": {
+   "cost": 12226.5311170941,
+   "emission": 4.267938893764773,
+   "curtailment": 2.845152238251103e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 2.745863170465202e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.745863170465202e-07
+   }
+  },
+  "emission": {
+   "cost": 15613.014713662062,
+   "emission": 2.9060554424247265,
+   "curtailment": 1.9389685945725432e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 3.2121926394430233e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 3.2121926394430233e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12226.531088638567,
+   "emission": 4.26792938989804,
+   "curtailment": 3.860770547703396e-08,
+   "max_violation": 6.252776074688882e-13,
+   "simultaneous": 1.2704456600113486e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.2704456600113486e-07
+   }
+  }
+ },
+ "30|30|storage 20% / 4 h": {
+  "curtailment": {
+   "cost": 13057.16019117229,
+   "emission": 3.4369389825762964,
+   "curtailment": 9.472342341609874e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": -1.5086868363402313e-15,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.517442585149638e-07,
+   "simultaneous_by_method": {
+    "plain": 31.140892271755355,
+    "penalty": 0.004628698545779565,
+    "least throughput": -1.5086868363402313e-15
+   }
+  },
+  "cost": {
+   "cost": 12219.854225016326,
+   "emission": 4.25786244469742,
+   "curtailment": 1.3371849405530156e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 1.0551406252191694e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.0551406252191694e-08
+   }
+  },
+  "emission": {
+   "cost": 15691.242324693909,
+   "emission": 2.893442953458746,
+   "curtailment": 3.7212522840945894e-08,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 3.403744213312358e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 3.403744213312358e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12219.854227416992,
+   "emission": 4.2578517073657505,
+   "curtailment": 3.939779702477608e-08,
+   "max_violation": 2.4442670110147446e-12,
+   "simultaneous": 1.3531137113614634e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.3531137113614634e-07
+   }
+  }
+ },
+ "30|30|Pmin x 0.75": {
+  "curtailment": {
+   "cost": 13027.678349727234,
+   "emission": 3.4496300126608945,
+   "curtailment": -1.6551144454979294e-08,
+   "max_violation": 1.0402487760075019e-09,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 12136.384157211414,
+   "emission": 4.453793889614955,
+   "curtailment": 1.9549172947108673e-08,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 15978.166041990968,
+   "emission": 2.8166698009668787,
+   "curtailment": 6.045826239642338e-08,
+   "max_violation": 2.8421709430404007e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12136.384164110197,
+   "emission": 4.453783247559797,
+   "curtailment": 2.393681306500639e-07,
+   "max_violation": 5.115907697472721e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|30|Pmin x 0.5": {
+  "curtailment": {
+   "cost": 12985.697466206624,
+   "emission": 3.4729475468795794,
+   "curtailment": -1.4811661230851314e-08,
+   "max_violation": 9.188383387481736e-10,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 12063.810226916927,
+   "emission": 4.618879987893358,
+   "curtailment": 1.4404726300654147e-08,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 16416.85884755598,
+   "emission": 2.7584443016919185,
+   "curtailment": 3.2941347427595247e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 12063.810224695048,
+   "emission": 4.618875545052303,
+   "curtailment": 1.4622081323523162e-09,
+   "max_violation": 2.5579538487363607e-13,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|50|no storage": {
+  "curtailment": {
+   "cost": 11564.607188648097,
+   "emission": 3.167283307050027,
+   "curtailment": 5.288019474430733,
+   "max_violation": 7.612754870933713e-10,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 10858.910982632053,
+   "emission": 3.817953676690294,
+   "curtailment": 5.288019555329946,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 13503.752268812135,
+   "emission": 2.796777894415836,
+   "curtailment": 5.288020091423377,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10858.910983302452,
+   "emission": 3.8179451633429373,
+   "curtailment": 5.288019661291521,
+   "max_violation": 2.2168933355715126e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|50|storage 5% / 2 h": {
+  "curtailment": {
+   "cost": 11565.275570161128,
+   "emission": 3.1670587380374355,
+   "curtailment": 8.850200430288169e-07,
+   "max_violation": 2.8255118873809013e-13,
+   "simultaneous": -2.582198054363171e-13,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.99999087980541e-07,
+   "simultaneous_by_method": {
+    "plain": 7.230432892438384,
+    "penalty": 0.0015703056377620137,
+    "least throughput": -2.582198054363171e-13
+   }
+  },
+  "cost": {
+   "cost": 10841.336286657466,
+   "emission": 3.809758433253159,
+   "curtailment": 3.336817044896634e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 3.0011230859640126e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 3.0011230859640126e-07
+   }
+  },
+  "emission": {
+   "cost": 13547.030407601658,
+   "emission": 2.789442482335982,
+   "curtailment": 6.911795580322178e-08,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 6.750609695543634e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.750609695543634e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10841.336282132925,
+   "emission": 3.8097509410892725,
+   "curtailment": 3.2565463214950796e-08,
+   "max_violation": 4.766320671478752e-11,
+   "simultaneous": 6.979797759257703e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.979797759257703e-07
+   }
+  }
+ },
+ "30|50|storage 5% / 4 h": {
+  "curtailment": {
+   "cost": 11564.157185991386,
+   "emission": 3.167844731947878,
+   "curtailment": 9.339148761000615e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": -2.6140596742808155e-14,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.999997878651357e-07,
+   "simultaneous_by_method": {
+    "plain": 7.224002482876391,
+    "penalty": 0.0051318150801622255,
+    "least throughput": -2.6140596742808155e-14
+   }
+  },
+  "cost": {
+   "cost": 10837.406469591617,
+   "emission": 3.806624353740599,
+   "curtailment": 7.833267900991814e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 6.319289679260482e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.319289679260482e-08
+   }
+  },
+  "emission": {
+   "cost": 13574.159429001103,
+   "emission": 2.786351994850683,
+   "curtailment": 7.58946292478413e-08,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 6.973380661027631e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.973380661027631e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10837.40646298194,
+   "emission": 3.8066188681156152,
+   "curtailment": 4.755889904117794e-09,
+   "max_violation": 2.8421709430404007e-13,
+   "simultaneous": 6.93502432670156e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.93502432670156e-08
+   }
+  }
+ },
+ "30|50|storage 10% / 2 h": {
+  "curtailment": {
+   "cost": 11560.538512537807,
+   "emission": 3.1695157207860296,
+   "curtailment": 9.629848385372952e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": -2.6008609287208424e-14,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.999995427278918e-07,
+   "simultaneous_by_method": {
+    "plain": 15.17338337407678,
+    "penalty": 0.002888017681134672,
+    "least throughput": -2.6008609287208424e-14
+   }
+  },
+  "cost": {
+   "cost": 10837.406500814286,
+   "emission": 3.8066158855416945,
+   "curtailment": 5.972089276440329e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 2.8940315679780085e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.8940315679780085e-07
+   }
+  },
+  "emission": {
+   "cost": 13576.633805605114,
+   "emission": 2.78594884093303,
+   "curtailment": 5.1068141715404636e-08,
+   "max_violation": 5.115907697472721e-13,
+   "simultaneous": 4.763943260599437e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 4.763943260599437e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10837.406469402773,
+   "emission": 3.8066186454678217,
+   "curtailment": 4.5870397258340745e-08,
+   "max_violation": 5.115907697472721e-13,
+   "simultaneous": 4.1097580901581705e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 4.1097580901581705e-07
+   }
+  }
+ },
+ "30|50|storage 10% / 4 h": {
+  "curtailment": {
+   "cost": 11572.257791943639,
+   "emission": 3.1633902675373884,
+   "curtailment": 9.770637419137529e-07,
+   "max_violation": 1.5985557550503272e-13,
+   "simultaneous": -1.5495346736791087e-13,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.999986474440448e-07,
+   "simultaneous_by_method": {
+    "plain": 15.044655911674901,
+    "penalty": 0.01065053815773607,
+    "least throughput": -1.5495346736791087e-13
+   }
+  },
+  "cost": {
+   "cost": 10831.331685283329,
+   "emission": 3.799493811094446,
+   "curtailment": 3.7131029628767465e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 2.1021293910961485e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.1021293910961485e-07
+   }
+  },
+  "emission": {
+   "cost": 13605.070498829027,
+   "emission": 2.7803340651056034,
+   "curtailment": 4.704874001504322e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 4.169874370099613e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 4.169874370099613e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10831.331663550442,
+   "emission": 3.7994875986961665,
+   "curtailment": 9.879183693328741e-09,
+   "max_violation": 7.389644451905042e-13,
+   "simultaneous": 1.4082922842711102e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.4082922842711102e-07
+   }
+  }
+ },
+ "30|50|storage 20% / 2 h": {
+  "curtailment": {
+   "cost": 11571.637113254743,
+   "emission": 3.1637453118458696,
+   "curtailment": 9.825488511694402e-07,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": -2.9380896570643406e-14,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.999997345744305e-07,
+   "simultaneous_by_method": {
+    "plain": 33.18625492795074,
+    "penalty": 0.003723693714332367,
+    "least throughput": -2.9380896570643406e-14
+   }
+  },
+  "cost": {
+   "cost": 10831.33167059223,
+   "emission": 3.7994948349064215,
+   "curtailment": 1.5244235740397016e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 1.0213326968747569e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.0213326968747569e-07
+   }
+  },
+  "emission": {
+   "cost": 13605.133379578894,
+   "emission": 2.7803338959305175,
+   "curtailment": 5.184062672469736e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 6.459098272655869e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.459098272655869e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10831.331665635646,
+   "emission": 3.7994873631402237,
+   "curtailment": 2.504663854097089e-08,
+   "max_violation": 1.028865881380625e-11,
+   "simultaneous": 2.543310976469616e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.543310976469616e-07
+   }
+  }
+ },
+ "30|50|storage 20% / 4 h": {
+  "curtailment": {
+   "cost": 11569.427506388993,
+   "emission": 3.164869326378554,
+   "curtailment": 9.896562005451415e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": -1.4580406752058142e-14,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.999995000953277e-07,
+   "simultaneous_by_method": {
+    "plain": 32.28119778302231,
+    "penalty": 0.012441426475042549,
+    "least throughput": -1.4580406752058142e-14
+   }
+  },
+  "cost": {
+   "cost": 10825.206109651841,
+   "emission": 3.7894047794031063,
+   "curtailment": 1.477253270820711e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 9.472365221451568e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 9.472365221451568e-08
+   }
+  },
+  "emission": {
+   "cost": 13723.4057906993,
+   "emission": 2.7700971038544915,
+   "curtailment": 1.356798016161065e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 1.3002059161669395e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.3002059161669395e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10825.206098053883,
+   "emission": 3.789396843321372,
+   "curtailment": 3.2915998815497005e-09,
+   "max_violation": 4.263256414560601e-13,
+   "simultaneous": 2.6381396016586103e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.6381396016586103e-08
+   }
+  }
+ },
+ "30|50|Pmin x 0.75": {
+  "curtailment": {
+   "cost": 11568.687778140877,
+   "emission": 3.1547457945809283,
+   "curtailment": -4.419016974566148e-08,
+   "max_violation": 2.1680648387700785e-09,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 10715.920346040097,
+   "emission": 3.9727523720073417,
+   "curtailment": 1.2612844102477538e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 14164.27119104589,
+   "emission": 2.6673626587519763,
+   "curtailment": 9.085518826168482e-08,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10715.920347555242,
+   "emission": 3.9727412885676565,
+   "curtailment": 4.843399281639904e-08,
+   "max_violation": 3.979039320256561e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|50|Pmin x 0.5": {
+  "curtailment": {
+   "cost": 11556.041808044021,
+   "emission": 3.160961098920159,
+   "curtailment": -4.998431535341297e-08,
+   "max_violation": 2.5655992885731393e-09,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 10620.380540054339,
+   "emission": 4.1210463350878985,
+   "curtailment": 4.78632564693271e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 14738.543309541441,
+   "emission": 2.5847418032511147,
+   "curtailment": 1.841198979946057e-07,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10620.38053950228,
+   "emission": 4.1210389647601176,
+   "curtailment": 4.9047670813706645e-08,
+   "max_violation": 2.2737367544323206e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|70|no storage": {
+  "curtailment": {
+   "cost": 10227.071076606277,
+   "emission": 2.9618989150394954,
+   "curtailment": 64.56411301385182,
+   "max_violation": 2.5925956492756086e-08,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9664.060613110383,
+   "emission": 3.4242674981166745,
+   "curtailment": 64.56411377432396,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 11685.982546758558,
+   "emission": 2.701318035448242,
+   "curtailment": 64.5641149460167,
+   "max_violation": 5.684341886080801e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9664.06063352198,
+   "emission": 3.424260362430208,
+   "curtailment": 64.56411452369059,
+   "max_violation": 1.1937117960769683e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|70|storage 5% / 2 h": {
+  "curtailment": {
+   "cost": 10159.85960828372,
+   "emission": 2.949843465015157,
+   "curtailment": 34.28017301056742,
+   "max_violation": 2.004966859203705e-09,
+   "simultaneous": 5.409917494142931e-10,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.07090639367361792,
+   "simultaneous_by_method": {
+    "plain": 9.50726613610856,
+    "penalty": 9.800418085533577,
+    "least throughput": 9.55138946916611,
+    "binary": 5.409917494142931e-10
+   }
+  },
+  "cost": {
+   "cost": 9592.134245564012,
+   "emission": 3.4019140068489495,
+   "curtailment": 34.69113079257204,
+   "max_violation": 4.738586463120706e-11,
+   "simultaneous": 4.97740642459371e-11,
+   "status": "optimal_inaccurate",
+   "method": "least throughput",
+   "above_relaxed_bound": 5.127621476218255e-07,
+   "simultaneous_by_method": {
+    "plain": 4.709160177017963,
+    "penalty": 0.0025494652319369786,
+    "least throughput": 4.97740642459371e-11
+   }
+  },
+  "emission": {
+   "cost": 11670.2074236825,
+   "emission": 2.6904039864826137,
+   "curtailment": 34.69113183991656,
+   "max_violation": 2.2737367544323206e-13,
+   "simultaneous": 2.3240363415775284e-06,
+   "status": "optimal",
+   "method": "penalty",
+   "above_relaxed_bound": 3.055403185380644e-11,
+   "simultaneous_by_method": {
+    "plain": 4.303155433742611,
+    "penalty": 2.3240363415775284e-06
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9592.134264725919,
+   "emission": 3.4019091524838494,
+   "curtailment": 34.280173609824494,
+   "max_violation": 3.686025706883811e-09,
+   "simultaneous": 1.152263948302064e-09,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.07090640579621196,
+   "simultaneous_by_method": {
+    "plain": 10.001472481677135,
+    "penalty": 10.000624729278451,
+    "least throughput": 11.416405568798831,
+    "binary": 1.152263948302064e-09
+   }
+  }
+ },
+ "30|70|storage 5% / 4 h": {
+  "curtailment": {
+   "cost": 10176.32288771588,
+   "emission": 2.956827103840313,
+   "curtailment": 16.411571207914477,
+   "max_violation": 1.4495071809506044e-12,
+   "simultaneous": -2.2636879462010834e-13,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.99999987857613e-07,
+   "simultaneous_by_method": {
+    "plain": 7.39334660163448,
+    "penalty": 0.021759805838973533,
+    "least throughput": -2.2636879462010834e-13
+   }
+  },
+  "cost": {
+   "cost": 9546.224216292405,
+   "emission": 3.386474199450208,
+   "curtailment": 16.411554995568842,
+   "max_violation": 2.2737367544323206e-13,
+   "simultaneous": 5.604818642159681e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 5.604818642159681e-08
+   }
+  },
+  "emission": {
+   "cost": 11605.883841659343,
+   "emission": 2.6866789331416125,
+   "curtailment": 16.41155507981736,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 1.7056469254337371e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.7056469254337371e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9546.224221328075,
+   "emission": 3.386468455816841,
+   "curtailment": 16.411554818457077,
+   "max_violation": 3.3309532909697737e-09,
+   "simultaneous": 5.945179011842009e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 5.945179011842009e-07
+   }
+  }
+ },
+ "30|70|storage 10% / 2 h": {
+  "curtailment": {
+   "cost": 10091.0540296967,
+   "emission": 2.939721716844767,
+   "curtailment": 4.818147689368686,
+   "max_violation": 1.120632475704042e-09,
+   "simultaneous": 1.1225197404867621e-10,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 4.818147910770598,
+   "simultaneous_by_method": {
+    "plain": 22.571450391866417,
+    "penalty": 19.852064153843962,
+    "least throughput": 20.937585096012846,
+    "binary": 1.1225197404867621e-10
+   }
+  },
+  "cost": {
+   "cost": 9521.138326909637,
+   "emission": 3.37919300918168,
+   "curtailment": 4.8225511378222095,
+   "max_violation": 1.446665010007564e-11,
+   "simultaneous": 2.0251468319708033e-11,
+   "status": "optimal_inaccurate",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.927870283139034e-07,
+   "simultaneous_by_method": {
+    "plain": 5.387122589812938,
+    "penalty": 0.007120157628475681,
+    "least throughput": 2.0251468319708033e-11
+   }
+  },
+  "emission": {
+   "cost": 11582.568884893903,
+   "emission": 2.6839749190776727,
+   "curtailment": 4.81814774246925,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 1.32902212100569e-07,
+   "status": "optimal",
+   "method": "penalty",
+   "above_relaxed_bound": 5.755467872956488e-07,
+   "simultaneous_by_method": {
+    "plain": 5.179738532902735,
+    "penalty": 1.32902212100569e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9521.128874243757,
+   "emission": 3.379178786967408,
+   "curtailment": 4.8181477049412536,
+   "max_violation": 7.990053063622327e-11,
+   "simultaneous": 1.8371040626137902e-11,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 4.818147656854244,
+   "simultaneous_by_method": {
+    "plain": 21.21141581659046,
+    "penalty": 21.226596701498686,
+    "least throughput": 21.177500288971533,
+    "binary": 1.8371040626137902e-11
+   }
+  }
+ },
+ "30|70|storage 10% / 4 h": {
+  "curtailment": {
+   "cost": 10214.906478670026,
+   "emission": 2.95937534553934,
+   "curtailment": 9.952551422998113e-07,
+   "max_violation": 3.358767389409142e-12,
+   "simultaneous": -2.907977897455532e-12,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 1.000002406215117e-06,
+   "simultaneous_by_method": {
+    "plain": 17.258309887223895,
+    "penalty": 0.0022685869908789496,
+    "least throughput": -2.907977897455532e-12
+   }
+  },
+  "cost": {
+   "cost": 9499.340521420974,
+   "emission": 3.368650897102541,
+   "curtailment": 1.6286211490523783e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 6.561072981462724e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 6.561072981462724e-08
+   }
+  },
+  "emission": {
+   "cost": 11551.16782570058,
+   "emission": 2.6791885053807754,
+   "curtailment": 1.2664962270036995e-06,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 7.522136694883941e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 7.522136694883941e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9499.340527825796,
+   "emission": 3.368646155739814,
+   "curtailment": -9.34788317863422e-08,
+   "max_violation": 4.7401869096574956e-09,
+   "simultaneous": 7.096864465329161e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 7.096864465329161e-07
+   }
+  }
+ },
+ "30|70|storage 20% / 2 h": {
+  "curtailment": {
+   "cost": 10230.43518349889,
+   "emission": 2.9524577569298103,
+   "curtailment": 8.643559539223133e-07,
+   "max_violation": 1.6728246560945393e-12,
+   "simultaneous": -8.887620013383466e-13,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.99991520700405e-07,
+   "simultaneous_by_method": {
+    "plain": 38.2912490405421,
+    "penalty": 0.003039201530972897,
+    "least throughput": -8.887620013383466e-13
+   }
+  },
+  "cost": {
+   "cost": 9499.340518669513,
+   "emission": 3.3686509063030883,
+   "curtailment": 8.885544389158895e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 5.14864113083054e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 5.14864113083054e-08
+   }
+  },
+  "emission": {
+   "cost": 11551.16775137242,
+   "emission": 2.679188503465421,
+   "curtailment": 7.889550346362739e-08,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 3.864569145573505e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 3.864569145573505e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9499.340519217738,
+   "emission": 3.368645999705304,
+   "curtailment": -2.081645789075992e-08,
+   "max_violation": 1.1557261814232334e-09,
+   "simultaneous": 2.2074389708342796e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.2074389708342796e-07
+   }
+  }
+ },
+ "30|70|storage 20% / 4 h": {
+  "curtailment": {
+   "cost": 10235.15845880629,
+   "emission": 2.9576716598585477,
+   "curtailment": 9.780673906334414e-07,
+   "max_violation": 2.319147398768098e-13,
+   "simultaneous": -2.0980134741308512e-13,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.999991448239598e-07,
+   "simultaneous_by_method": {
+    "plain": 35.87194471615315,
+    "penalty": 0.023071926752390125,
+    "least throughput": -2.0980134741308512e-13
+   }
+  },
+  "cost": {
+   "cost": 9492.53371647998,
+   "emission": 3.358995561675133,
+   "curtailment": 2.2497619056593976e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 1.2972029913339615e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.2972029913339615e-07
+   }
+  },
+  "emission": {
+   "cost": 11574.896545814168,
+   "emission": 2.6714960305227007,
+   "curtailment": 2.9398960066373547e-07,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 2.1680027029541728e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.1680027029541728e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9492.533732366363,
+   "emission": 3.3589889615666793,
+   "curtailment": -2.5480789389575875e-07,
+   "max_violation": 1.2078231748091639e-08,
+   "simultaneous": 1.4674007258087734e-06,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.4674007258087734e-06
+   }
+  }
+ },
+ "30|70|Pmin x 0.75": {
+  "curtailment": {
+   "cost": 10097.54874317116,
+   "emission": 2.9137971499955997,
+   "curtailment": -3.692151580025893e-07,
+   "max_violation": 1.90720044201953e-08,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9356.390265761427,
+   "emission": 3.5371857060909586,
+   "curtailment": 1.2382905367758212e-08,
+   "max_violation": 8.526512829121202e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 12299.540815957062,
+   "emission": 2.5462406050312856,
+   "curtailment": 3.175423809822682,
+   "max_violation": 1.1368683772161603e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9356.390266528979,
+   "emission": 3.537178754012399,
+   "curtailment": 8.868859424637776e-09,
+   "max_violation": 2.2737367544323206e-13,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "30|70|Pmin x 0.5": {
+  "curtailment": {
+   "cost": 10115.138544462001,
+   "emission": 2.905787414227005,
+   "curtailment": -1.1749674655447961e-07,
+   "max_violation": 6.97126267823478e-09,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9237.824485133655,
+   "emission": 3.6688077144116655,
+   "curtailment": 6.77089317946411e-08,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 12948.453444808998,
+   "emission": 2.4439365925021344,
+   "curtailment": 8.392052563976904e-08,
+   "max_violation": 5.684341886080802e-14,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9237.824489974411,
+   "emission": 3.668800994235443,
+   "curtailment": 5.4160054219209997e-08,
+   "max_violation": 1.5916157281026244e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|30|no storage": {
+  "curtailment": {
+   "cost": 10835129.613407021,
+   "emission": 95694.08032700254,
+   "curtailment": 749.6908045320571,
+   "max_violation": 9.496261554886587e-09,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 10144132.480616923,
+   "emission": 91942.76800650742,
+   "curtailment": 749.6908071272715,
+   "max_violation": 1.2732925824820995e-11,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 10144279.66004318,
+   "emission": 91941.31055962369,
+   "curtailment": 749.6908130609994,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10146467.77510535,
+   "emission": 91965.6719604665,
+   "curtailment": 750.1043500888638,
+   "max_violation": 1.1568772606551647e-09,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|30|storage 5% / 2 h": {
+  "curtailment": {
+   "cost": 10837900.777266212,
+   "emission": 95578.41975730812,
+   "curtailment": -6.442469384637661e-07,
+   "max_violation": 2.7170699468115345e-08,
+   "simultaneous": 1.0144274022713924e-08,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 7.693421594012761e-06,
+   "simultaneous_by_method": {
+    "plain": 536.5405739033224,
+    "penalty": 4.575688148069705,
+    "least throughput": Infinity,
+    "binary": 1.0144274022713924e-08
+   }
+  },
+  "cost": {
+   "cost": 10117006.032306397,
+   "emission": 91683.46902755994,
+   "curtailment": 6.521942168546957e-07,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 4.534736228247306e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 4.534736228247306e-07
+   }
+  },
+  "emission": {
+   "cost": 10117159.635849588,
+   "emission": 91681.97441574247,
+   "curtailment": 2.420003738734522e-06,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 1.774527869961263e-06,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.774527869961263e-06
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10118574.299595378,
+   "emission": 91699.12249526405,
+   "curtailment": 0.007376073360774171,
+   "max_violation": 1.6579933557369768e-07,
+   "simultaneous": -3.356106514331277e-08,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": -0.0074985146785593315,
+   "simultaneous_by_method": {
+    "plain": 0.017373142774720227,
+    "penalty": 0.011665237031136111,
+    "least throughput": 0.0032942287317619615,
+    "binary": -3.356106514331277e-08
+   }
+  }
+ },
+ "118|30|storage 5% / 4 h": {
+  "curtailment": {
+   "cost": 10834727.260844316,
+   "emission": 95694.5352839513,
+   "curtailment": 4.3565171381487744e-07,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": -1.0315852565036277e-12,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.99913709165412e-07,
+   "simultaneous_by_method": {
+    "plain": 560.8378459622388,
+    "penalty": 0.47472480378471793,
+    "least throughput": -1.0315852565036277e-12
+   }
+  },
+  "cost": {
+   "cost": 10112678.412686322,
+   "emission": 91640.33810384685,
+   "curtailment": 2.5980398277170025e-07,
+   "max_violation": 1.2732925824820995e-11,
+   "simultaneous": 1.841024621236991e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.841024621236991e-07
+   }
+  },
+  "emission": {
+   "cost": 10112846.275256451,
+   "emission": 91638.64148354267,
+   "curtailment": 4.851588187193556e-06,
+   "max_violation": 1.0913936421275139e-11,
+   "simultaneous": 3.627823468747302e-06,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 3.627823468747302e-06
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10114080.98736224,
+   "emission": 91654.56021595022,
+   "curtailment": 0.00918269376313674,
+   "max_violation": 4.033963296054831e-08,
+   "simultaneous": -1.4371502766788003e-08,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.002139612395126278,
+   "simultaneous_by_method": {
+    "plain": 0.008914250474012784,
+    "penalty": 0.015611130990580376,
+    "least throughput": 0.006926522797566264,
+    "binary": -1.4371502766788003e-08
+   }
+  }
+ },
+ "118|30|storage 10% / 2 h": {
+  "curtailment": {
+   "cost": 10835476.80000123,
+   "emission": 95696.9054157041,
+   "curtailment": 8.253683745351736e-07,
+   "max_violation": 5.4569682106375694e-12,
+   "simultaneous": -9.252405587729396e-13,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.999547501138295e-07,
+   "simultaneous_by_method": {
+    "plain": 1118.3267546276581,
+    "penalty": 8.502294742631873,
+    "least throughput": -9.252405587729396e-13
+   }
+  },
+  "cost": {
+   "cost": 10112594.970906151,
+   "emission": 91639.49670555553,
+   "curtailment": 2.0537368072837126e-07,
+   "max_violation": 1.2732925824820995e-11,
+   "simultaneous": 1.4663909527199246e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.4663909527199246e-07
+   }
+  },
+  "emission": {
+   "cost": 10112765.986670367,
+   "emission": 91637.7616667489,
+   "curtailment": 8.250560767919524e-08,
+   "max_violation": 1.2732925824820995e-11,
+   "simultaneous": 5.5999332201272456e-08,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 5.5999332201272456e-08
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10113840.790741242,
+   "emission": 91652.33566496294,
+   "curtailment": 0.0035963454159855246,
+   "max_violation": 1.8330444248629778e-08,
+   "simultaneous": -4.3966080686114624e-09,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": -0.0244578366374526,
+   "simultaneous_by_method": {
+    "plain": 0.03905021341598707,
+    "penalty": 0.019715654360189516,
+    "least throughput": 0.010601467993741016,
+    "binary": -4.3966080686114624e-09
+   }
+  }
+ },
+ "118|30|storage 10% / 4 h": {
+  "curtailment": {
+   "cost": 10834627.6251408,
+   "emission": 95693.79721868224,
+   "curtailment": 7.986311629792908e-07,
+   "max_violation": 5.4569682106375694e-12,
+   "simultaneous": -1.3572465627754678e-12,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.99957364911097e-07,
+   "simultaneous_by_method": {
+    "plain": 1026.5924116052438,
+    "penalty": 0.7285917951775849,
+    "least throughput": -1.3572465627754678e-12
+   }
+  },
+  "cost": {
+   "cost": 10107298.93862834,
+   "emission": 91584.88468274125,
+   "curtailment": 2.491253667358251e-06,
+   "max_violation": 1.2732925824820995e-11,
+   "simultaneous": 1.5262933633105418e-06,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.5262933633105418e-06
+   }
+  },
+  "emission": {
+   "cost": 10107494.897259636,
+   "emission": 91582.98199666111,
+   "curtailment": 7.922735676402226e-07,
+   "max_violation": 1.0913936421275139e-11,
+   "simultaneous": 5.825481840055351e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 5.825481840055351e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10108666.280999875,
+   "emission": 91599.13783552902,
+   "curtailment": 0.005647526348070642,
+   "max_violation": 8.73966405348105e-09,
+   "simultaneous": -2.3946526961951965e-09,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.001713188539042676,
+   "simultaneous_by_method": {
+    "plain": 0.004614475284073417,
+    "penalty": 0.005628409262982458,
+    "least throughput": 0.004077869603979867,
+    "binary": -2.3946526961951965e-09
+   }
+  }
+ },
+ "118|30|storage 20% / 2 h": {
+  "curtailment": {
+   "cost": 10373016.075618181,
+   "emission": 94075.86132991168,
+   "curtailment": -3.084626541749458e-06,
+   "max_violation": 1.2852638064941857e-07,
+   "simultaneous": 2.6980557856998083e-09,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 1.128532630900736e-06,
+   "simultaneous_by_method": {
+    "plain": 1962.6373230114066,
+    "penalty": 183.37459721186576,
+    "least throughput": 2.6980557856998083e-09
+   }
+  },
+  "cost": {
+   "cost": 10107298.938228048,
+   "emission": 91584.8846657461,
+   "curtailment": 2.2264201788857463e-06,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 1.607869749639154e-06,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.607869749639154e-06
+   }
+  },
+  "emission": {
+   "cost": 10107494.896383319,
+   "emission": 91582.98199069485,
+   "curtailment": 2.7835494620376267e-07,
+   "max_violation": 1.0913936421275139e-11,
+   "simultaneous": 1.8416485174123432e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.8416485174123432e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10108746.197384266,
+   "emission": 91599.93370652094,
+   "curtailment": 0.005308128870865403,
+   "max_violation": 4.473285564131472e-09,
+   "simultaneous": -1.1666163091856665e-09,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.0013851796074959566,
+   "simultaneous_by_method": {
+    "plain": 0.004363957281677386,
+    "penalty": 0.0030604388459101457,
+    "least throughput": 0.009634011260325114,
+    "binary": -1.1666163091856665e-09
+   }
+  }
+ },
+ "118|30|storage 20% / 4 h": {
+  "curtailment": {
+   "cost": 10331118.25142667,
+   "emission": 93693.72643592133,
+   "curtailment": -2.4992535827550455e-06,
+   "max_violation": 1.0413577911094762e-07,
+   "simultaneous": 8.616597201173563e-10,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 1.1041394145649974e-06,
+   "simultaneous_by_method": {
+    "plain": 1998.1231201742257,
+    "penalty": 501.3460229757719,
+    "least throughput": 8.616597201173563e-10
+   }
+  },
+  "cost": {
+   "cost": 10101696.975987274,
+   "emission": 91528.35906925652,
+   "curtailment": 2.4547583734602085e-06,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 1.5819233843805193e-06,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 1.5819233843805193e-06
+   }
+  },
+  "emission": {
+   "cost": 10101951.698907346,
+   "emission": 91525.92937518461,
+   "curtailment": 1.053859250532696e-06,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 7.923441304630308e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 7.923441304630308e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 10101913.595507853,
+   "emission": 91530.9622425265,
+   "curtailment": 7.261205587383301e-05,
+   "max_violation": 2.000888343900442e-11,
+   "simultaneous": 8.485599709974026e-05,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 8.485599709974026e-05
+   }
+  }
+ },
+ "118|30|Pmin x 0.75": {
+  "curtailment": {
+   "cost": 11010462.22888611,
+   "emission": 96918.72725834389,
+   "curtailment": -6.5649720681904e-06,
+   "max_violation": 2.7903433874598704e-07,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9951662.733506938,
+   "emission": 90910.81723692357,
+   "curtailment": 2.5463805286563e-06,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 9951841.2171518,
+   "emission": 90909.1077238587,
+   "curtailment": 8.312003956234548e-07,
+   "max_violation": 5.4569682106375694e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9953212.55518138,
+   "emission": 90926.33468133774,
+   "curtailment": 0.029535263701745862,
+   "max_violation": 4.256435204297304e-10,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|30|Pmin x 0.5": {
+  "curtailment": {
+   "cost": 11072802.47781186,
+   "emission": 97750.22746805652,
+   "curtailment": -6.385349593074352e-06,
+   "max_violation": 2.69872316494002e-07,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9795292.509089526,
+   "emission": 90201.20819248335,
+   "curtailment": 1.2037036185574834e-06,
+   "max_violation": 5.4569682106375694e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 9795483.208791561,
+   "emission": 90199.430872102,
+   "curtailment": 2.0127015432080952e-07,
+   "max_violation": 1.0913936421275139e-11,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9798503.605639387,
+   "emission": 90232.98471629611,
+   "curtailment": 0.12128769145328988,
+   "max_violation": 1.5261321095749736e-09,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|50|no storage": {
+  "curtailment": {
+   "cost": 10034903.19243635,
+   "emission": 88623.25243644111,
+   "curtailment": 4067.6914017303943,
+   "max_violation": 1.2314421837800182e-07,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9507397.89337947,
+   "emission": 85867.231605225,
+   "curtailment": 4067.691437385077,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 9507564.03015024,
+   "emission": 85865.5041570554,
+   "curtailment": 4067.691440526955,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9508937.622695532,
+   "emission": 85883.5143423003,
+   "curtailment": 4067.754847823783,
+   "max_violation": 2.091837814077735e-10,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|50|storage 5% / 2 h": {
+  "curtailment": {
+   "cost": 10025133.953829031,
+   "emission": 88519.3177473298,
+   "curtailment": 3081.0024412556513,
+   "max_violation": 1.993659104471135e-07,
+   "simultaneous": 1.2016201998358493e-07,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.05508653969577154,
+   "simultaneous_by_method": {
+    "plain": 605.5127848776734,
+    "penalty": 604.3813294394604,
+    "least throughput": 467.87241979335977,
+    "binary": 1.2016201998358493e-07
+   }
+  },
+  "cost": {
+   "cost": 9479952.48116228,
+   "emission": 85605.05712178779,
+   "curtailment": 3165.101429074176,
+   "max_violation": 5.4569682106375694e-12,
+   "simultaneous": 1.6814082840526546e-17,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 4.15600263230221e-10,
+   "simultaneous_by_method": {
+    "plain": 276.8958339817389,
+    "penalty": 262.726383507312,
+    "least throughput": Infinity,
+    "net sign": 1.6814082840526546e-17
+   }
+  },
+  "emission": {
+   "cost": 9480148.992307581,
+   "emission": 85603.17721115619,
+   "curtailment": 3167.128876556585,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 3.771140770446753e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 3.5325588038778504e-10,
+   "simultaneous_by_method": {
+    "plain": 270.16171925555795,
+    "penalty": 0.0511628366430632,
+    "least throughput": Infinity,
+    "net sign": 3.771140770446753e-16
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9481348.497753814,
+   "emission": 85619.35609820302,
+   "curtailment": 3081.3644645520635,
+   "max_violation": 2.3840477645375606e-06,
+   "simultaneous": 2.006103143184706e-06,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.05507174847895753,
+   "simultaneous_by_method": {
+    "plain": 545.61274357646,
+    "penalty": 545.7379041543464,
+    "least throughput": 545.0573711922514,
+    "binary": 2.006103143184706e-06
+   }
+  }
+ },
+ "118|50|storage 5% / 4 h": {
+  "curtailment": {
+   "cost": 10008917.538944572,
+   "emission": 88346.12787587992,
+   "curtailment": 2423.258915220953,
+   "max_violation": 1.5798559616087005e-07,
+   "simultaneous": 6.49262416351968e-08,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.0479362240802319,
+   "simultaneous_by_method": {
+    "plain": 530.6538064791646,
+    "penalty": 492.62854928586484,
+    "least throughput": 529.6453020608682,
+    "binary": 6.49262416351968e-08
+   }
+  },
+  "cost": {
+   "cost": 9458320.685418747,
+   "emission": 85398.56941210027,
+   "curtailment": 2491.612632767141,
+   "max_violation": 5.4569682106375694e-12,
+   "simultaneous": 1.7203425044652985e-17,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 6.89367237743908e-10,
+   "simultaneous_by_method": {
+    "plain": 245.81818130701197,
+    "penalty": 230.24017077407382,
+    "least throughput": Infinity,
+    "net sign": 1.7203425044652985e-17
+   }
+  },
+  "emission": {
+   "cost": 9458500.84946625,
+   "emission": 85396.93831764691,
+   "curtailment": 2491.617387382563,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 8.079862208724532e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -4.53920158582006e-11,
+   "simultaneous_by_method": {
+    "plain": 250.68726258788354,
+    "penalty": 0.07190580045526894,
+    "least throughput": 0.002062546674432237,
+    "net sign": 8.079862208724532e-15
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9459697.746656375,
+   "emission": 85412.60430084122,
+   "curtailment": 2423.499701103531,
+   "max_violation": 1.4627745693869754e-06,
+   "simultaneous": 8.376860141152634e-07,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.047822045835017535,
+   "simultaneous_by_method": {
+    "plain": 531.7662651253845,
+    "penalty": 531.4884593969049,
+    "least throughput": 531.2248459648202,
+    "binary": 8.376860141152634e-07
+   }
+  }
+ },
+ "118|50|storage 10% / 2 h": {
+  "curtailment": {
+   "cost": 10007674.134177025,
+   "emission": 88332.90539553706,
+   "curtailment": 2386.686296734673,
+   "max_violation": 1.5429714039782993e-07,
+   "simultaneous": 1.2873869616086146e-07,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.23787716905387365,
+   "simultaneous_by_method": {
+    "plain": 1108.4820590721663,
+    "penalty": 1203.5596397009285,
+    "least throughput": 1132.2906162765755,
+    "binary": 1.2873869616086146e-07
+   }
+  },
+  "cost": {
+   "cost": 9458172.507088274,
+   "emission": 85397.11244130254,
+   "curtailment": 2423.5219390764787,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 4.996868970387586e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -6.721292885100959e-10,
+   "simultaneous_by_method": {
+    "plain": 556.5109624838573,
+    "penalty": 461.6729718214721,
+    "least throughput": 0.0009318988140138101,
+    "net sign": 4.996868970387586e-15
+   }
+  },
+  "emission": {
+   "cost": 9458331.12345162,
+   "emission": 85395.55407016806,
+   "curtailment": 2420.611349450177,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 8.018971977397377e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 7.344106889549815e-11,
+   "simultaneous_by_method": {
+    "plain": 569.0754268106657,
+    "penalty": 0.037638279372259664,
+    "least throughput": 0.002457927826779362,
+    "net sign": 8.018971977397377e-16
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9459529.227469722,
+   "emission": 85411.1255449474,
+   "curtailment": 2386.7969262160673,
+   "max_violation": 6.434730187667009e-07,
+   "simultaneous": 4.825556315386999e-07,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.2377272949906724,
+   "simultaneous_by_method": {
+    "plain": 1175.9649035470181,
+    "penalty": 1175.957111002827,
+    "least throughput": 1175.556952968023,
+    "binary": 4.825556315386999e-07
+   }
+  }
+ },
+ "118|50|storage 10% / 4 h": {
+  "curtailment": {
+   "cost": 10002092.067432918,
+   "emission": 88193.61286879027,
+   "curtailment": 1057.2692648766217,
+   "max_violation": 1.2141890692873858e-07,
+   "simultaneous": 4.4288953979720065e-08,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.4837092095778423,
+   "simultaneous_by_method": {
+    "plain": 1123.5568209994399,
+    "penalty": 1273.2671681616753,
+    "least throughput": 1160.0965296273084,
+    "binary": 4.4288953979720065e-08
+   }
+  },
+  "cost": {
+   "cost": 9415725.102187555,
+   "emission": 84991.1802064431,
+   "curtailment": 1106.344824862262,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 5.404293833487386e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -6.580575598367733e-10,
+   "simultaneous_by_method": {
+    "plain": 485.3001646886698,
+    "penalty": 482.51160572811773,
+    "least throughput": 0.0020722399794212776,
+    "net sign": 5.404293833487386e-15
+   }
+  },
+  "emission": {
+   "cost": 9415886.611137187,
+   "emission": 84989.59341906867,
+   "curtailment": 1105.8060202174638,
+   "max_violation": 5.4569682106375694e-12,
+   "simultaneous": 1.4304202713525784e-14,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 1.6505450550933677e-10,
+   "simultaneous_by_method": {
+    "plain": 499.62229702962856,
+    "penalty": 0.05440029408345625,
+    "least throughput": Infinity,
+    "net sign": 1.4304202713525784e-14
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9417193.862448897,
+   "emission": 85006.12085013872,
+   "curtailment": 1057.5781269561435,
+   "max_violation": 1.8436894485963403e-06,
+   "simultaneous": 1.1456045477751541e-06,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.483484061354353,
+   "simultaneous_by_method": {
+    "plain": 1149.8571242952678,
+    "penalty": 1149.4415042636379,
+    "least throughput": 1149.363906967013,
+    "binary": 1.1456045477751541e-06
+   }
+  }
+ },
+ "118|50|storage 20% / 2 h": {
+  "curtailment": {
+   "cost": 10020724.22316363,
+   "emission": 88382.43061342434,
+   "curtailment": 1057.2692882820477,
+   "max_violation": 3.9654878492001444e-08,
+   "simultaneous": 7.430406159258423e-09,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 1057.26928859305,
+   "simultaneous_by_method": {
+    "plain": 2397.322383349855,
+    "penalty": 2320.8527110275463,
+    "least throughput": 2225.9318081048286,
+    "binary": 7.430406159258423e-09
+   }
+  },
+  "cost": {
+   "cost": 9415725.101929177,
+   "emission": 84991.18020408346,
+   "curtailment": 1090.3647097897033,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 3.131084489127568e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 2.5485511947706903e-11,
+   "simultaneous_by_method": {
+    "plain": 1073.2484207260904,
+    "penalty": 1028.961904492887,
+    "least throughput": Infinity,
+    "net sign": 3.131084489127568e-15
+   }
+  },
+  "emission": {
+   "cost": 9415886.607560936,
+   "emission": 84989.59340484551,
+   "curtailment": 1104.734580757451,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 6.685586331219684e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -5.204059623415778e-12,
+   "simultaneous_by_method": {
+    "plain": 984.6112334882722,
+    "penalty": 4.634382728974533,
+    "least throughput": 0.0009540524175773022,
+    "net sign": 6.685586331219684e-15
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9417174.72397361,
+   "emission": 85005.546752119,
+   "curtailment": 1057.7091009630717,
+   "max_violation": 3.6552246228983787e-06,
+   "simultaneous": 2.565179143379733e-06,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 1057.6452817642348,
+   "simultaneous_by_method": {
+    "plain": 2213.197257321719,
+    "penalty": 2250.4055669224936,
+    "least throughput": 2277.8817126928548,
+    "binary": 2.565179143379733e-06
+   }
+  }
+ },
+ "118|50|storage 20% / 4 h": {
+  "curtailment": {
+   "cost": 10033515.017225828,
+   "emission": 88619.21151881498,
+   "curtailment": 5.518843408935936e-07,
+   "max_violation": 7.325698202744804e-12,
+   "simultaneous": -7.1745594929871125e-12,
+   "status": "optimal",
+   "method": "least throughput",
+   "above_relaxed_bound": 9.998668701882707e-07,
+   "simultaneous_by_method": {
+    "plain": 2267.7399677360117,
+    "penalty": 1236.555494350472,
+    "least throughput": -7.1745594929871125e-12
+   }
+  },
+  "cost": {
+   "cost": 9372186.886229848,
+   "emission": 84569.68320403577,
+   "curtailment": 3.6238748180039693e-07,
+   "max_violation": 1.000444171950221e-11,
+   "simultaneous": 2.648804896523368e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.648804896523368e-07
+   }
+  },
+  "emission": {
+   "cost": 9372348.446088398,
+   "emission": 84568.09586732872,
+   "curtailment": 3.3327160053886473e-07,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 2.522669624262868e-07,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 2.522669624262868e-07
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9373416.045090675,
+   "emission": 84581.9379846067,
+   "curtailment": 0.006942945848777526,
+   "max_violation": 6.796285177034829e-07,
+   "simultaneous": -3.152472892363253e-07,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.00025236309352294484,
+   "simultaneous_by_method": {
+    "plain": 0.011145640274804035,
+    "penalty": 0.015337447910497331,
+    "least throughput": 0.004357480780025984,
+    "binary": -3.152472892363253e-07
+   }
+  }
+ },
+ "118|50|Pmin x 0.75": {
+  "curtailment": {
+   "cost": 10143454.373986643,
+   "emission": 89010.68831767506,
+   "curtailment": -1.556545225867012e-05,
+   "max_violation": 6.589289114344865e-07,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9206822.3367234,
+   "emission": 83807.41984597835,
+   "curtailment": 2.5810845727392007e-07,
+   "max_violation": 1.0913936421275139e-11,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 9207029.187622478,
+   "emission": 83805.3876328224,
+   "curtailment": 2.0036818568769377e-06,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9207568.898326786,
+   "emission": 83815.64306879742,
+   "curtailment": 0.0009667758361047163,
+   "max_violation": 5.275069270282984e-11,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|50|Pmin x 0.5": {
+  "curtailment": {
+   "cost": 10274696.498105649,
+   "emission": 90237.45565623362,
+   "curtailment": -1.0555050039329217e-05,
+   "max_violation": 4.4697526391246356e-07,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 9033966.733106466,
+   "emission": 82935.9846152088,
+   "curtailment": 9.943337317963596e-07,
+   "max_violation": 1.0913936421275139e-11,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 9034232.972085346,
+   "emission": 82933.48197132692,
+   "curtailment": 3.5692210076376796e-07,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 9034659.589778535,
+   "emission": 82943.31202820613,
+   "curtailment": 0.001315391502203056,
+   "max_violation": 6.548361852765083e-11,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|70|no storage": {
+  "curtailment": {
+   "cost": 9315819.667191345,
+   "emission": 82487.65001499829,
+   "curtailment": 9587.899002296763,
+   "max_violation": 5.773708835477009e-07,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 8969488.75272417,
+   "emission": 80737.96670376856,
+   "curtailment": 9587.899230853334,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 8969597.679146528,
+   "emission": 80736.89538434074,
+   "curtailment": 9587.899291117319,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8970880.492856741,
+   "emission": 80752.27688589456,
+   "curtailment": 9588.828525923944,
+   "max_violation": 9.804352885112166e-10,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|70|storage 5% / 2 h": {
+  "curtailment": {
+   "cost": 9300584.111013476,
+   "emission": 82321.06213152976,
+   "curtailment": 8401.511056907797,
+   "max_violation": 1.5484420146094635e-07,
+   "simultaneous": 5.0173055785244815e-08,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.028785625263122686,
+   "simultaneous_by_method": {
+    "plain": 594.6732508264901,
+    "penalty": 597.4887444541655,
+    "least throughput": 593.2559154744879,
+    "binary": 5.0173055785244815e-08
+   }
+  },
+  "cost": {
+   "cost": 8938385.776814744,
+   "emission": 80439.34155750586,
+   "curtailment": 8558.28388242353,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 2.3601729374285127e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -9.931733763665587e-13,
+   "simultaneous_by_method": {
+    "plain": 297.8356894911179,
+    "penalty": 257.0262212770317,
+    "least throughput": Infinity,
+    "net sign": 2.3601729374285127e-16
+   }
+  },
+  "emission": {
+   "cost": 8938494.69689223,
+   "emission": 80438.27020265689,
+   "curtailment": 8557.515264711827,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 1.779399959963226e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -1.7087145258532635e-10,
+   "simultaneous_by_method": {
+    "plain": 298.3253825173124,
+    "penalty": 0.02163963433617085,
+    "least throughput": Infinity,
+    "net sign": 1.779399959963226e-15
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8939256.876935925,
+   "emission": 80449.49622746308,
+   "curtailment": 8401.681385493608,
+   "max_violation": 1.3294778255519047e-06,
+   "simultaneous": 1.2730758959084117e-05,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.028737447757915716,
+   "simultaneous_by_method": {
+    "plain": 558.4598429407753,
+    "penalty": 558.5912067456759,
+    "least throughput": 557.9132750764105,
+    "binary": 1.2730758959084117e-05
+   }
+  }
+ },
+ "118|70|storage 5% / 4 h": {
+  "curtailment": {
+   "cost": 9306927.395598419,
+   "emission": 82340.57877623921,
+   "curtailment": 7776.738197786448,
+   "max_violation": 7.519247446907684e-07,
+   "simultaneous": 3.4561915236562377e-07,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.02884546030419253,
+   "simultaneous_by_method": {
+    "plain": 575.2690747295907,
+    "penalty": 556.3213618786921,
+    "least throughput": 586.630894588785,
+    "binary": 3.4561915236562377e-07
+   }
+  },
+  "cost": {
+   "cost": 8918009.439518366,
+   "emission": 80243.30600716214,
+   "curtailment": 7936.136524785455,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 3.4217291621484354e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -6.464975892681587e-10,
+   "simultaneous_by_method": {
+    "plain": 266.81556083363864,
+    "penalty": 262.64883520189767,
+    "least throughput": Infinity,
+    "net sign": 3.4217291621484354e-16
+   }
+  },
+  "emission": {
+   "cost": 8918128.881120378,
+   "emission": 80242.13228587754,
+   "curtailment": 7936.136522530169,
+   "max_violation": 6.366462912410498e-12,
+   "simultaneous": 9.296056457050917e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -7.760298971191369e-10,
+   "simultaneous_by_method": {
+    "plain": 298.79100775884257,
+    "penalty": 0.3163377238049898,
+    "least throughput": Infinity,
+    "net sign": 9.296056457050917e-16
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8919447.498281151,
+   "emission": 80258.31248688337,
+   "curtailment": 7778.162029362975,
+   "max_violation": 1.4160472527967211e-05,
+   "simultaneous": 1.605254290494592e-05,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.028989350907432265,
+   "simultaneous_by_method": {
+    "plain": 523.0622891640485,
+    "penalty": 523.0029322024659,
+    "least throughput": 491.2398566824951,
+    "binary": 1.605254290494592e-05
+   }
+  }
+ },
+ "118|70|storage 10% / 2 h": {
+  "curtailment": {
+   "cost": 9305010.964617556,
+   "emission": 82320.52958804833,
+   "curtailment": 7638.534025616748,
+   "max_violation": 6.781556294299662e-08,
+   "simultaneous": 1.91254151415125e-08,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.08406125918745073,
+   "simultaneous_by_method": {
+    "plain": 1177.2930941041295,
+    "penalty": 1279.758103361548,
+    "least throughput": 1111.9008618886076,
+    "binary": 1.91254151415125e-08
+   }
+  },
+  "cost": {
+   "cost": 8917787.955771618,
+   "emission": 80240.7411988393,
+   "curtailment": 7817.740781978841,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 6.290350242167274e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 3.100444272996587e-12,
+   "simultaneous_by_method": {
+    "plain": 571.2160468891891,
+    "penalty": 508.8178893779886,
+    "least throughput": Infinity,
+    "net sign": 6.290350242167274e-16
+   }
+  },
+  "emission": {
+   "cost": 8917896.875548955,
+   "emission": 80239.6698427576,
+   "curtailment": 7818.797098817977,
+   "max_violation": 1.2732925824820995e-11,
+   "simultaneous": 8.89639790457707e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -9.68330207761973e-12,
+   "simultaneous_by_method": {
+    "plain": 558.660154770981,
+    "penalty": 0.46010956410943377,
+    "least throughput": Infinity,
+    "net sign": 8.89639790457707e-16
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8918953.889881171,
+   "emission": 80253.38612078503,
+   "curtailment": 7644.943599487822,
+   "max_violation": 5.42831818501701e-06,
+   "simultaneous": 9.727806135415859e-06,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.08482978824991111,
+   "simultaneous_by_method": {
+    "plain": 1149.8951473105917,
+    "penalty": 1149.8616783147493,
+    "least throughput": 1144.2447106264542,
+    "binary": 9.727806135415859e-06
+   }
+  }
+ },
+ "118|70|storage 10% / 4 h": {
+  "curtailment": {
+   "cost": 9336003.386917451,
+   "emission": 82494.45030298622,
+   "curtailment": 6305.033930046255,
+   "max_violation": 7.631115295225754e-09,
+   "simultaneous": 4.751679543210114e-09,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.08134049022540268,
+   "simultaneous_by_method": {
+    "plain": 1181.9776740660363,
+    "penalty": 1277.71937397986,
+    "least throughput": 973.7450245588598,
+    "binary": 4.751679543210114e-09
+   }
+  },
+  "cost": {
+   "cost": 8878295.983553736,
+   "emission": 79863.90479737785,
+   "curtailment": 6461.2969497703725,
+   "max_violation": 8.185452315956354e-12,
+   "simultaneous": 3.473433333764908e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -9.937587602493286e-11,
+   "simultaneous_by_method": {
+    "plain": 556.6674295504026,
+    "penalty": 492.563555394435,
+    "least throughput": 0.0017260503316663294,
+    "net sign": 3.473433333764908e-15
+   }
+  },
+  "emission": {
+   "cost": 8878420.61225785,
+   "emission": 79862.68878282905,
+   "curtailment": 6459.936771293804,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 1.491970395603441e-14,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 3.0719214041334264e-10,
+   "simultaneous_by_method": {
+    "plain": 580.3605805342411,
+    "penalty": 0.3420495170717048,
+    "least throughput": 0.001717509973683323,
+    "net sign": 1.491970395603441e-14
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8879305.12480577,
+   "emission": 79873.89678665897,
+   "curtailment": 6305.384994414653,
+   "max_violation": 2.8450478160973157e-06,
+   "simultaneous": 3.167391807622447e-05,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.08119307475638994,
+   "simultaneous_by_method": {
+    "plain": 1115.30242404323,
+    "penalty": 1116.1344081679204,
+    "least throughput": 1085.1686475167799,
+    "binary": 3.167391807622447e-05
+   }
+  }
+ },
+ "118|70|storage 20% / 2 h": {
+  "curtailment": {
+   "cost": 9312380.253116215,
+   "emission": 82381.5708288519,
+   "curtailment": 6217.797466106203,
+   "max_violation": 3.915006345778238e-07,
+   "simultaneous": 1.057850880897482e-07,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.29381401897177384,
+   "simultaneous_by_method": {
+    "plain": 2396.4283831432867,
+    "penalty": 2559.7115789733675,
+    "least throughput": 2464.1322096682643,
+    "binary": 1.057850880897482e-07
+   }
+  },
+  "cost": {
+   "cost": 8878295.983170234,
+   "emission": 79863.90479294525,
+   "curtailment": 6427.905606334051,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 2.9888101012896493e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 1.2900621985820386e-10,
+   "simultaneous_by_method": {
+    "plain": 1488.3741262631568,
+    "penalty": 1388.674411792244,
+    "least throughput": Infinity,
+    "net sign": 2.9888101012896493e-15
+   }
+  },
+  "emission": {
+   "cost": 8878420.605919216,
+   "emission": 79862.68875425943,
+   "curtailment": 6428.691115880095,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 5.2492621550529894e-15,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 5.628154581163564e-12,
+   "simultaneous_by_method": {
+    "plain": 1411.359719568049,
+    "penalty": 3.315962079384621,
+    "least throughput": 0.0009882992886758961,
+    "net sign": 5.2492621550529894e-15
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8879296.19748576,
+   "emission": 79873.5498913746,
+   "curtailment": 6218.005201624938,
+   "max_violation": 1.8988543035455471e-06,
+   "simultaneous": 2.1482880948653187e-05,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.29372674957476996,
+   "simultaneous_by_method": {
+    "plain": 2389.1686521233028,
+    "penalty": 2386.1592541073264,
+    "least throughput": 2390.4374428382216,
+    "binary": 2.1482880948653187e-05
+   }
+  }
+ },
+ "118|70|storage 20% / 4 h": {
+  "curtailment": {
+   "cost": 9335925.726680115,
+   "emission": 82473.96561210843,
+   "curtailment": 3605.0426826593866,
+   "max_violation": 1.402859197696671e-07,
+   "simultaneous": 5.6133057022205285e-08,
+   "status": "optimal",
+   "method": "binary",
+   "above_relaxed_bound": 0.5179994281759343,
+   "simultaneous_by_method": {
+    "plain": 2420.757693819686,
+    "penalty": 2560.291322771097,
+    "least throughput": 2226.93009652707,
+    "binary": 5.6133057022205285e-08
+   }
+  },
+  "cost": {
+   "cost": 8800315.010294147,
+   "emission": 79120.72373097349,
+   "curtailment": 3729.698283126282,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 8.836179292317009e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": 6.93346954011067e-11,
+   "simultaneous_by_method": {
+    "plain": 1334.294034196626,
+    "penalty": 1256.5165720494008,
+    "least throughput": 0.0012431912769900386,
+    "net sign": 8.836179292317009e-16
+   }
+  },
+  "emission": {
+   "cost": 8800436.488276634,
+   "emission": 79119.550472828,
+   "curtailment": 3884.594765383532,
+   "max_violation": 6.366462912410498e-12,
+   "simultaneous": 8.8082621292441e-16,
+   "status": "optimal",
+   "method": "net sign",
+   "above_relaxed_bound": -4.337924457054257e-10,
+   "simultaneous_by_method": {
+    "plain": 1274.1335412575038,
+    "penalty": 19.958911801775315,
+    "least throughput": Infinity,
+    "net sign": 8.8082621292441e-16
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8801287.04767493,
+   "emission": 79130.39943105771,
+   "curtailment": 3605.564774833642,
+   "max_violation": 5.0708093726910395e-06,
+   "simultaneous": 5.6709265914185184e-05,
+   "status": "optimal_inaccurate",
+   "method": "binary",
+   "above_relaxed_bound": 0.5176110843862297,
+   "simultaneous_by_method": {
+    "plain": 2350.2309659135108,
+    "penalty": 2351.910855169907,
+    "least throughput": 2345.193980609072,
+    "binary": 5.6709265914185184e-05
+   }
+  }
+ },
+ "118|70|Pmin x 0.75": {
+  "curtailment": {
+   "cost": 9266403.18092287,
+   "emission": 81442.00949813766,
+   "curtailment": 867.6697409098044,
+   "max_violation": 9.125415090238675e-09,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 8529482.540474257,
+   "emission": 77354.89584325645,
+   "curtailment": 867.6697771952129,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 8529631.309245575,
+   "emission": 77353.37657890985,
+   "curtailment": 867.6697431089742,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8530039.21782752,
+   "emission": 77360.81256895761,
+   "curtailment": 867.688182618404,
+   "max_violation": 8.731149137020111e-11,
+   "simultaneous": 0.0,
+   "status": "optimal_inaccurate",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ },
+ "118|70|Pmin x 0.5": {
+  "curtailment": {
+   "cost": 9482357.232600294,
+   "emission": 82909.98652632684,
+   "curtailment": -1.2905480161862215e-05,
+   "max_violation": 5.415959094534628e-07,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "cost": {
+   "cost": 8311471.862870888,
+   "emission": 76048.61034367903,
+   "curtailment": 1.0291796570527367e-06,
+   "max_violation": 9.094947017729282e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "emission": {
+   "cost": 8311688.892984659,
+   "emission": 76046.50612261318,
+   "curtailment": 1.4690526768390555e-06,
+   "max_violation": 7.275957614183426e-12,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  },
+  "least_cost_curtailment": {
+   "cost": 8311639.2175518535,
+   "emission": 76050.35890945581,
+   "curtailment": 0.0007173357832925831,
+   "max_violation": 5.275069270282984e-11,
+   "simultaneous": 0.0,
+   "status": "optimal",
+   "method": "plain",
+   "above_relaxed_bound": 0.0,
+   "simultaneous_by_method": {
+    "plain": 0.0
+   }
+  }
+ }
+}

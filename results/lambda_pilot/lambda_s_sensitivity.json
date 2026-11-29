@@ -1,0 +1,796 @@
+{
+ "scales": {
+  "30": {
+   "coefficients": 9539.54227072813,
+   "0.25x": 575.6418406828227,
+   "4x": 9210.269450925163,
+   "1x (exact optima)": 2302.567362731291
+  },
+  "70": {
+   "coefficients": 9539.54227072813,
+   "0.25x": 699.1920037489866,
+   "4x": 11187.072059983786,
+   "1x (exact optima)": 2796.7680149959465
+  }
+ },
+ "groups": {
+  "Low (30%)|Deterministic": {
+   "medians": {
+    "HADE-NS|cost gap (%)": {
+     "0.25x": 1.794985129796789,
+     "1x (exact optima)": 1.8606462569476623,
+     "4x": 1.8132020786684633,
+     "coefficients": 1.7052353488251293,
+     "original": 9.036572254485531
+    },
+    "NSGA-II|cost gap (%)": {
+     "0.25x": 4.767885372828539,
+     "1x (exact optima)": 5.417011058707722,
+     "4x": 4.779714401244961,
+     "coefficients": 4.753602636513687,
+     "original": 10.016138038831812
+    },
+    "MOPSO|cost gap (%)": {
+     "0.25x": 2.8916516210738097,
+     "1x (exact optima)": 2.6900859229653684,
+     "4x": 2.1515152301178286,
+     "coefficients": 2.28377115374514,
+     "original": 8.957719955928889
+    },
+    "MOEA/D|cost gap (%)": {
+     "0.25x": 3.6162695137003986,
+     "1x (exact optima)": 3.7894944209780013,
+     "4x": 3.846612480228917,
+     "coefficients": 3.5636363266270954,
+     "original": 8.057047748028445
+    },
+    "HADE-NS|emission gap (%)": {
+     "0.25x": 2.6385843422685573,
+     "1x (exact optima)": 2.492909443900704,
+     "4x": 2.5073759159527587,
+     "coefficients": 2.431043674808342,
+     "original": 5.115984362080939
+    },
+    "NSGA-II|emission gap (%)": {
+     "0.25x": 5.0167270655953615,
+     "1x (exact optima)": 4.6938398233731915,
+     "4x": 4.657879277547905,
+     "coefficients": 5.190963235471424,
+     "original": 8.870994609611138
+    },
+    "MOPSO|emission gap (%)": {
+     "0.25x": 3.6100415490729287,
+     "1x (exact optima)": 3.9548742802643644,
+     "4x": 3.897757718310335,
+     "coefficients": 3.8061241757921915,
+     "original": 2.6558738148443783
+    },
+    "MOEA/D|emission gap (%)": {
+     "0.25x": 6.720763425925491,
+     "1x (exact optima)": 6.920001846623725,
+     "4x": 5.427336022423789,
+     "coefficients": 6.6502047962241795,
+     "original": 5.963662376720757
+    },
+    "HADE-NS|curtailment above floor (MWh)": {
+     "0.25x": 4.973799150320701e-14,
+     "1x (exact optima)": 5.684341886080802e-14,
+     "4x": 4.973799150320701e-14,
+     "coefficients": 5.3290705182007514e-14,
+     "original": 15.945282381811003
+    },
+    "NSGA-II|curtailment above floor (MWh)": {
+     "0.25x": 52.05200913016873,
+     "1x (exact optima)": 53.53645515400013,
+     "4x": 58.085436584681254,
+     "coefficients": 43.4213307320221,
+     "original": 6.933293849773369
+    },
+    "MOPSO|curtailment above floor (MWh)": {
+     "0.25x": 6.039613253960852e-14,
+     "1x (exact optima)": 5.5067062021407764e-14,
+     "4x": 6.039613253960852e-14,
+     "coefficients": 5.684341886080802e-14,
+     "original": 2.462619037577859
+    },
+    "MOEA/D|curtailment above floor (MWh)": {
+     "0.25x": 7.815970093361102e-14,
+     "1x (exact optima)": 8.839097157344739,
+     "4x": 6.750155989720952e-14,
+     "coefficients": 6.572520305780927e-14,
+     "original": 4.525836667563237
+    },
+    "HADE-NS|HV": {
+     "0.25x": 0.9036153459923444,
+     "1x (exact optima)": 0.9053666483077561,
+     "4x": 0.9056613445365718,
+     "coefficients": 0.9072045898785849,
+     "original": 0.6987077253376626
+    },
+    "NSGA-II|HV": {
+     "0.25x": 0.5801661533392724,
+     "1x (exact optima)": 0.5637803901446873,
+     "4x": 0.5542168635285429,
+     "coefficients": 0.648578804521609,
+     "original": 0.6386741261474156
+    },
+    "MOPSO|HV": {
+     "0.25x": 0.8002057576722652,
+     "1x (exact optima)": 0.8204870944444794,
+     "4x": 0.8300546808232638,
+     "coefficients": 0.8449534897459914,
+     "original": 0.7735254308375139
+    },
+    "MOEA/D|HV": {
+     "0.25x": 0.8123142422273767,
+     "1x (exact optima)": 0.7746520130560102,
+     "4x": 0.835746984612888,
+     "coefficients": 0.8089625357912402,
+     "original": 0.750594741083095
+    },
+    "HADE-NS|IGD+": {
+     "0.25x": 0.03964045812284029,
+     "1x (exact optima)": 0.039098669885350684,
+     "4x": 0.039525882731760095,
+     "coefficients": 0.03756067700748196,
+     "original": 0.2118746913390409
+    },
+    "NSGA-II|IGD+": {
+     "0.25x": 0.15789615061033702,
+     "1x (exact optima)": 0.172860895586062,
+     "4x": 0.15053104943724707,
+     "coefficients": 0.1410327211509716,
+     "original": 0.2397691661326415
+    },
+    "MOPSO|IGD+": {
+     "0.25x": 0.068276414852698,
+     "1x (exact optima)": 0.061585177327413594,
+     "4x": 0.05551708754372421,
+     "coefficients": 0.05318802211574136,
+     "original": 0.21396168358123974
+    },
+    "MOEA/D|IGD+": {
+     "0.25x": 0.07790919310697042,
+     "1x (exact optima)": 0.08196359861351882,
+     "4x": 0.08267647964489605,
+     "coefficients": 0.07865650582664896,
+     "original": 0.17889020029110275
+    }
+   },
+   "kruskal": {
+    "HADE-NS|cost gap (%)": {
+     "p": 0.09275214267747449,
+     "p_holm": 0.27825642803242345,
+     "sig_holm": false
+    },
+    "NSGA-II|cost gap (%)": {
+     "p": 0.13444041554060954,
+     "p_holm": 0.27825642803242345,
+     "sig_holm": false
+    },
+    "MOPSO|cost gap (%)": {
+     "p": 0.0013742220513082394,
+     "p_holm": 0.0054968882052329575,
+     "sig_holm": true
+    },
+    "MOEA/D|cost gap (%)": {
+     "p": 0.9403432454781812,
+     "p_holm": 0.9403432454781812,
+     "sig_holm": false
+    },
+    "HADE-NS|emission gap (%)": {
+     "p": 0.9276919876429647,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "NSGA-II|emission gap (%)": {
+     "p": 0.7617916918542106,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "MOPSO|emission gap (%)": {
+     "p": 0.16689893779360973,
+     "p_holm": 0.6675957511744389,
+     "sig_holm": false
+    },
+    "MOEA/D|emission gap (%)": {
+     "p": 0.39320728260897553,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "HADE-NS|curtailment above floor (MWh)": {
+     "p": 0.33611217791367487,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "NSGA-II|curtailment above floor (MWh)": {
+     "p": 0.9842733653803499,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "MOPSO|curtailment above floor (MWh)": {
+     "p": 0.4275923141343623,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "MOEA/D|curtailment above floor (MWh)": {
+     "p": 0.9933457291528996,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "HADE-NS|HV": {
+     "p": 0.5477790738196933,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "NSGA-II|HV": {
+     "p": 0.9967029254378019,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "MOPSO|HV": {
+     "p": 0.011441808437617842,
+     "p_holm": 0.04576723375047137,
+     "sig_holm": true
+    },
+    "MOEA/D|HV": {
+     "p": 0.5554736299987544,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "HADE-NS|IGD+": {
+     "p": 0.10831143606364715,
+     "p_holm": 0.3249343081909415,
+     "sig_holm": false
+    },
+    "NSGA-II|IGD+": {
+     "p": 0.8722856743609223,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "MOPSO|IGD+": {
+     "p": 0.008676674447607943,
+     "p_holm": 0.03470669779043177,
+     "sig_holm": true
+    },
+    "MOEA/D|IGD+": {
+     "p": 0.8646823592195635,
+     "p_holm": 1.0,
+     "sig_holm": false
+    }
+   },
+   "ranking": {
+    "0.25x": {
+     "HV": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "1x (exact optima)": {
+     "HV": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "4x": {
+     "HV": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "coefficients": {
+     "HV": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    }
+   },
+   "hade_ns_best": {
+    "0.25x": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    },
+    "1x (exact optima)": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    },
+    "4x": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    },
+    "coefficients": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    }
+   },
+   "price_vs_original": {
+    "0.25x": {
+     "cost_gap_significantly_lower": 4,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "lower",
+      "MOPSO": "higher",
+      "MOEA/D": "higher"
+     }
+    },
+    "1x (exact optima)": {
+     "cost_gap_significantly_lower": 4,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "lower",
+      "MOPSO": "higher*",
+      "MOEA/D": "higher"
+     }
+    },
+    "4x": {
+     "cost_gap_significantly_lower": 4,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "lower",
+      "MOPSO": "higher",
+      "MOEA/D": "higher"
+     }
+    },
+    "coefficients": {
+     "cost_gap_significantly_lower": 4,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "higher",
+      "MOPSO": "higher*",
+      "MOEA/D": "higher"
+     }
+    }
+   },
+   "infeasible": 0
+  },
+  "Ultra-High (70%)|Deterministic": {
+   "medians": {
+    "HADE-NS|cost gap (%)": {
+     "0.25x": 1.886414738569131,
+     "1x (exact optima)": 2.1119370474361965,
+     "4x": 1.8555978051304045,
+     "coefficients": 1.6796532008429121,
+     "original": 7.047593418155163
+    },
+    "NSGA-II|cost gap (%)": {
+     "0.25x": 8.323373235748942,
+     "1x (exact optima)": 6.08302978997064,
+     "4x": 7.614523915085314,
+     "coefficients": 6.7062182522495295,
+     "original": 7.8474689821903425
+    },
+    "MOPSO|cost gap (%)": {
+     "0.25x": 2.893715891083226,
+     "1x (exact optima)": 2.7408228139990554,
+     "4x": 3.0563835132294215,
+     "coefficients": 2.4760091295525366,
+     "original": 7.691507454977209
+    },
+    "MOEA/D|cost gap (%)": {
+     "0.25x": 3.046298186489038,
+     "1x (exact optima)": 3.1323253890435443,
+     "4x": 3.4687991526761053,
+     "coefficients": 2.784073773856499,
+     "original": 7.4029349128354465
+    },
+    "HADE-NS|emission gap (%)": {
+     "0.25x": 2.879049032051062,
+     "1x (exact optima)": 3.1758505739776233,
+     "4x": 2.88382859188,
+     "coefficients": 3.250472013771011,
+     "original": 4.481173744471601
+    },
+    "NSGA-II|emission gap (%)": {
+     "0.25x": 7.93785789482121,
+     "1x (exact optima)": 7.70255611622469,
+     "4x": 7.8502215275010006,
+     "coefficients": 7.847451021364382,
+     "original": 6.124630050037705
+    },
+    "MOPSO|emission gap (%)": {
+     "0.25x": 3.0766364256901158,
+     "1x (exact optima)": 4.852013269322509,
+     "4x": 4.604083481235033,
+     "coefficients": 4.306244244534641,
+     "original": 1.7966742682306247
+    },
+    "MOEA/D|emission gap (%)": {
+     "0.25x": 6.8278055068937915,
+     "1x (exact optima)": 6.360847767659927,
+     "4x": 6.654432604724281,
+     "coefficients": 5.907313790535962,
+     "original": 4.229666145287259
+    },
+    "HADE-NS|curtailment above floor (MWh)": {
+     "0.25x": 0.0,
+     "1x (exact optima)": 1.4210854715202004e-14,
+     "4x": 1.4210854715202004e-14,
+     "coefficients": 0.0,
+     "original": 15.758555691708807
+    },
+    "NSGA-II|curtailment above floor (MWh)": {
+     "0.25x": 120.28428158766937,
+     "1x (exact optima)": 82.27079342425837,
+     "4x": 130.60683693082927,
+     "coefficients": 109.41695676656872,
+     "original": 13.527775111919908
+    },
+    "MOPSO|curtailment above floor (MWh)": {
+     "0.25x": 2.842170943040401e-14,
+     "1x (exact optima)": 1.4210854715202004e-14,
+     "4x": 23.686,
+     "coefficients": 2.842170943040401e-14,
+     "original": 0.6847739767739895
+    },
+    "MOEA/D|curtailment above floor (MWh)": {
+     "0.25x": 2.1316282072803006e-14,
+     "1x (exact optima)": 2.1316282072803006e-14,
+     "4x": 23.686000000000007,
+     "coefficients": 2.842170943040401e-14,
+     "original": 5.685755619467564
+    },
+    "HADE-NS|HV": {
+     "0.25x": 0.7683424958715932,
+     "1x (exact optima)": 0.769891287811083,
+     "4x": 0.792538086165274,
+     "coefficients": 0.7684268815478972,
+     "original": 0.6021945920940566
+    },
+    "NSGA-II|HV": {
+     "0.25x": 0.08332811255558213,
+     "1x (exact optima)": 0.26892316466316224,
+     "4x": 0.08910311133003032,
+     "coefficients": 0.1426328724442048,
+     "original": 0.54575530434146
+    },
+    "MOPSO|HV": {
+     "0.25x": 0.6992628360434958,
+     "1x (exact optima)": 0.6458513974940245,
+     "4x": 0.5495239126888629,
+     "coefficients": 0.6598662476647523,
+     "original": 0.7560980554923675
+    },
+    "MOEA/D|HV": {
+     "0.25x": 0.5942203208796422,
+     "1x (exact optima)": 0.6692833837227281,
+     "4x": 0.5199385920596175,
+     "coefficients": 0.693341451967129,
+     "original": 0.6678850630454134
+    },
+    "HADE-NS|IGD+": {
+     "0.25x": 0.05244820578735929,
+     "1x (exact optima)": 0.05487548675676894,
+     "4x": 0.04986088362253345,
+     "coefficients": 0.04903175241744255,
+     "original": 0.2012342729634457
+    },
+    "NSGA-II|IGD+": {
+     "0.25x": 0.31139466384107106,
+     "1x (exact optima)": 0.20603287774712364,
+     "4x": 0.2843946827134255,
+     "coefficients": 0.24741098512450035,
+     "original": 0.23720970244960124
+    },
+    "MOPSO|IGD+": {
+     "0.25x": 0.08627760429974654,
+     "1x (exact optima)": 0.08066896844289712,
+     "4x": 0.10519682607454642,
+     "coefficients": 0.07707749156496484,
+     "original": 0.21352230519591942
+    },
+    "MOEA/D|IGD+": {
+     "0.25x": 0.09632147715617262,
+     "1x (exact optima)": 0.0860652072503291,
+     "4x": 0.1101040534240624,
+     "coefficients": 0.07218144845789558,
+     "original": 0.20832765689698135
+    }
+   },
+   "kruskal": {
+    "HADE-NS|cost gap (%)": {
+     "p": 0.17176142831169572,
+     "p_holm": 0.6870457132467829,
+     "sig_holm": false
+    },
+    "NSGA-II|cost gap (%)": {
+     "p": 0.22877896323102015,
+     "p_holm": 0.6870457132467829,
+     "sig_holm": false
+    },
+    "MOPSO|cost gap (%)": {
+     "p": 0.7102294660196571,
+     "p_holm": 0.7102294660196571,
+     "sig_holm": false
+    },
+    "MOEA/D|cost gap (%)": {
+     "p": 0.33560761362238467,
+     "p_holm": 0.6870457132467829,
+     "sig_holm": false
+    },
+    "HADE-NS|emission gap (%)": {
+     "p": 0.852498155106483,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "NSGA-II|emission gap (%)": {
+     "p": 0.6762042144829001,
+     "p_holm": 1.0,
+     "sig_holm": false
+    },
+    "MOPSO|emission gap (%)": {
+     "p": 0.005709642759459456,
+     "p_holm": 0.022838571037837825,
+     "sig_holm": true
+    },
+    "MOEA/D|emission gap (%)": {
+     "p": 0.1973949304056986,
+     "p_holm": 0.5921847912170959,
+     "sig_holm": false
+    },
+    "HADE-NS|curtailment above floor (MWh)": {
+     "p": 0.25427105339301265,
+     "p_holm": 0.9292007283538445,
+     "sig_holm": false
+    },
+    "NSGA-II|curtailment above floor (MWh)": {
+     "p": 0.23230018208846112,
+     "p_holm": 0.9292007283538445,
+     "sig_holm": false
+    },
+    "MOPSO|curtailment above floor (MWh)": {
+     "p": 0.29537004330117017,
+     "p_holm": 0.9292007283538445,
+     "sig_holm": false
+    },
+    "MOEA/D|curtailment above floor (MWh)": {
+     "p": 0.32281918745495475,
+     "p_holm": 0.9292007283538445,
+     "sig_holm": false
+    },
+    "HADE-NS|HV": {
+     "p": 0.5206052498751323,
+     "p_holm": 0.8969932185245417,
+     "sig_holm": false
+    },
+    "NSGA-II|HV": {
+     "p": 0.22857195540128641,
+     "p_holm": 0.6857158662038593,
+     "sig_holm": false
+    },
+    "MOPSO|HV": {
+     "p": 0.44849660926227086,
+     "p_holm": 0.8969932185245417,
+     "sig_holm": false
+    },
+    "MOEA/D|HV": {
+     "p": 0.05908173750143993,
+     "p_holm": 0.23632695000575973,
+     "sig_holm": false
+    },
+    "HADE-NS|IGD+": {
+     "p": 0.39502201967216133,
+     "p_holm": 0.7900440393443227,
+     "sig_holm": false
+    },
+    "NSGA-II|IGD+": {
+     "p": 0.18211391520596176,
+     "p_holm": 0.6930700569208107,
+     "sig_holm": false
+    },
+    "MOPSO|IGD+": {
+     "p": 0.828252095833169,
+     "p_holm": 0.828252095833169,
+     "sig_holm": false
+    },
+    "MOEA/D|IGD+": {
+     "p": 0.17326751423020267,
+     "p_holm": 0.6930700569208107,
+     "sig_holm": false
+    }
+   },
+   "ranking": {
+    "0.25x": {
+     "HV": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "1x (exact optima)": {
+     "HV": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "4x": {
+     "HV": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "coefficients": {
+     "HV": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ],
+     "cost gap (%)": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "IGD+": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    }
+   },
+   "hade_ns_best": {
+    "0.25x": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    },
+    "1x (exact optima)": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    },
+    "4x": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    },
+    "coefficients": {
+     "HV": 3,
+     "cost gap (%)": 3,
+     "IGD+": 3
+    }
+   },
+   "price_vs_original": {
+    "0.25x": {
+     "cost_gap_significantly_lower": 3,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "lower*",
+      "MOPSO": "lower*",
+      "MOEA/D": "lower*"
+     }
+    },
+    "1x (exact optima)": {
+     "cost_gap_significantly_lower": 4,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "lower*",
+      "MOPSO": "lower*",
+      "MOEA/D": "higher"
+     }
+    },
+    "4x": {
+     "cost_gap_significantly_lower": 3,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "lower*",
+      "MOPSO": "lower*",
+      "MOEA/D": "lower"
+     }
+    },
+    "coefficients": {
+     "cost_gap_significantly_lower": 3,
+     "hv": {
+      "HADE-NS": "higher*",
+      "NSGA-II": "lower*",
+      "MOPSO": "lower*",
+      "MOEA/D": "higher"
+     }
+    }
+   },
+   "infeasible": 0
+  }
+ }
+}

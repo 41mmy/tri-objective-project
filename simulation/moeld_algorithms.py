@@ -125,13 +125,15 @@ def select_survivors(obj, cv, k):
 def init_population(prob, n, rng):
     S = prob.S
     X = rng.uniform(S.LOWER, S.UPPER, (n, S.DIM))
+    if S.decoder:
+        return prob.repair(X)
     for i in range(n // 2):
         P = np.empty((S.N_GEN, S.HOURS))
         for t in range(S.HOURS):
             need = np.clip(prob.demand[t] - prob.re_eff[t], S.TOTAL_PMIN, S.TOTAL_PMAX)
             share = rng.dirichlet(np.ones(S.N_GEN))
             P[:, t] = S.P_MIN + share * (need - S.TOTAL_PMIN) + rng.randn(S.N_GEN) * (S.P_MAX - S.P_MIN) * 0.05
-        X[i] = np.clip(P, S.P_MIN[:, None], S.P_MAX[:, None]).ravel()
+        X[i, :P.size] = np.clip(P, S.P_MIN[:, None], S.P_MAX[:, None]).ravel()
     return prob.repair(X)
 
 
@@ -210,10 +212,10 @@ def _tournament(rank, crowd, cv, k, rng):
     return np.where(a_wins, a, b)
 
 
-def nsga2(prob, seed, eta_c=20, pc=0.9, p_var=0.5, eta_m=20):
+def nsga2(prob, seed, eta_c=20, pc=0.9, p_var=0.5, eta_m=20, pm=None):
     S, rng, t0 = prob.S, np.random.RandomState(seed), time.time()
     N, D = S.pop_size, S.DIM
-    pm = 1.0 / D
+    pm = 1.0 / D if pm is None else pm
     pop = init_population(prob, N, rng)
     obj, cv = prob.evaluate(pop)
     scale = np.maximum(np.abs(obj).max(axis=0), 1e-9)

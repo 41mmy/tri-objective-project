@@ -1,0 +1,1849 @@
+{
+ "system": "30",
+ "mode": "Deterministic",
+ "n_seeds": 30,
+ "emission_scale_s": 9539.54227072813,
+ "groups": {
+  "Low (30%)|Deterministic": {
+   "medians": {
+    "HADE-NS|price": {
+     "cost gap (%)": 1.6968514933094814,
+     "emission gap (%)": 2.5112814773451952,
+     "curtailment above floor (MWh)": 5.3290705182007514e-14,
+     "HV": 0.9060860255186913,
+     "IGD+": 0.03784664923177409
+    },
+    "HADE-NS|original": {
+     "cost gap (%)": 8.967221081805244,
+     "emission gap (%)": 5.694004059732361,
+     "curtailment above floor (MWh)": 13.50781182350656,
+     "HV": 0.6890443068710888,
+     "IGD+": 0.2131449408305392
+    },
+    "NSGA-II|price": {
+     "cost gap (%)": 4.9538640072271045,
+     "emission gap (%)": 5.079365174793704,
+     "curtailment above floor (MWh)": 57.52007321537175,
+     "HV": 0.5676131414462308,
+     "IGD+": 0.14853582436848578
+    },
+    "NSGA-II|original": {
+     "cost gap (%)": 9.969895320659138,
+     "emission gap (%)": 8.837029386389883,
+     "curtailment above floor (MWh)": 6.054450225053362,
+     "HV": 0.63925596398105,
+     "IGD+": 0.2396565478944063
+    },
+    "MOPSO|price": {
+     "cost gap (%)": 2.391709588408719,
+     "emission gap (%)": 3.97970789673201,
+     "curtailment above floor (MWh)": 6.039613253960852e-14,
+     "HV": 0.8366068116035081,
+     "IGD+": 0.056519213401787456
+    },
+    "MOPSO|original": {
+     "cost gap (%)": 8.832792988325112,
+     "emission gap (%)": 2.557795052159384,
+     "curtailment above floor (MWh)": 3.030556206652143,
+     "HV": 0.7792939484211046,
+     "IGD+": 0.20668336217729105
+    },
+    "MOEA/D|price": {
+     "cost gap (%)": 3.010585120974918,
+     "emission gap (%)": 7.0568940790714745,
+     "curtailment above floor (MWh)": 6.394884621840902e-14,
+     "HV": 0.813340870461912,
+     "IGD+": 0.06253141865563175
+    },
+    "MOEA/D|original": {
+     "cost gap (%)": 8.398475026041163,
+     "emission gap (%)": 5.932064932362291,
+     "curtailment above floor (MWh)": 4.947881177354702,
+     "HV": 0.7466586825136656,
+     "IGD+": 0.18548376950017514
+    },
+    "Random search|price": {
+     "cost gap (%)": 8.538413717384975,
+     "emission gap (%)": 8.845221478350329,
+     "curtailment above floor (MWh)": 124.63551007704515,
+     "HV": 0.19445011426420053,
+     "IGD+": 0.3183480072332783
+    },
+    "Random search|original": {
+     "cost gap (%)": 15.323539679015619,
+     "emission gap (%)": 20.92697736759125,
+     "curtailment above floor (MWh)": 330.97820019911836,
+     "HV": 0.0,
+     "IGD+": 0.6775222885035361
+    }
+   },
+   "ranking": {
+    "cost gap (%)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOEA/D",
+      "MOPSO",
+      "HADE-NS",
+      "NSGA-II"
+     ]
+    },
+    "emission gap (%)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "NSGA-II",
+      "MOEA/D"
+     ],
+     "original": [
+      "MOPSO",
+      "HADE-NS",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "curtailment above floor (MWh)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS"
+     ]
+    },
+    "HV": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II"
+     ]
+    },
+    "IGD+": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOEA/D",
+      "MOPSO",
+      "HADE-NS",
+      "NSGA-II"
+     ]
+    }
+   },
+   "encoding_tests": {
+    "cost gap (%)": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     }
+    },
+    "emission gap (%)": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOPSO": {
+      "p": 1.0936695631098952e-10,
+      "p_holm": 2.1873391262197904e-10,
+      "sig_holm": true,
+      "cliffs_delta": 0.9711111111111111,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOEA/D": {
+      "p": 2.7725719451275823e-05,
+      "p_holm": 2.7725719451275823e-05,
+      "sig_holm": true,
+      "cliffs_delta": 0.6311111111111111,
+      "magnitude": "large",
+      "better": "original"
+     }
+    },
+    "curtailment above floor (MWh)": {
+     "HADE-NS": {
+      "p": 2.7166645600250003e-11,
+      "p_holm": 1.0866658240100001e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 1.1077200748339126e-06,
+      "p_holm": 3.3231602245017378e-06,
+      "sig_holm": true,
+      "cliffs_delta": 0.7333333333333333,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 9.251078341692022e-06,
+      "p_holm": 1.8502156683384044e-05,
+      "sig_holm": true,
+      "cliffs_delta": -0.6666666666666666,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 0.026950123886468336,
+      "p_holm": 0.026950123886468336,
+      "sig_holm": true,
+      "cliffs_delta": -0.3333333333333333,
+      "magnitude": "medium",
+      "better": "price"
+     }
+    },
+    "HV": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 0.061451911011256986,
+      "p_holm": 0.061451911011256986,
+      "sig_holm": false,
+      "cliffs_delta": -0.2822222222222222,
+      "magnitude": "small",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 1.5291673925716366e-05,
+      "p_holm": 4.58750217771491e-05,
+      "sig_holm": true,
+      "cliffs_delta": 0.6511111111111111,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 0.00831460908674944,
+      "p_holm": 0.01662921817349888,
+      "sig_holm": true,
+      "cliffs_delta": 0.3977777777777778,
+      "magnitude": "medium",
+      "better": "price"
+     }
+    },
+    "IGD+": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 1.849994079491288e-08,
+      "p_holm": 1.849994079491288e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8466666666666667,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     }
+    }
+   },
+   "algorithm_tests_price": {
+    "cost gap (%)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.6897258539809896e-11,
+      "p_holm": 2.2138355123885937e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9955555555555555,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 4.9751664405934084e-11,
+      "p_holm": 2.4875832202967043e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9888888888888889,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 1.328851208138703e-10,
+      "p_holm": 5.315404832554812e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9666666666666667,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 7.380285855777029e-10,
+      "p_holm": 2.2140857567331088e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9266666666666666,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 1.7294093690511436e-07,
+      "p_holm": 3.458818738102287e-07,
+      "sig_holm": true,
+      "cliffs_delta": 0.7866666666666666,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.0009030694895713402,
+      "p_holm": 0.0009030694895713402,
+      "sig_holm": true,
+      "cliffs_delta": -0.5,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     }
+    },
+    "emission gap (%)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 8.993406027014868e-11,
+      "p_holm": 3.597362410805947e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9755555555555555,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 1.0936695631098952e-10,
+      "p_holm": 3.597362410805947e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9711111111111111,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 4.353076572838203e-05,
+      "p_holm": 4.353076572838203e-05,
+      "sig_holm": true,
+      "cliffs_delta": 0.6155555555555555,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 5.967306094734087e-09,
+      "p_holm": 1.1934612189468174e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8755555555555555,
+      "magnitude": "large",
+      "favors": "NSGA-II"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 4.504322112705282e-11,
+      "p_holm": 2.252161056352641e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9911111111111112,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     }
+    },
+    "curtailment above floor (MWh)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 4.1883613355383406e-10,
+      "p_holm": 2.5130168013230045e-09,
+      "sig_holm": true,
+      "cliffs_delta": -0.9377777777777778,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 0.0001198310252871191,
+      "p_holm": 0.0003594930758613573,
+      "sig_holm": true,
+      "cliffs_delta": -0.5744444444444444,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 0.0006391399223710666,
+      "p_holm": 0.0012782798447421332,
+      "sig_holm": true,
+      "cliffs_delta": -0.5088888888888888,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 2.81742503331492e-08,
+      "p_holm": 1.40871251665746e-07,
+      "sig_holm": true,
+      "cliffs_delta": 0.8344444444444444,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 1.2212584787328813e-07,
+      "p_holm": 4.885033914931525e-07,
+      "sig_holm": true,
+      "cliffs_delta": 0.7955555555555556,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.9171675419907674,
+      "p_holm": 0.9171675419907674,
+      "sig_holm": false,
+      "cliffs_delta": -0.016666666666666666,
+      "magnitude": "negligible",
+      "favors": "MOPSO"
+     }
+    },
+    "HV": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 1.3111030420756061e-08,
+      "p_holm": 3.9333091262268186e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8555555555555555,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 1.473317499078265e-07,
+      "p_holm": 2.94663499815653e-07,
+      "sig_holm": true,
+      "cliffs_delta": -0.7911111111111111,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.03265093917842125,
+      "p_holm": 0.03265093917842125,
+      "sig_holm": true,
+      "cliffs_delta": 0.32222222222222224,
+      "magnitude": "small",
+      "favors": "MOPSO"
+     }
+    },
+    "IGD+": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 1.2056679006359843e-10,
+      "p_holm": 4.822671602543937e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9688888888888889,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 2.0337965170597153e-09,
+      "p_holm": 6.101389551179146e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9022222222222223,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 5.4617466566169245e-09,
+      "p_holm": 1.0923493313233849e-08,
+      "sig_holm": true,
+      "cliffs_delta": 0.8777777777777778,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.40353753915408586,
+      "p_holm": 0.40353753915408586,
+      "sig_holm": false,
+      "cliffs_delta": -0.12666666666666668,
+      "magnitude": "negligible",
+      "favors": "MOPSO"
+     }
+    }
+   },
+   "feasible": {
+    "HADE-NS|price": [
+     30,
+     0
+    ],
+    "HADE-NS|original": [
+     30,
+     0
+    ],
+    "NSGA-II|price": [
+     30,
+     0
+    ],
+    "NSGA-II|original": [
+     30,
+     0
+    ],
+    "MOPSO|price": [
+     30,
+     0
+    ],
+    "MOPSO|original": [
+     30,
+     0
+    ],
+    "MOEA/D|price": [
+     30,
+     0
+    ],
+    "MOEA/D|original": [
+     30,
+     0
+    ],
+    "Random search|price": [
+     30,
+     0
+    ],
+    "Random search|original": [
+     30,
+     0
+    ]
+   }
+  },
+  "High (50%)|Deterministic": {
+   "medians": {
+    "HADE-NS|price": {
+     "cost gap (%)": 1.6733716001531063,
+     "emission gap (%)": 2.75608633547495,
+     "curtailment above floor (MWh)": -1.3138929944034317e-09,
+     "HV": 0.8341596487749229,
+     "IGD+": 0.04062782813494713
+    },
+    "HADE-NS|original": {
+     "cost gap (%)": 8.26229116545526,
+     "emission gap (%)": 5.135740301792547,
+     "curtailment above floor (MWh)": 16.471649338532515,
+     "HV": 0.6319036061635126,
+     "IGD+": 0.2006199157140833
+    },
+    "NSGA-II|price": {
+     "cost gap (%)": 6.338095786633124,
+     "emission gap (%)": 6.143407783020205,
+     "curtailment above floor (MWh)": 81.27017640855462,
+     "HV": 0.3444673909829204,
+     "IGD+": 0.18939902943950088
+    },
+    "NSGA-II|original": {
+     "cost gap (%)": 9.176639621740367,
+     "emission gap (%)": 7.411707313517635,
+     "curtailment above floor (MWh)": 11.296326330953065,
+     "HV": 0.5701211676673043,
+     "IGD+": 0.22939000975004747
+    },
+    "MOPSO|price": {
+     "cost gap (%)": 2.4787456969989408,
+     "emission gap (%)": 4.483870653499533,
+     "curtailment above floor (MWh)": -1.3138787835487165e-09,
+     "HV": 0.718659864502134,
+     "IGD+": 0.06370057721577171
+    },
+    "MOPSO|original": {
+     "cost gap (%)": 8.656718005108944,
+     "emission gap (%)": 2.4865244727462543,
+     "curtailment above floor (MWh)": 1.8745190356177943,
+     "HV": 0.7524538498962503,
+     "IGD+": 0.20592573020356258
+    },
+    "MOEA/D|price": {
+     "cost gap (%)": 2.915259670220549,
+     "emission gap (%)": 7.19734343548315,
+     "curtailment above floor (MWh)": -1.313885888976074e-09,
+     "HV": 0.6996574777696267,
+     "IGD+": 0.06557961319360112
+    },
+    "MOEA/D|original": {
+     "cost gap (%)": 8.493604416164935,
+     "emission gap (%)": 5.081892868452487,
+     "curtailment above floor (MWh)": 7.231434378191217,
+     "HV": 0.6851579920880875,
+     "IGD+": 0.19984800284147497
+    },
+    "Random search|price": {
+     "cost gap (%)": 11.860966683033347,
+     "emission gap (%)": 11.028768124646193,
+     "curtailment above floor (MWh)": 209.21311142234345,
+     "HV": 0.0002862835193918099,
+     "IGD+": 0.41503024532492794
+    },
+    "Random search|original": {
+     "cost gap (%)": 25.36039057281061,
+     "emission gap (%)": 23.876964560334113,
+     "curtailment above floor (MWh)": 646.9386568061293,
+     "HV": 0.0,
+     "IGD+": 1.07729631391974
+    }
+   },
+   "ranking": {
+    "cost gap (%)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    },
+    "emission gap (%)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "NSGA-II",
+      "MOEA/D"
+     ],
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II"
+     ]
+    },
+    "curtailment above floor (MWh)": {
+     "price": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS"
+     ]
+    },
+    "HV": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II"
+     ]
+    },
+    "IGD+": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOEA/D",
+      "HADE-NS",
+      "MOPSO",
+      "NSGA-II"
+     ]
+    }
+   },
+   "encoding_tests": {
+    "cost gap (%)": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 1.3111030420756061e-08,
+      "p_holm": 1.3111030420756061e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8555555555555555,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     }
+    },
+    "emission gap (%)": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 0.00018916193602108462,
+      "p_holm": 0.00018916193602108462,
+      "sig_holm": true,
+      "cliffs_delta": -0.5622222222222222,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOPSO": {
+      "p": 4.9751664405934084e-11,
+      "p_holm": 1.4925499321780225e-10,
+      "sig_holm": true,
+      "cliffs_delta": 0.9888888888888889,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOEA/D": {
+      "p": 1.173735436185757e-09,
+      "p_holm": 2.347470872371514e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9155555555555556,
+      "magnitude": "large",
+      "better": "original"
+     }
+    },
+    "curtailment above floor (MWh)": {
+     "HADE-NS": {
+      "p": 2.3047946458866455e-11,
+      "p_holm": 9.219178583546582e-11,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 1.1058238915483029e-06,
+      "p_holm": 3.3174716746449084e-06,
+      "sig_holm": true,
+      "cliffs_delta": 0.7333333333333333,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 0.0003890811769267912,
+      "p_holm": 0.0007781623538535824,
+      "sig_holm": true,
+      "cliffs_delta": -0.5333333333333333,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 0.0018995629324190843,
+      "p_holm": 0.0018995629324190843,
+      "sig_holm": true,
+      "cliffs_delta": -0.4666666666666667,
+      "magnitude": "medium",
+      "better": "price"
+     }
+    },
+    "HV": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 7.738685688576608e-06,
+      "p_holm": 2.3216057065729823e-05,
+      "sig_holm": true,
+      "cliffs_delta": -0.6733333333333333,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 9.791710196799422e-05,
+      "p_holm": 0.00019583420393598844,
+      "sig_holm": true,
+      "cliffs_delta": -0.5866666666666667,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOEA/D": {
+      "p": 0.5201446121616038,
+      "p_holm": 0.5201446121616038,
+      "sig_holm": false,
+      "cliffs_delta": 0.09777777777777778,
+      "magnitude": "negligible",
+      "better": "price"
+     }
+    },
+    "IGD+": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 0.12597019317097233,
+      "p_holm": 0.12597019317097233,
+      "sig_holm": false,
+      "cliffs_delta": -0.2311111111111111,
+      "magnitude": "small",
+      "better": "price"
+     },
+     "MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     }
+    }
+   },
+   "algorithm_tests_price": {
+    "cost gap (%)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 4.6159103691111474e-10,
+      "p_holm": 1.4357923871490579e-09,
+      "sig_holm": true,
+      "cliffs_delta": -0.9377777777777778,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.8201597819993253e-10,
+      "p_holm": 1.4357923871490579e-09,
+      "sig_holm": true,
+      "cliffs_delta": -0.9422222222222222,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 2.8715847742981156e-10,
+      "p_holm": 1.4357923871490579e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9488888888888889,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 2.8715847742981156e-10,
+      "p_holm": 1.4357923871490579e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9488888888888889,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.37903631077393585,
+      "p_holm": 0.37903631077393585,
+      "sig_holm": false,
+      "cliffs_delta": -0.13333333333333333,
+      "magnitude": "negligible",
+      "favors": "MOPSO"
+     }
+    },
+    "emission gap (%)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 4.9751664405934084e-11,
+      "p_holm": 2.4875832202967043e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9888888888888889,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 3.158889488129529e-10,
+      "p_holm": 9.476668464388588e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9466666666666667,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 7.08811385443278e-08,
+      "p_holm": 1.417622770886556e-07,
+      "sig_holm": true,
+      "cliffs_delta": 0.8111111111111111,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 0.010314672402337998,
+      "p_holm": 0.010314672402337998,
+      "sig_holm": true,
+      "cliffs_delta": -0.38666666666666666,
+      "magnitude": "medium",
+      "favors": "NSGA-II"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 8.152744512218774e-11,
+      "p_holm": 3.2610978048875096e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9777777777777777,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     }
+    },
+    "curtailment above floor (MWh)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.605836615433472e-09,
+      "p_holm": 2.1635019692600833e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8788888888888889,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 1.5641490395246104e-05,
+      "p_holm": 4.0707767728567204e-05,
+      "sig_holm": true,
+      "cliffs_delta": -0.6344444444444445,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 1.3569255909522402e-05,
+      "p_holm": 4.0707767728567204e-05,
+      "sig_holm": true,
+      "cliffs_delta": -0.6411111111111111,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 1.085804883480757e-06,
+      "p_holm": 4.37447649902729e-06,
+      "sig_holm": true,
+      "cliffs_delta": 0.7311111111111112,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 8.748952998054581e-07,
+      "p_holm": 4.37447649902729e-06,
+      "sig_holm": true,
+      "cliffs_delta": 0.7377777777777778,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.8224654871912592,
+      "p_holm": 0.8224654871912592,
+      "sig_holm": false,
+      "cliffs_delta": 0.034444444444444444,
+      "magnitude": "negligible",
+      "favors": "MOEA/D"
+     }
+    },
+    "HV": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 1.849994079491288e-08,
+      "p_holm": 5.549982238473864e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8466666666666667,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 2.3897386921024213e-08,
+      "p_holm": 5.549982238473864e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.84,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.4464194359599726,
+      "p_holm": 0.4464194359599726,
+      "sig_holm": false,
+      "cliffs_delta": 0.11555555555555555,
+      "magnitude": "negligible",
+      "favors": "MOPSO"
+     }
+    },
+    "IGD+": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 6.065757009046712e-11,
+      "p_holm": 2.426302803618685e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9844444444444445,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 2.2272692640697765e-09,
+      "p_holm": 4.454538528139553e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 1.2870382993242025e-09,
+      "p_holm": 3.861114897972608e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9133333333333333,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.5894511694056184,
+      "p_holm": 0.5894511694056184,
+      "sig_holm": false,
+      "cliffs_delta": 0.08222222222222222,
+      "magnitude": "negligible",
+      "favors": "MOEA/D"
+     }
+    }
+   },
+   "feasible": {
+    "HADE-NS|price": [
+     30,
+     0
+    ],
+    "HADE-NS|original": [
+     30,
+     0
+    ],
+    "NSGA-II|price": [
+     30,
+     0
+    ],
+    "NSGA-II|original": [
+     30,
+     0
+    ],
+    "MOPSO|price": [
+     30,
+     0
+    ],
+    "MOPSO|original": [
+     30,
+     0
+    ],
+    "MOEA/D|price": [
+     30,
+     0
+    ],
+    "MOEA/D|original": [
+     30,
+     0
+    ],
+    "Random search|price": [
+     30,
+     0
+    ],
+    "Random search|original": [
+     30,
+     0
+    ]
+   }
+  },
+  "Ultra-High (70%)|Deterministic": {
+   "medians": {
+    "HADE-NS|price": {
+     "cost gap (%)": 1.6890328712385272,
+     "emission gap (%)": 3.4412007157849978,
+     "curtailment above floor (MWh)": 1.4210854715202004e-14,
+     "HV": 0.7718621659264753,
+     "IGD+": 0.04856958873407878
+    },
+    "HADE-NS|original": {
+     "cost gap (%)": 7.096206369161207,
+     "emission gap (%)": 4.468958103972065,
+     "curtailment above floor (MWh)": 16.143643837930036,
+     "HV": 0.5931276520123454,
+     "IGD+": 0.20307841599933335
+    },
+    "NSGA-II|price": {
+     "cost gap (%)": 6.725702205617667,
+     "emission gap (%)": 7.788378484669978,
+     "curtailment above floor (MWh)": 126.92138149118263,
+     "HV": 0.10180013655752496,
+     "IGD+": 0.263442419590663
+    },
+    "NSGA-II|original": {
+     "cost gap (%)": 7.932031572050812,
+     "emission gap (%)": 6.009334956209022,
+     "curtailment above floor (MWh)": 12.355780547443274,
+     "HV": 0.532510085419446,
+     "IGD+": 0.23743726164331058
+    },
+    "MOPSO|price": {
+     "cost gap (%)": 2.6572994219464574,
+     "emission gap (%)": 4.297589856945782,
+     "curtailment above floor (MWh)": 2.842170943040401e-14,
+     "HV": 0.6394979357006123,
+     "IGD+": 0.08386817811844742
+    },
+    "MOPSO|original": {
+     "cost gap (%)": 7.240656304345016,
+     "emission gap (%)": 2.1145167516798513,
+     "curtailment above floor (MWh)": 0.5666003234232235,
+     "HV": 0.752561239018835,
+     "IGD+": 0.20120495065714308
+    },
+    "MOEA/D|price": {
+     "cost gap (%)": 3.0297953013141643,
+     "emission gap (%)": 6.293894618707552,
+     "curtailment above floor (MWh)": 2.842170943040401e-14,
+     "HV": 0.6515358398433129,
+     "IGD+": 0.0864343811149926
+    },
+    "MOEA/D|original": {
+     "cost gap (%)": 7.758620697229657,
+     "emission gap (%)": 4.626756620359796,
+     "curtailment above floor (MWh)": 5.685755619467564,
+     "HV": 0.6540633516353253,
+     "IGD+": 0.21874280228682386
+    },
+    "Random search|price": {
+     "cost gap (%)": 14.302855745685017,
+     "emission gap (%)": 12.52983170809081,
+     "curtailment above floor (MWh)": 298.45862640239795,
+     "HV": 0.0,
+     "IGD+": 0.5980815291217122
+    },
+    "Random search|original": {
+     "cost gap (%)": 38.58265355426796,
+     "emission gap (%)": 27.174665696329615,
+     "curtailment above floor (MWh)": 996.9278610688764,
+     "HV": 0.0,
+     "IGD+": 1.8829016472514226
+    }
+   },
+   "ranking": {
+    "cost gap (%)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "emission gap (%)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "HADE-NS",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    },
+    "curtailment above floor (MWh)": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II",
+      "HADE-NS"
+     ]
+    },
+    "HV": {
+     "price": [
+      "HADE-NS",
+      "MOEA/D",
+      "MOPSO",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "MOEA/D",
+      "HADE-NS",
+      "NSGA-II"
+     ]
+    },
+    "IGD+": {
+     "price": [
+      "HADE-NS",
+      "MOPSO",
+      "MOEA/D",
+      "NSGA-II"
+     ],
+     "original": [
+      "MOPSO",
+      "HADE-NS",
+      "MOEA/D",
+      "NSGA-II"
+     ]
+    }
+   },
+   "encoding_tests": {
+    "cost gap (%)": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 0.13345408758779304,
+      "p_holm": 0.13345408758779304,
+      "sig_holm": false,
+      "cliffs_delta": -0.22666666666666666,
+      "magnitude": "small",
+      "better": "price"
+     },
+     "MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 1.2056679006359843e-10,
+      "p_holm": 2.4113358012719685e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9688888888888889,
+      "magnitude": "large",
+      "better": "price"
+     }
+    },
+    "emission gap (%)": {
+     "HADE-NS": {
+      "p": 1.7290312624849194e-06,
+      "p_holm": 3.4580625249698387e-06,
+      "sig_holm": true,
+      "cliffs_delta": -0.72,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 7.738685688576608e-06,
+      "p_holm": 7.738685688576608e-06,
+      "sig_holm": true,
+      "cliffs_delta": 0.6733333333333333,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOEA/D": {
+      "p": 2.8715847742981156e-10,
+      "p_holm": 8.614754322894346e-10,
+      "sig_holm": true,
+      "cliffs_delta": 0.9488888888888889,
+      "magnitude": "large",
+      "better": "original"
+     }
+    },
+    "curtailment above floor (MWh)": {
+     "HADE-NS": {
+      "p": 2.190598352828392e-11,
+      "p_holm": 8.762393411313568e-11,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 1.0657030732053353e-07,
+      "p_holm": 3.197109219616006e-07,
+      "sig_holm": true,
+      "cliffs_delta": 0.8,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 0.07561937265707674,
+      "p_holm": 0.07561937265707674,
+      "sig_holm": false,
+      "cliffs_delta": -0.26666666666666666,
+      "magnitude": "small",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 0.026807791249882754,
+      "p_holm": 0.05361558249976551,
+      "sig_holm": false,
+      "cliffs_delta": -0.3333333333333333,
+      "magnitude": "medium",
+      "better": "price"
+     }
+    },
+    "HV": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 1.4992115614149156e-08,
+      "p_holm": 2.998423122829831e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8511111111111112,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 1.0701785878647307e-09,
+      "p_holm": 3.210535763594192e-09,
+      "sig_holm": true,
+      "cliffs_delta": -0.9177777777777778,
+      "magnitude": "large",
+      "better": "original"
+     },
+     "MOEA/D": {
+      "p": 0.7505872315223063,
+      "p_holm": 0.7505872315223063,
+      "sig_holm": false,
+      "cliffs_delta": -0.04888888888888889,
+      "magnitude": "negligible",
+      "better": "original"
+     }
+    },
+    "IGD+": {
+     "HADE-NS": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.2079437436648628e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "NSGA-II": {
+      "p": 0.03513659994217983,
+      "p_holm": 0.03513659994217983,
+      "sig_holm": true,
+      "cliffs_delta": 0.31777777777777777,
+      "magnitude": "small",
+      "better": "original"
+     },
+     "MOPSO": {
+      "p": 6.010385631570395e-08,
+      "p_holm": 1.202077126314079e-07,
+      "sig_holm": true,
+      "cliffs_delta": -0.8155555555555556,
+      "magnitude": "large",
+      "better": "price"
+     },
+     "MOEA/D": {
+      "p": 4.9979539605688955e-09,
+      "p_holm": 1.4993861881706685e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.88,
+      "magnitude": "large",
+      "better": "price"
+     }
+    }
+   },
+   "algorithm_tests_price": {
+    "cost gap (%)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 3.6897258539809896e-11,
+      "p_holm": 1.844862926990495e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9955555555555555,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 1.4643068877150338e-10,
+      "p_holm": 5.857227550860135e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9644444444444444,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 2.2272692640697765e-09,
+      "p_holm": 6.68180779220933e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 1.4294165868692731e-08,
+      "p_holm": 2.8588331737385463e-08,
+      "sig_holm": true,
+      "cliffs_delta": 0.8533333333333334,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.4825169043645008,
+      "p_holm": 0.4825169043645008,
+      "sig_holm": false,
+      "cliffs_delta": -0.10666666666666667,
+      "magnitude": "negligible",
+      "favors": "MOPSO"
+     }
+    },
+    "emission gap (%)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 4.504322112705282e-11,
+      "p_holm": 2.252161056352641e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9911111111111112,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 4.744496840420642e-06,
+      "p_holm": 9.488993680841284e-06,
+      "sig_holm": true,
+      "cliffs_delta": -0.6888888888888889,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.6897258539809896e-11,
+      "p_holm": 2.2138355123885937e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9955555555555555,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 5.072313498155901e-10,
+      "p_holm": 2.0289253992623606e-09,
+      "sig_holm": true,
+      "cliffs_delta": 0.9355555555555556,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 0.0003367900904319431,
+      "p_holm": 0.0003367900904319431,
+      "sig_holm": true,
+      "cliffs_delta": 0.54,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 1.2023264598302062e-08,
+      "p_holm": 3.606979379490619e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8577777777777778,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     }
+    },
+    "curtailment above floor (MWh)": {
+     "HADE-NS vs NSGA-II": {
+      "p": 4.2672913849219525e-10,
+      "p_holm": 2.5603748309531715e-09,
+      "sig_holm": true,
+      "cliffs_delta": -0.9311111111111111,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 6.835106630746717e-06,
+      "p_holm": 2.050531989224015e-05,
+      "sig_holm": true,
+      "cliffs_delta": -0.6488888888888888,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 0.01589646749178572,
+      "p_holm": 0.03179293498357144,
+      "sig_holm": true,
+      "cliffs_delta": -0.3522222222222222,
+      "magnitude": "medium",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 1.5028657787803123e-07,
+      "p_holm": 6.011463115121249e-07,
+      "sig_holm": true,
+      "cliffs_delta": 0.7855555555555556,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 3.072831970796816e-08,
+      "p_holm": 1.536415985398408e-07,
+      "sig_holm": true,
+      "cliffs_delta": 0.8311111111111111,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.11083605969579942,
+      "p_holm": 0.11083605969579942,
+      "sig_holm": false,
+      "cliffs_delta": 0.23555555555555555,
+      "magnitude": "small",
+      "favors": "MOEA/D"
+     }
+    },
+    "HV": {
+     "HADE-NS vs NSGA-II": {
+      "p": 2.8646038339251135e-11,
+      "p_holm": 1.7187623003550682e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 7.389082518022347e-11,
+      "p_holm": 2.955633007208939e-10,
+      "sig_holm": true,
+      "cliffs_delta": 0.98,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.7187623003550682e-10,
+      "sig_holm": true,
+      "cliffs_delta": 1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 1.9402222524543455e-08,
+      "p_holm": 3.880444504908691e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8444444444444444,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 9.713206938731737e-09,
+      "p_holm": 2.913962081619521e-08,
+      "sig_holm": true,
+      "cliffs_delta": -0.8622222222222222,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.6100075520376812,
+      "p_holm": 0.6100075520376812,
+      "sig_holm": false,
+      "cliffs_delta": -0.07777777777777778,
+      "magnitude": "negligible",
+      "favors": "MOEA/D"
+     }
+    },
+    "IGD+": {
+     "HADE-NS vs NSGA-II": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOPSO": {
+      "p": 3.019859359162157e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -1.0,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "HADE-NS vs MOEA/D": {
+      "p": 3.6897258539809896e-11,
+      "p_holm": 1.8119156154972944e-10,
+      "sig_holm": true,
+      "cliffs_delta": -0.9955555555555555,
+      "magnitude": "large",
+      "favors": "HADE-NS"
+     },
+     "NSGA-II vs MOPSO": {
+      "p": 2.3897386921024213e-08,
+      "p_holm": 5.549982238473864e-08,
+      "sig_holm": true,
+      "cliffs_delta": 0.84,
+      "magnitude": "large",
+      "favors": "MOPSO"
+     },
+     "NSGA-II vs MOEA/D": {
+      "p": 1.849994079491288e-08,
+      "p_holm": 5.549982238473864e-08,
+      "sig_holm": true,
+      "cliffs_delta": 0.8466666666666667,
+      "magnitude": "large",
+      "favors": "MOEA/D"
+     },
+     "MOPSO vs MOEA/D": {
+      "p": 0.4289633888604326,
+      "p_holm": 0.4289633888604326,
+      "sig_holm": false,
+      "cliffs_delta": 0.12,
+      "magnitude": "negligible",
+      "favors": "MOEA/D"
+     }
+    }
+   },
+   "feasible": {
+    "HADE-NS|price": [
+     30,
+     0
+    ],
+    "HADE-NS|original": [
+     30,
+     0
+    ],
+    "NSGA-II|price": [
+     30,
+     0
+    ],
+    "NSGA-II|original": [
+     30,
+     0
+    ],
+    "MOPSO|price": [
+     30,
+     0
+    ],
+    "MOPSO|original": [
+     30,
+     0
+    ],
+    "MOEA/D|price": [
+     30,
+     0
+    ],
+    "MOEA/D|original": [
+     30,
+     0
+    ],
+    "Random search|price": [
+     30,
+     0
+    ],
+    "Random search|original": [
+     30,
+     0
+    ]
+   }
+  }
+ },
+ "closest_to_optimum": {
+  "cost_gap_relative": 0.013558634822379512,
+  "emission_gap_relative": 0.017989366969404896,
+  "curtailment_excess_mwh": -1.3139072052581469e-09
+ }
+}
